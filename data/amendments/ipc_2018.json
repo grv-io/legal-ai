@@ -1,0 +1,57 @@
+{
+  "act": "Criminal Law (Amendment) Act, 2018 (No. 22 of 2018)",
+  "valid_from": "2018-04-21",
+  "replace": [
+    {
+      "section": "166A",
+      "old": "section 376B, section 376C, section 376D",
+      "new": "section 376AB, section 376B, section 376C, section 376D, section 376DA, section 376DB"
+    },
+    {
+      "section": "228A",
+      "old": "section 376A, section 376B, section 376C, section 376D",
+      "new": "section 376A, section 376AB, section 376B, section 376C, section 376D, section 376DA, section 376DB"
+    },
+    {
+      "section": "376",
+      "old": "shall not be less than seven years, but which may extend to imprisonment for life, and shall also be liable to fine",
+      "new": "shall not be less than ten years, but which may extend to imprisonment for life, and shall also be liable to fine"
+    },
+    {
+      "section": "376",
+      "old": "(i) commits rape on a woman when she is under sixteen years of age; or\n",
+      "new": ""
+    },
+    {
+      "section": "376E",
+      "old": "section 376D",
+      "new": "section 376AB or section 376D or section 376DA or section 376DB,"
+    }
+  ],
+  "append": [
+    {
+      "section": "376",
+      "text": "(3) Whoever, commits rape on a woman under sixteen years of age shall be punished with rigorous imprisonment for a term which shall not be less than twenty years, but which may extend to imprisonment for life, which shall mean imprisonment for the remainder of that person's natural life, and shall also be liable to fine:\nProvided that such fine shall be just and reasonable to meet the medical expenses and rehabilitation of the victim:\nProvided further that any fine imposed under this sub-section shall be paid to the victim."
+    }
+  ],
+  "insert": [
+    {
+      "after": "376A",
+      "number": "376AB",
+      "title": "Punishment for rape on woman under twelve years of age",
+      "text": "Whoever, commits rape on a woman under twelve years of age shall be punished with rigorous imprisonment for a term which shall not be less than twenty years, but which may extend to imprisonment for life, which shall mean imprisonment for the remainder of that person's natural life, and with fine or with death:\nProvided that such fine shall be just and reasonable to meet the medical expenses and rehabilitation of the victim:\nProvided further that any fine imposed under this section shall be paid to the victim."
+    },
+    {
+      "after": "376D",
+      "number": "376DA",
+      "title": "Punishment for gang rape on woman under sixteen years of age",
+      "text": "Where a woman under sixteen years of age is raped by one or more persons constituting a group or acting in furtherance of a common intention, each of those persons shall be deemed to have committed the offence of rape and shall be punished with imprisonment for life, which shall mean imprisonment for the remainder of that person's natural life, and with fine:\nProvided that such fine shall be just and reasonable to meet the medical expenses and rehabilitation of the victim:\nProvided further that any fine imposed under this section shall be paid to the victim."
+    },
+    {
+      "after": "376DA",
+      "number": "376DB",
+      "title": "Punishment for gang rape on woman under twelve years of age",
+      "text": "Where a woman under twelve years of age is raped by one or more persons constituting a group or acting in furtherance of a common intention, each of those persons shall be deemed to have committed the offence of rape and shall be punished with imprisonment for life, which shall mean imprisonment for the remainder of that person's natural life, and with fine, or with death:\nProvided that such fine shall be just and reasonable to meet the medical expenses and rehabilitation of the victim:\nProvided further that any fine imposed under this section shall be paid to the victim."
+    }
+  ]
+}
