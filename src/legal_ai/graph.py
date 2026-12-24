@@ -12,7 +12,7 @@ from langgraph.graph import END, START, StateGraph
 
 from .answer import write_answer
 from .check import check_answer
-from .pipeline import CANNOT_PROVE, FIRST_K, OUT_OF_SCOPE, RETRY_K, Answer, missing_section_message
+from .pipeline import CANNOT_PROVE, FIRST_K, OUT_OF_SCOPE, RETRY_K, Answer, missing_section_message, warnings_for
 
 
 class State(TypedDict, total=False):
@@ -52,7 +52,7 @@ def build_graph(searcher, today=None):
     def finish(state):
         found, passed = state["found"], state.get("passed", [])
         answer = Answer(state["question"], "answered" if passed else "refused", points=passed,
-                        removed=state.get("removed", []), law=found.law.acts, law_reason=found.law.reason,
+                        removed=state.get("removed", []), warnings=warnings_for(passed), law=found.law.acts, law_reason=found.law.reason,
                         sources=[c.section_id for c in found.chunks])
         if found.not_found:
             answer.message = missing_section_message(found.not_found)

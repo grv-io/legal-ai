@@ -5,7 +5,7 @@ search -> write -> check -> (search wider and try once more) -> answer or "I don
 
 from dataclasses import asdict, dataclass, field
 
-from .answer import write_answer
+from .answer import section_by_id, write_answer
 from .check import check_answer
 
 FIRST_K = 5
@@ -28,6 +28,7 @@ class Answer:
     message: str = ""                               # why it was refused
     points: list = field(default_factory=list)      # only points that passed every check
     removed: list = field(default_factory=list)     # points that failed
+    warnings: list = field(default_factory=list)    # cited sections that courts or the government changed
     law: list = field(default_factory=list)
     law_reason: str = ""
     sources: list = field(default_factory=list)     # section ids the model was given
@@ -80,11 +81,17 @@ def answer_question(question, searcher, offence_date=None, today=None, retry=Tru
         passed, _ = review(draft, result, check, log)
 
     if passed:
-        result.status, result.points = "answered", passed
+        result.status, result.points, result.warnings = "answered", passed, warnings_for(passed)
         return result
     result.message = CANNOT_PROVE if draft.can_answer else OUT_OF_SCOPE
     log("refuse", result.message)
     return result
+
+
+def warnings_for(points):
+    """Notes on the cited sections. Added by code, so the model can't forget them."""
+    ids = dict.fromkeys(p.section for p in points)
+    return [f"{i.replace('-', ' ')}: {note}" for i in ids for note in section_by_id(i).notes]
 
 
 def review(draft, result, check, log):

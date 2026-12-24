@@ -45,7 +45,7 @@ def test_a_good_answer_needs_one_try(run):
 
 def test_a_failed_check_is_retried_with_the_mistake_explained(run):
     result, _, prompts = run(Draft(True, [BAD]), Draft(True, [GOOD]))
-    assert result.status == "answered" and "number 40" in prompts[1]
+    assert result.status == "answered" and "does not say 40 years" in prompts[1]
 
 
 def test_nothing_found_means_searching_wider_then_refusing(run):
@@ -61,6 +61,11 @@ def test_two_bad_answers_are_never_shown(run):
 def test_only_the_bad_point_is_removed(run):
     result, _, _ = run(Draft(True, [GOOD, BAD]))
     assert result.points == [GOOD] and result.removed == [BAD]
+
+
+def test_warnings_are_added_by_code(run):
+    struck_down = Point("This was called adultery.", "IPC-497", "commits adultery with such woman")
+    assert pipeline.warnings_for([struck_down, GOOD])[0].startswith("IPC 497:")
 
 
 def test_a_section_that_does_not_exist_is_refused_without_the_model(run):

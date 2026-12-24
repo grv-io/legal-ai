@@ -19,7 +19,7 @@ rows = json.loads((ROOT / "results/answers_full_test.json").read_text(encoding="
 demo = []
 for row in rows:
     cited = [section_by_id(i) for i in dict.fromkeys(p["section"] for p in row["points"])]
-    answer = {k: row[k] for k in ("question", "status", "message", "points", "removed", "law", "law_reason",
+    answer = {k: row[k] for k in ("question", "status", "message", "points", "removed", "warnings", "law", "law_reason",
                                   "sources", "trace", "seconds")}
     events = [{"type": "step", **step} for step in row["trace"]]
     events.append({"type": "answer", **answer, "sections": [section_as_dict(s) for s in cited]})
