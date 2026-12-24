@@ -1,0 +1,7 @@
+{
+ "questions": 110,
+ "same_sections": 106,
+ "key_covered_by_second_labeller": 110,
+ "disagreement": "b41: BNS 498A does not exist. The second labeller answered with BNS 85, its replacement. Kept as unanswerable.",
+ "labellers": "Both labellers were language models that read the Acts. No lawyer has checked the key."
+}
