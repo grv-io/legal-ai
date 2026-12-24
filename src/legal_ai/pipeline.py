@@ -13,6 +13,12 @@ RETRY_K = 8
 
 OUT_OF_SCOPE = ("I can't answer this from the two criminal codes I have (the BNS and the IPC). "
                 "It may be covered by another law, or need a lawyer who knows the facts.")
+CANNOT_PROVE = "I found related law, but couldn't prove an answer from it, so I'd rather not guess."
+
+
+def missing_section_message(ids):
+    names = ", ".join(i.replace("-", " ") for i in ids)
+    return f"There is no section {names}. The BNS ends at section 358 and the IPC at section 511."
 
 
 @dataclass
@@ -53,8 +59,7 @@ def answer_question(question, searcher, offence_date=None, today=None, retry=Tru
     if found.rephrased:
         log("rephrase", found.rephrased)
     if found.not_found:
-        result.message = f"There is no section {', '.join(n.replace('-', ' ') for n in found.not_found)}. " \
-                         "The BNS ends at section 358 and the IPC at section 511."
+        result.message = missing_section_message(found.not_found)
         log("refuse", result.message)
         return result
     log("search", ", ".join(result.sources))
@@ -77,8 +82,7 @@ def answer_question(question, searcher, offence_date=None, today=None, retry=Tru
     if passed:
         result.status, result.points = "answered", passed
         return result
-    result.message = OUT_OF_SCOPE if not draft.can_answer else \
-        "I found related law, but couldn't prove an answer from it, so I'd rather not guess."
+    result.message = CANNOT_PROVE if draft.can_answer else OUT_OF_SCOPE
     log("refuse", result.message)
     return result
 
