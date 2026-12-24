@@ -14,6 +14,14 @@ def load_chunks():
     return [c for act in ("BNS", "IPC") for s in load_sections(act) for c in chunk_section(s)]
 
 
+def only_acts(chunks, scores, acts):
+    """Push chunks from other Acts out of the running."""
+    if acts is None:
+        return scores
+    allowed = np.array([c.section_id.split("-")[0] in acts for c in chunks])
+    return np.where(allowed, scores, -np.inf)
+
+
 def best_per_section(chunks, scores, k):
     """Best k sections. A long section has several chunks; its best chunk speaks for it."""
     results, seen = [], set()
@@ -48,5 +56,5 @@ class VectorIndex:
         """Cosine similarity with every chunk: one matrix multiplication."""
         return self.vectors @ embed_query(question, self.model)
 
-    def search(self, question, k=10):
-        return best_per_section(self.chunks, self.scores(question), k)
+    def search(self, question, k=10, acts=None):
+        return best_per_section(self.chunks, only_acts(self.chunks, self.scores(question), acts), k)
