@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; connect-src 'self'; img-src data:; base-uri 'none'; form-action 'self'">
+<title>Legal-AI: the Indian criminal law that applied, quoted</title>
+<meta name="description" content="Describe what happened and when. Legal-AI finds the Indian criminal law that applied on that date and proves each point with an exact quote.">
+<meta name="theme-color" content="#dfe9d9">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23dfe9d9'/%3E%3Cpath d='M9 5v22h15' fill='none' stroke='%232038c4' stroke-width='5'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/newsreader-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the question</a>
+
+<header class="mast">
+  <p class="name">Legal-AI</p>
+  <a href="https://github.com/grv-io/legal-ai">Code on GitHub</a>
+</header>
+
+<main id="main" tabindex="-1">
+  <section class="intro">
+    <h1>Say what happened. Read the law that applied.</h1>
+    <p>India replaced its criminal code on 1 July 2024. The Indian Penal Code (IPC) still covers anything done before that day. The Bharatiya Nyaya Sanhita (BNS) covers everything since. Legal-AI picks the right one and proves each point with an exact quote. If it can't prove an answer, it says so.</p>
+  </section>
+
+  <noscript><p class="row">This page needs JavaScript to ask a question.</p></noscript>
+
+  <section class="row" id="ask" aria-labelledby="ask-title" hidden>
+    <h2 class="side" id="ask-title">Your question</h2>
+    <form id="form" novalidate>
+      <div class="paper">
+        <label for="question">What happened?</label>
+        <textarea id="question" name="question" rows="4" maxlength="600" aria-describedby="privacy question-error"></textarea>
+        <p class="count" id="count" hidden></p>
+      </div>
+      <p class="problem" id="question-error" hidden></p>
+      <div class="controls">
+        <div class="when">
+          <label for="date">When did it happen? <span>(optional)</span></label>
+          <input type="date" id="date" name="date" aria-describedby="date-hint">
+        </div>
+        <p class="hint" id="date-hint" aria-live="polite"></p>
+        <button class="go" id="go" type="submit">Ask</button>
+      </div>
+      <p class="small" id="privacy">Don't enter names or private details.</p>
+      <div class="examples">
+        <h3>Or start from an example</h3>
+        <ul id="examples"></ul>
+      </div>
+    </form>
+  </section>
+
+  <section class="row" id="demo" aria-labelledby="demo-title" hidden>
+    <h2 class="side" id="demo-title">Pick a question</h2>
+    <div>
+      <p class="recorded">Recorded answers from the real system. <a href="https://github.com/grv-io/legal-ai">Run it yourself</a> to ask your own.</p>
+      <ul class="picks" id="picks"></ul>
+    </div>
+  </section>
+
+  <section class="row" id="working" aria-labelledby="working-title" hidden>
+    <h2 class="side" id="working-title">Working</h2>
+    <div>
+      <ol class="steps" id="steps"></ol>
+      <p class="now"><span id="now"></span> <span class="clock" id="clock" aria-hidden="true"></span></p>
+      <div class="pen" aria-hidden="true"><i></i></div>
+      <p class="small" id="patience"></p>
+      <button class="plain" id="stop" type="button">Stop</button>
+    </div>
+  </section>
+
+  <div id="result"></div>
+  <p class="sr" id="live" role="status"></p>
+</main>
+
+<footer>
+  <p>This is information about the law, not legal advice.</p>
+  <p>It covers the Indian Penal Code, 1860 and the Bharatiya Nyaya Sanhita, 2023. It doesn't cover other laws, state amendments or court procedure.</p>
+</footer>
+</body>
+</html>
