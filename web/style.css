@@ -158,3 +158,4 @@ footer p:first-child{font-weight:600;color:var(--ink);font-size:17px}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
+.warning{margin:0 0 12px;padding:14px 18px;border-left:6px solid var(--ink);background:#fff;font-size:18px;max-width:46em}

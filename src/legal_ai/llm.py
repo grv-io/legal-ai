@@ -79,6 +79,11 @@ def ask(question, **settings):
     return response.json()["message"]["content"].strip()
 
 
+def unload():
+    """Take the local model out of memory. Its server keeps old prompts and can grow to 16 GB."""
+    CLIENT.post(f"{OLLAMA_URL}/api/generate", json={"model": MODEL, "keep_alive": 0})
+
+
 def ask_json(question, schema, **settings):
     """Ask for an answer in a fixed JSON shape. Returns None if it was cut off or broken."""
     try:

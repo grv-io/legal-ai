@@ -326,7 +326,9 @@ function showAnswer(answer, asked, recorded) {
     const law = lawRow(answer);
     const points = pointsRow(answer);
     points.node.lastChild.append(...[removedFold(answer), traceFold(answer)].filter(Boolean));
-    nodes.push(law.node, points.node);
+    const warnings = list(answer.warnings);
+    const warned = warnings.length ? row("Before you rely on this", ...warnings.map((text) => el("p", "warning", text))) : null;
+    nodes.push(...[law.node, warned, points.node].filter(Boolean));
     law.node.classList.add("answer");
     showResult(nodes, law.heading);
     points.openFirst();

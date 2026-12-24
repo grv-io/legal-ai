@@ -15,13 +15,15 @@ import time
 from datetime import date
 from pathlib import Path
 
+import httpx
+
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
 from legal_ai.answer import SYSTEM, Point, schema_for  # noqa: E402
 from legal_ai.check import check_answer  # noqa: E402
 from legal_ai.evalset import load_questions  # noqa: E402
-from legal_ai.llm import ask_json  # noqa: E402
+from legal_ai.llm import ask_json, unload  # noqa: E402
 from legal_ai.pipeline import Answer, answer_question  # noqa: E402
 from legal_ai.search import Searcher  # noqa: E402
 
@@ -87,6 +89,12 @@ def summarise(rows, questions):
     }
 
 
+def answer_one(version, question, searcher):
+    if version == "closed":
+        return closed_book(question)
+    return answer_question(question, searcher, today=TODAY, **(BASIC if version == "basic" else {}))
+
+
 def main():
     version, split = sys.argv[1], sys.argv[2]
     limit = float(sys.argv[3]) if len(sys.argv) > 3 else float("inf")      # stop after this many seconds
@@ -102,16 +110,21 @@ def main():
         if time.time() - began > limit:
             break
         start = time.time()
-        if version == "closed":
-            answer = closed_book(q.question)
-        else:
-            answer = answer_question(q.question, searcher, today=TODAY, **(BASIC if version == "basic" else {}))
+        try:
+            answer = answer_one(version, q.question, searcher)
+        except httpx.TimeoutException:
+            print(q.id, "timed out, trying again", flush=True)
+            unload()
+            start = time.time()
+            answer = answer_one(version, q.question, searcher)
         if version != "full":
             check_answer(answer.points, answer.sources, q.question)     # record the problems, but still show the points
         row = answer.as_dict() | {"id": q.id, "kind": q.kind, "seconds": round(time.time() - start, 1)}
         rows.append(row)
         report = {"summary": summarise(rows, questions), "rows": rows}
         path.write_text(json.dumps(report, indent=1, ensure_ascii=False), encoding="utf-8", newline="\n")
+        if len(rows) % 10 == 0:
+            unload()
         print(q.id, answer.status, [p.section for p in answer.points], "wanted", q.sections, f"{row['seconds']}s", flush=True)
     print(json.dumps(summarise(rows, questions), indent=1))
 
