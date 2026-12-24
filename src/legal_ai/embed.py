@@ -17,13 +17,17 @@ QUERY_HINT = {
 DOCUMENT_HINT = {"nomic-embed-text": "search_document: ", "qwen3-embedding:0.6b": ""}
 
 
-def embed(texts, model=EMBED_MODEL):
+# One question embeds in 0.1 s on the CPU. That leaves the graphics card to the language model.
+ON_CPU = {"num_gpu": 0, "num_ctx": 1024}
+
+
+def embed(texts, model=EMBED_MODEL, options=None):
     """One vector per text, each scaled to length 1."""
     vectors = []
     for start in range(0, len(texts), BATCH):
         response = CLIENT.post(
             f"{OLLAMA_URL}/api/embed",
-            json={"model": model, "input": texts[start:start + BATCH]},
+            json={"model": model, "input": texts[start:start + BATCH], "options": options or {}},
         )
         response.raise_for_status()
         vectors.extend(response.json()["embeddings"])
@@ -41,4 +45,4 @@ def embed_documents(texts, model=EMBED_MODEL):
 
 
 def embed_query(text, model=EMBED_MODEL):
-    return embed([QUERY_HINT.get(model, "") + text], model)[0]
+    return embed([QUERY_HINT.get(model, "") + text], model, ON_CPU)[0]
