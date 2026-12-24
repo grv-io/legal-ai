@@ -2,6 +2,8 @@
 
 from dataclasses import dataclass, field
 
+from .acts import load_sections
+from .companions import add_companions, find_companions
 from .embed import EMBED_MODEL
 from .fusion import fuse
 from .keyword_search import KeywordIndex
@@ -30,11 +32,13 @@ class Searcher:
     def __init__(self, chunks=None, model=EMBED_MODEL, vectors=None, keywords=None):
         chunks = chunks or load_chunks()
         self.first_chunk = {c.id: c for c in chunks if "#" not in c.id}
+        self.companions = find_companions(load_sections("BNS")) | find_companions(load_sections("IPC"))
         self.vectors = vectors or VectorIndex.build(chunks, model)
         self.keywords = keywords or KeywordIndex(chunks)
 
     def search(self, question, k=5, offence_date=None, today=None,
-               law_filter=True, lookup=True, use_keywords=True, use_rephrase=True, use_rerank=USE_RERANK):
+               law_filter=True, lookup=True, use_keywords=True, use_rephrase=True, use_rerank=USE_RERANK,
+               companions=True):
         law = pick_law(question, offence_date, today)
         result = SearchResult([], law)
 
@@ -61,6 +65,9 @@ class Searcher:
             found = run_and_merge(searches, acts)
             if use_rerank:
                 found = rerank(question, found[:RERANK_DEPTH]) + found[RERANK_DEPTH:]
+            if companions:
+                chunk_for = self.first_chunk | {c.section_id: c for c in found}
+                found = [chunk_for[i] for i in add_companions([c.section_id for c in found], self.companions)]
             lists.append(found)
         result.chunks = take_turns(lists)[:k]
         return result
