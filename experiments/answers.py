@@ -9,6 +9,7 @@ It saves after every question, so you can stop it and run it again to continue.
 """
 
 import json
+import re
 import sys
 import time
 from datetime import date
@@ -34,11 +35,17 @@ CLOSED_SYSTEM = SYSTEM.replace(
     "No sections are given, so answer from memory and quote the section as you remember it.")
 
 
+def clean_id(text):
+    """"BNS 303(2)" and "Section 303 of the BNS" both mean BNS-303."""
+    act, number = re.search(r"BNS|IPC", text, re.I), re.search(r"\d+[A-Z]{0,2}\b", text)
+    return f"{act[0].upper()}-{number[0]}" if act and number else text
+
+
 def closed_book(question):
     reply = ask_json(question, schema_for(None), system=CLOSED_SYSTEM, max_tokens=700) or {"can_answer": False, "points": []}
     points = [Point(**p) for p in reply["points"]] if reply["can_answer"] else []
     for p in points:
-        p.section = p.section.replace(" ", "-")
+        p.section = clean_id(p.section)
     return Answer(question, "answered" if points else "refused", points=points, sources=[p.section for p in points])
 
 
@@ -56,16 +63,21 @@ def summarise(rows, questions):
         return {p["section"] for p in r["points"]}
 
     def is_wrong_law(r):
-        q = by_id[r["id"]]
-        return q.act and any(not c.startswith(q.act) for c in cited(r))
+        return any(not c.startswith(by_id[r["id"]].act) for c in cited(r))
+
+    dated = [r for r in answered if by_id[r["id"]].act]
+    citations = [(r["id"], c) for r in answered for c in cited(r)]
 
     return {
         "questions": len(rows),
         "answerable": len(can),
-        "right_section_percent": share([r for r in can if cited(r) & set(by_id[r["id"]].sections)], can),
+        "right_section_percent": round(
+            100 * sum(len(cited(r) & set(by_id[r["id"]].sections)) / len(by_id[r["id"]].sections) for r in can) / len(can), 1),
         "right_section_first_percent": share(
             [r for r in can if r["points"] and r["points"][0]["section"] in by_id[r["id"]].sections], can),
-        "wrong_law_percent": share([r for r in answered if is_wrong_law(r)], answered),
+        "wrong_law_percent": share([r for r in dated if is_wrong_law(r)], dated),
+        "acceptable_citations_percent": share(
+            [c for i, c in citations if c in by_id[i].sections + by_id[i].also_ok], citations),
         "wrongly_refused_percent": share([r for r in can if r["status"] == "refused"], can),
         "unanswerable": len(cannot),
         "correctly_refused_percent": share([r for r in cannot if r["status"] == "refused"], cannot),
