@@ -12,20 +12,25 @@ the offence date, and proves every answer with the exact section.
 - A results table showing what each added part did to the scores, including failures.
 
 ## Scope
-- **In:** BNS 2023, IPC 1860, IPC-BNS mapping, English questions.
-- **Out of version 1:** court judgments, BNSS, BSA, Hindi, fine-tuning, user accounts.
+- **In:** BNS 2023, IPC 1860, English questions.
+- **Out of version 1:** court judgments, BNSS, BSA, Hindi, an IPC to BNS
+  conversion table, fine-tuning, user accounts.
 - **Never:** claim "zero hallucination", give legal advice, copy commercial law books,
   or report a number we did not measure.
 
 ## How a question is answered
-1. Understand: pull out the topic and offence date. No date: ask, or show both laws.
-2. Pick the law in plain code: before 1 July 2024 is IPC, otherwise BNS. An offence that
-   continues across that date is flagged, not guessed.
-3. Search by meaning (vectors) and exact words (BM25).
-4. Rerank and keep about 5 sections.
-5. Too weak: rewrite the query and retry once, then say "I don't know".
-6. Answer using only those sections.
-7. Verify: code checks the section exists and fits the date; an LLM checks support.
+1. Pick the law in plain code: before 1 July 2024 is IPC, otherwise BNS. If the date is
+   missing or could fall on either side, both laws are searched and the page says so.
+2. If the question names a section, look it up directly. If it doesn't exist, say so.
+3. Rephrase the story in legal words, then search by meaning (vectors) and by exact words
+   (BM25), and merge the lists.
+4. The model re-orders the top 12. Code adds the punishment section that belongs to a
+   definition.
+5. The model writes 1 to 3 points, each with a section and an exact quote.
+6. Code checks each point: the section was given, the quote is really in it, and every
+   number is in the law or in the question. Points that fail are removed.
+7. If nothing is left, try once more: with the mistakes listed, or with a wider search.
+   After that, say "I don't know".
 
 ## Approaches considered
 | Approach | For | Against |
@@ -35,9 +40,9 @@ the offence date, and proves every answer with the exact section.
 
 ## Stack
 - Python 3.13 in a venv.
-- `qwen3:8b` and `nomic-embed-text` on Ollama. One LLM interface, so a hosted free-tier
-  model can replace the local one at deployment.
-- NumPy index first, Postgres + pgvector from step 9. FastAPI, pytest.
+- `qwen3:8b` and `qwen3-embedding:0.6b` on Ollama. One LLM interface, so a hosted model
+  can replace the local one. `nomic-embed-text` was tried first and scored lower.
+- NumPy index by default, Postgres + pgvector when `DATABASE_URL` is set. FastAPI, pytest.
 
 ## Steps
 | # | Build |
@@ -62,7 +67,8 @@ the ones used for final scores.
 ## Risks
 - **PDF text is messy:** check section counts (IPC has inserted and repealed sections, so
   511 is not the number of entries) and read a sample by hand.
-- **Mapping table errors:** spot-check against the Acts.
+- **A real quote can support a wrong conclusion:** the checks prove the words exist, not
+  that they fit the story. Measured separately by reading the answers.
 - **We write our own test answers:** ask a law student to check 20 to 30.
 - **Local model is slow:** test on a small set first.
-- **Free-tier limits change:** check them at step 10, and rate-limit the demo.
+- **Hosting a model costs money:** the public page replays recorded answers instead.
