@@ -1,7 +1,7 @@
 """The only file that talks to a language model.
 
-Everything else calls ask(). Swapping the local model for a hosted one later
-means changing this file and nothing else.
+Everything else calls ask(). By default that is a local model in Ollama. Set LLM_API_URL and
+LLM_API_KEY to use any hosted service that speaks the common "chat completions" format.
 """
 
 import json
@@ -12,6 +12,8 @@ import httpx
 # Not "localhost": on Windows that tries IPv6 first and wastes two seconds per call.
 OLLAMA_URL = os.getenv("OLLAMA_URL", "http://127.0.0.1:11434")
 MODEL = os.getenv("LLM_MODEL", "qwen3:8b")
+HOSTED_URL = os.getenv("LLM_API_URL", "")          # for example https://example.com/v1
+HOSTED_KEY = os.getenv("LLM_API_KEY", "")
 
 # How much text the model can see at once: our prompt plus its answer.
 CONTEXT_TOKENS = 6144
@@ -49,8 +51,26 @@ def build_request(question, system="", temperature=0.0, max_tokens=200, seed=7, 
     return body
 
 
+def build_hosted_request(question, system="", temperature=0.0, max_tokens=200, seed=7, schema=None):
+    """The same request in the format most hosted services use."""
+    ollama = build_request(question, system)
+    body = {"model": MODEL, "messages": ollama["messages"], "temperature": temperature,
+            "max_tokens": max_tokens, "seed": seed}
+    if schema:
+        body["response_format"] = {"type": "json_schema", "json_schema": {"name": "reply", "schema": schema}}
+    return body
+
+
 def ask(question, **settings):
     """Send one question to the model and return its answer as text."""
+    if HOSTED_URL:
+        response = CLIENT.post(
+            f"{HOSTED_URL}/chat/completions",
+            json=build_hosted_request(question, **settings),
+            headers={"Authorization": f"Bearer {HOSTED_KEY}"},
+        )
+        response.raise_for_status()
+        return response.json()["choices"][0]["message"]["content"].strip()
     response = CLIENT.post(
         f"{OLLAMA_URL}/api/chat",
         json=build_request(question, **settings),
