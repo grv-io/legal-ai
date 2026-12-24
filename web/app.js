@@ -51,7 +51,8 @@ function plainWithMap(parts) {
   let plain = "";
   const map = [];
   parts.forEach((part, index) => {
-    const straight = part.replace(/[‘’]/g, "'");          // same length, so positions still match
+    const straight = part.replace(/[‘’]/g, "'")            // same length, so positions still match
+      .replace(/\((?:\d+|[a-z]|[ivx]+)\)/gi, (marker) => " ".repeat(marker.length));
     for (const word of straight.matchAll(/[A-Za-z0-9']+/g)) {
       if (plain) { plain += " "; map.push(null); }
       for (let i = 0; i < word[0].length; i++) map.push([index, word.index + i]);

@@ -93,7 +93,7 @@ def review(draft, result, check, log):
         return [], ""
     if not check:
         return draft.points, ""
-    passed = check_answer(draft.points, result.sources)
+    passed = check_answer(draft.points, result.sources, result.question)
     failed = [p for p in draft.points if p.problems]
     result.removed.extend(failed)
     log("check", f"{len(passed)} of {len(draft.points)} points passed")

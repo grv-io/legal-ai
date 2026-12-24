@@ -18,7 +18,7 @@ Reply in JSON:
   - "section": the id of the one section that proves it, such as "BNS-303".
   - "quote": 5 to 25 words in a row, copied exactly from that section. Don't shorten it with "...".
 
-Start with the offence that fits best. When a punishment is asked, or the question asks what can happen to someone, give the longest jail term and the fine exactly as the section says.
+Start with the offence that fits best. Some sections only apply to special facts, such as a certain weapon, place or kind of case. Use them only if the story has those facts. When a punishment is asked, or the question asks what can happen to someone, give the longest jail term and the fine exactly as the section says.
 If sections from both laws are given because the date is unknown, make points for each law."""
 
 def schema_for(section_ids):

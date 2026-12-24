@@ -41,7 +41,7 @@ def build_graph(searcher, today=None):
         draft, given = state["draft"], [c.section_id for c in state["found"].chunks]
         if not draft.can_answer:
             return {"passed": [], "feedback": ""}
-        passed = check_answer(draft.points, given)
+        passed = check_answer(draft.points, given, state["question"])
         failed = [p for p in draft.points if p.problems]
         return {"passed": passed, "removed": state.get("removed", []) + failed,
                 "feedback": "\n".join(problem for p in failed for problem in p.problems)}

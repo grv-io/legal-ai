@@ -3,7 +3,7 @@
 A model can't be trusted to check its own work, but these three questions have exact answers:
 1. Is the cited section one of the sections we gave the model?
 2. Do the quoted words really appear in that section?
-3. Does every number in the point appear in that section?
+3. Does every number in the point appear in that section, or in the user's own question?
 """
 
 import re
@@ -19,8 +19,9 @@ MIN_QUOTE_WORDS = 4
 
 
 def plain(text):
-    """Lower case, straight quotes, single spaces, so only the words are compared."""
+    """Lower case, no punctuation or list markers like "(i)", so only the words are compared."""
     text = text.lower().replace("’", "'").replace("‘", "'")
+    text = re.sub(r"\((?:\d+|[a-z]|[ivx]+)\)", " ", text)
     return " ".join(re.findall(r"[a-z0-9']+", text))
 
 
@@ -68,7 +69,7 @@ def quote_is_real(quote, law):
     return True
 
 
-def check_point(point, allowed_ids):
+def check_point(point, allowed_ids, question=""):
     """Return a list of problems. An empty list means every check passed."""
     section = section_by_id(point.section)
     if point.section not in allowed_ids or section is None:
@@ -79,15 +80,15 @@ def check_point(point, allowed_ids):
         problems.append(f"The quote from {point.section} is too short to prove anything.")
     elif not quote_is_real(point.quote, law):
         problems.append(f'These words are not in {point.section}: "{point.quote}"')
-    missing = claimed_numbers(point.text) - numbers(law)
+    missing = claimed_numbers(point.text) - numbers(law) - numbers(question)
     if missing:
         listed = ", ".join(str(n) for n in sorted(missing))
         problems.append(f"{point.section} does not contain the number {listed}.")
     return problems
 
 
-def check_answer(points, allowed_ids):
+def check_answer(points, allowed_ids, question=""):
     """Record problems on each point and return the points that passed."""
     for point in points:
-        point.problems = check_point(point, allowed_ids)
+        point.problems = check_point(point, allowed_ids, question)
     return [p for p in points if not p.problems]

@@ -31,6 +31,16 @@ def test_real_quote_with_a_wrong_number_in_the_text():
     assert "number 12" in check_point(bad, GIVEN)[0]
 
 
+def test_numbers_from_the_question_are_allowed():
+    point = Point("Stealing a phone worth 30,000 rupees is theft.", "BNS-303", QUOTE)
+    assert check_point(point, GIVEN) and check_point(point, GIVEN, "They took my phone, it cost 30,000") == []
+
+
+def test_list_markers_do_not_matter():
+    point = Point("Bribery.", "BNS-170", "Whoever gives a gratification to any person")     # the law has "Whoever (i) gives"
+    assert check_point(point, ["BNS-170"]) == []
+
+
 def test_a_quote_may_skip_words_but_not_change_their_order():
     skipped = "whoever commits theft ... imprisonment of either description ... three years"
     assert check_point(Point("Theft.", "BNS-303", skipped), GIVEN) == []
