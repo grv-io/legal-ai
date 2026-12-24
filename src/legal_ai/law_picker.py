@@ -18,6 +18,9 @@ MONTHS |= {name.lower(): n for n, name in enumerate(calendar.month_abbr) if name
 MONTH = "(" + "|".join(sorted(MONTHS, key=len, reverse=True)) + r")\.?"
 YEAR = r"((?:18|19|20)\d\d)"
 
+LONG_AGO = date(1860, 1, 1)
+DIRECTION = re.compile(r"\b(after|since|before)\s+(?:the\s+)?(?:\S+\s+)?$")
+
 NAMED = {
     "BNS": re.compile(r"\bBNS\b|Bharatiya Nyaya Sanhita|\bnew (?:criminal )?law\b|\bnew (?:penal )?code\b", re.I),
     "IPC": re.compile(r"\bIPC\b|Indian Penal Code|\bold (?:criminal )?law\b|\bold (?:penal )?code\b", re.I),
@@ -39,10 +42,15 @@ def month_range(year, month):
 
 
 def find_dates(text, today=None):
-    """Every date in the text as (earliest, latest). "March 2024" becomes 1 to 31 March."""
+    """Every date in the text as (earliest, latest). "March 2024" becomes 1 to 31 March.
+
+    "after March 2024" runs up to today, and "before March 2024" starts long ago.
+    """
     today = today or date.today()
     text = text.lower()
-    found = []
+    # "from May to August 2024" -> "from May 2024 to August 2024"
+    text = re.sub(rf"\b{MONTH} (to|and|till|until|through|-) {MONTH} {YEAR}\b", r"\1 \4 \2 \3 \4", text)
+    found, after, before = [], [], []
 
     def take(pattern, build):
         """Record matches and blank them out, so "5 March 2024" isn't read again as "2024"."""
@@ -50,9 +58,19 @@ def find_dates(text, today=None):
 
         def use(match):
             try:
-                found.append(build(match))
+                earliest, latest = build(match)
             except ValueError:      # a date that doesn't exist, such as 31 June
                 return match.group(0)
+            direction = DIRECTION.search(match.string[:match.start()] + " " + match.group(0).split()[0] + " ")
+            word = direction[1] if direction else ""
+            if word == "after":
+                after.append(latest + timedelta(1))
+            elif word == "since":
+                after.append(earliest)
+            elif word == "before":
+                before.append(earliest - timedelta(1))
+            else:
+                found.append((earliest, latest))
             return " "
 
         text = re.sub(pattern, use, text)
@@ -73,6 +91,10 @@ def find_dates(text, today=None):
     take(r"\blast week\b", lambda m: (today - timedelta(14), today))
     take(r"\blast month\b", lambda m: (today - timedelta(62), today))
     take(r"\blast year\b", lambda m: (date(today.year - 1, 1, 1), date(today.year - 1, 12, 31)))
+    if after and before and max(after) <= min(before):
+        found.append((max(after), min(before)))         # "after 2023 but before May 2024"
+    else:
+        found += [(d, max(d, today)) for d in after] + [(LONG_AGO, d) for d in before]
     return found
 
 

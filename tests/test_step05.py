@@ -23,6 +23,16 @@ TODAY = date(2026, 12, 25)
     ("What is theft under the new law?", ["BNS"]),
     ("Compare IPC and BNS on theft", ["BNS", "IPC"]),
     ("It went on from May 2024 to August 2024", ["BNS", "IPC"]),
+    ("It went on from May to August 2024", ["BNS", "IPC"]),
+    ("It happened between January and March 2024", ["IPC"]),
+    ("It happened after 2023", ["BNS", "IPC"]),
+    ("It happened after June 2024", ["BNS"]),
+    ("It happened before 2025", ["BNS", "IPC"]),
+    ("It happened before 1 July 2024", ["IPC"]),
+    ("It happened after 2023 but before May 2024", ["IPC"]),
+    ("He has been doing this since March 2024", ["BNS", "IPC"]),    # still going on
+    ("He has been doing this since March 2025", ["BNS"]),
+    ("It went on from January 2025 until March 2025", ["BNS"]),
     ("He owes me 2023 rupees", ["BNS", "IPC"]),             # a number, not a year
 ])
 def test_law_for_question(question, acts):
