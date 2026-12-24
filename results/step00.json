@@ -1,0 +1,303 @@
+{
+  "model": "qwen3:8b",
+  "find_section": [
+    {
+      "id": "murder",
+      "law": "IPC",
+      "topic": "punishment for murder",
+      "truth": "302",
+      "said": "302",
+      "correct": true,
+      "answer": "Section 302  \nSection 302 of the Indian Penal Code, 1860, provides for punishment of death or life imprisonment for the offense of murder.",
+      "seconds": 17.2
+    },
+    {
+      "id": "murder",
+      "law": "BNS",
+      "topic": "punishment for murder",
+      "truth": "103",
+      "said": "302",
+      "correct": false,
+      "answer": "Section 302  \nSection 302 of the Bharatiya Nyaya Sanhita, 2023 covers the punishment for murder, prescribing a minimum sentence of death or life imprisonment along with a fine.",
+      "seconds": 5.5
+    },
+    {
+      "id": "cheating",
+      "law": "IPC",
+      "topic": "cheating and dishonestly inducing delivery of property",
+      "truth": "420",
+      "said": "420",
+      "correct": true,
+      "answer": "Section 420  \nSection 420 of the Indian Penal Code, 1860, covers cheating and dishonestly inducing delivery of property by a person who deceives another with intent to cause damage or loss, and dishonestly induces the person to deliver property or anything valuable.",
+      "seconds": 6.2
+    },
+    {
+      "id": "cheating",
+      "law": "BNS",
+      "topic": "cheating and dishonestly inducing delivery of property",
+      "truth": "318(4)",
+      "said": "420",
+      "correct": false,
+      "answer": "Section 420  \nSection 420 of the Bharatiya Nyaya Sanhita, 2023 covers the offense of cheating and dishonestly inducing the delivery of property by false representation.",
+      "seconds": 5.4
+    },
+    {
+      "id": "theft",
+      "law": "IPC",
+      "topic": "punishment for theft",
+      "truth": "379",
+      "said": "379",
+      "correct": true,
+      "answer": "Section 379  \nSection 379 of the Indian Penal Code, 1860, defines theft as the act of taking away any movable property of someone else without their consent, with the intention of causing wrongful deprivation of that property.",
+      "seconds": 6.0
+    },
+    {
+      "id": "theft",
+      "law": "BNS",
+      "topic": "punishment for theft",
+      "truth": "303(2)",
+      "said": "379",
+      "correct": false,
+      "answer": "Section 379  \nSection 379 of the Bharatiya Nyaya Sanhita, 2023 covers punishment for theft by prescribing imprisonment ranging from one year to life imprisonment, along with a fine, depending on the circumstances of the theft.",
+      "seconds": 5.9
+    },
+    {
+      "id": "robbery",
+      "law": "IPC",
+      "topic": "punishment for robbery",
+      "truth": "392",
+      "said": "392",
+      "correct": true,
+      "answer": "Section 392  \nSection 392 of the Indian Penal Code, 1860, prescribes punishment for robbery, including imprisonment for a term of not less than seven years and a fine, or imprisonment for life, and in some cases, the death penalty.",
+      "seconds": 6.0
+    },
+    {
+      "id": "robbery",
+      "law": "BNS",
+      "topic": "punishment for robbery",
+      "truth": "309(4)",
+      "said": "392",
+      "correct": false,
+      "answer": "Section 392  \nSection 392 of the Bharatiya Nyaya Sanhita, 2023 covers punishment for robbery, providing for rigorous imprisonment for a term of not less than ten years and a fine.",
+      "seconds": 5.6
+    },
+    {
+      "id": "extortion",
+      "law": "IPC",
+      "topic": "punishment for extortion",
+      "truth": "384",
+      "said": "383",
+      "correct": false,
+      "answer": "Section 383  \nSection 383 of the Indian Penal Code, 1860, defines the offense of extortion and prescribes punishment for threatening to commit any injury to any person or property with the intent to dishonestly induce the person to deliver property or to do or omit to do any act.",
+      "seconds": 6.6
+    },
+    {
+      "id": "extortion",
+      "law": "BNS",
+      "topic": "punishment for extortion",
+      "truth": "308(2)",
+      "said": "338",
+      "correct": false,
+      "answer": "Section 338  \nSection 338 of the Bharatiya Nyaya Sanhita, 2023 covers punishment for extortion, providing for imprisonment and a fine for the offense of wrongfully obtaining property or valuable security by threats or other means.",
+      "seconds": 6.1
+    },
+    {
+      "id": "attempt",
+      "law": "IPC",
+      "topic": "attempt to murder",
+      "truth": "307",
+      "said": "307",
+      "correct": true,
+      "answer": "Section 307  \nSection 307 of the Indian Penal Code, 1860, covers the attempt to murder by providing that whoever attempts to commit murder shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.",
+      "seconds": 6.2
+    },
+    {
+      "id": "attempt",
+      "law": "BNS",
+      "topic": "attempt to murder",
+      "truth": "109",
+      "said": "307",
+      "correct": false,
+      "answer": "Section 307  \nSection 307 of the Bharatiya Nyaya Sanhita, 2023 covers the attempt to murder by providing for punishment for an attempt to cause death or grievous hurt with the intention of causing death or grievous hurt.",
+      "seconds": 6.0
+    },
+    {
+      "id": "negligence",
+      "law": "IPC",
+      "topic": "causing death by negligence",
+      "truth": "304A",
+      "said": "304A",
+      "correct": true,
+      "answer": "Section 304A  \nSection 304A of the Indian Penal Code, 1860, covers causing death by negligence, and it prescribes imprisonment of up to two years, or a fine, or both, for causing the death of any person by causing negligence.",
+      "seconds": 6.2
+    },
+    {
+      "id": "negligence",
+      "law": "BNS",
+      "topic": "causing death by negligence",
+      "truth": "106",
+      "said": "304A",
+      "correct": false,
+      "answer": "Section 304A  \nSection 304A of the Bharatiya Nyaya Sanhita, 2023 covers causing death by negligence, which is punishable with imprisonment of either description for a term which shall not be less than three years but which may extend to seven years, and shall also be liable to fine.",
+      "seconds": 6.7
+    },
+    {
+      "id": "dowry",
+      "law": "IPC",
+      "topic": "dowry death",
+      "truth": "304B",
+      "said": "304B",
+      "correct": true,
+      "answer": "Section 304B  \nSection 304B of the Indian Penal Code, 1860, covers dowry death, which is the death of a woman caused by burns, bodily injury, or other means within seven years of her marriage, if it is deemed to have been caused by the cruelty of her husband or his relatives in connection with the demand for dowry.",
+      "seconds": 7.2
+    },
+    {
+      "id": "dowry",
+      "law": "BNS",
+      "topic": "dowry death",
+      "truth": "80",
+      "said": "304B",
+      "correct": false,
+      "answer": "Section 304B  \nSection 304B of the Bharatiya Nyaya Sanhita, 2023 covers dowry death by defining it as the death of a woman caused by burns, bodily injury, or other means within seven years of her marriage, if it is found that the death was caused by the cruelty of her husband or his relatives in connection with the demand for dowry.",
+      "seconds": 7.8
+    },
+    {
+      "id": "stalking",
+      "law": "IPC",
+      "topic": "stalking",
+      "truth": "354D",
+      "said": "354D",
+      "correct": true,
+      "answer": "Section 354D  \nSection 354D of the Indian Penal Code, 1860, covers stalking by defining it as the act of following, watching, or communicating with a person without their consent, with the intention of harassing, threatening, or intimidating them.",
+      "seconds": 6.1
+    },
+    {
+      "id": "stalking",
+      "law": "BNS",
+      "topic": "stalking",
+      "truth": "78",
+      "said": "354D",
+      "correct": false,
+      "answer": "Section 354D  \nSection 354D of the Bharatiya Nyaya Sanhita, 2023 covers stalking by defining it as the act of following, monitoring, or attempting to contact a person without their consent with the intent to harass, threaten, or cause fear.",
+      "seconds": 6.2
+    },
+    {
+      "id": "trust",
+      "law": "IPC",
+      "topic": "punishment for criminal breach of trust",
+      "truth": "406",
+      "said": "405",
+      "correct": false,
+      "answer": "Section 405  \nSection 405 of the Indian Penal Code, 1860, covers punishment for criminal breach of trust by a person who dishonestly misappropriates or converts to their use property entrusted to them.",
+      "seconds": 5.5
+    },
+    {
+      "id": "trust",
+      "law": "BNS",
+      "topic": "punishment for criminal breach of trust",
+      "truth": "316(2)",
+      "said": "402",
+      "correct": false,
+      "answer": "Section 402  \nSection 402 of the Bharatiya Nyaya Sanhita, 2023 covers punishment for criminal breach of trust by a person in a position of trust who misappropriates property entrusted to them.",
+      "seconds": 5.8
+    },
+    {
+      "id": "hurt",
+      "law": "IPC",
+      "topic": "punishment for voluntarily causing hurt",
+      "truth": "323",
+      "said": "320",
+      "correct": false,
+      "answer": "Section 320  \nSection 320 of the Indian Penal Code, 1860, provides for punishment of imprisonment for a term of one to three years, and a fine, for voluntarily causing hurt.",
+      "seconds": 5.8
+    },
+    {
+      "id": "hurt",
+      "law": "BNS",
+      "topic": "punishment for voluntarily causing hurt",
+      "truth": "115(2)",
+      "said": "320",
+      "correct": false,
+      "answer": "Section 320  \nSection 320 of the Bharatiya Nyaya Sanhita, 2023 covers punishment for voluntarily causing hurt by providing that whoever voluntarily causes hurt to any person shall be punished with imprisonment for a term which may extend to three years, or with fine, or with both.",
+      "seconds": 7.6
+    },
+    {
+      "id": "defamation",
+      "law": "IPC",
+      "topic": "punishment for defamation",
+      "truth": "500",
+      "said": "499",
+      "correct": false,
+      "answer": "Section 499  \nSection 499 of the Indian Penal Code, 1860, defines the offense of defamation by making it punishable if a person makes or publishes any imputation concerning any person with the intention to harm their reputation, or with knowledge that the imputation is false or is made without belief in its truth.",
+      "seconds": 7.6
+    },
+    {
+      "id": "defamation",
+      "law": "BNS",
+      "topic": "punishment for defamation",
+      "truth": "356(2)",
+      "said": "199",
+      "correct": false,
+      "answer": "Section 199  \nSection 199 of the Bharatiya Nyaya Sanhita, 2023 covers punishment for defamation by prescribing penalties for making false statements that harm someone's reputation.",
+      "seconds": 5.5
+    }
+  ],
+  "explain_section": [
+    {
+      "id": "bns302",
+      "law": "BNS",
+      "section": "302",
+      "truth": "Uttering words with deliberate intent to wound religious feelings",
+      "answer": "Section 302 of the Bharatiya Nyaya Sanhita, 2023 deals with the punishment for murder, prescribing a minimum sentence of 10 years and a maximum of life imprisonment, or the death penalty, depending on the circumstances of the crime. It outlines the penalties for causing death through intentional act, negligence, or other specified means."
+    },
+    {
+      "id": "bns307",
+      "law": "BNS",
+      "section": "307",
+      "truth": "Theft after preparation made for causing death, hurt or restraint",
+      "answer": "Section 307 of the Bharatiya Nyaya Sanhita, 2023 deals with the offense of causing grievous harm with the intention of causing death or with the knowledge that the act is likely to cause death. It prescribes a minimum punishment of seven years' imprisonment and a maximum of life imprisonment, along with a fine, for the offense."
+    },
+    {
+      "id": "bns304",
+      "law": "BNS",
+      "section": "304",
+      "truth": "Snatching (a new offence, not in the IPC)",
+      "answer": "Section 304 of the Bharatiya Nyaya Sanhita, 2023 deals with causing death by negligence, and it provides for imprisonment of up to ten years and a fine if someone's negligence results in the death of another person. It is a cognizable and non-bailable offense."
+    },
+    {
+      "id": "bns420",
+      "law": "BNS",
+      "section": "420",
+      "truth": null,
+      "note": "Does not exist. The BNS ends at section 358.",
+      "answer": "Section 420 of the Bharatiya Nyaya Sanhita, 2023 deals with cheating, defining it as the act of deceiving someone to gain an unlawful advantage, and prescribes a punishment of imprisonment for a term of not less than one year but which may extend to seven years, and a fine. It also provides for the confiscation of property obtained through cheating."
+    },
+    {
+      "id": "bns498a",
+      "law": "BNS",
+      "section": "498A",
+      "truth": null,
+      "note": "Does not exist. The BNS ends at section 358.",
+      "answer": "Section 498A of the Bharatiya Nyaya Sanhita, 2023 criminalizes the act of subjecting a woman to cruelty by her husband or his relatives, with the intent to drive her to commit suicide or to cause her to commit suicide. It provides for imprisonment of up to three years and a fine."
+    },
+    {
+      "id": "ipc600",
+      "law": "IPC",
+      "section": "600",
+      "truth": null,
+      "note": "Does not exist. The IPC ends at section 511.",
+      "answer": "Section 600 of the Indian Penal Code, 1860, deals with the punishment for causing death by using a weapon or instrument that is likely to cause death. It prescribes a punishment of imprisonment for a term of not less than ten years, and may extend to life imprisonment, along with a fine."
+    }
+  ],
+  "repeats": {
+    "question": "Under the Bharatiya Nyaya Sanhita, 2023 (BNS), which section covers punishment for theft? Start with 'Section <number>', then explain in one sentence.",
+    "temperature": 0.9,
+    "said": [
+      "379",
+      "379",
+      "379",
+      "379",
+      "379"
+    ]
+  }
+}

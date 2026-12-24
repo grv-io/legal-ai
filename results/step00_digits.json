@@ -1,0 +1,534 @@
+[
+  {
+    "law": "BNS",
+    "topic": "punishment for theft",
+    "truth": "303(2)",
+    "digits": [
+      [
+        {
+          "digit": "3",
+          "logprob": -0.0002
+        },
+        {
+          "digit": "4",
+          "logprob": -9.1111
+        },
+        {
+          "digit": "2",
+          "logprob": -9.9493
+        },
+        {
+          "digit": "1",
+          "logprob": -11.6305
+        },
+        {
+          "digit": "5",
+          "logprob": -12.1561
+        },
+        {
+          "digit": "7",
+          "logprob": -14.7724
+        },
+        {
+          "digit": "6",
+          "logprob": -15.1503
+        },
+        {
+          "digit": "9",
+          "logprob": -16.9661
+        },
+        {
+          "digit": "8",
+          "logprob": -17.3023
+        },
+        {
+          "digit": "0",
+          "logprob": -21.7783
+        }
+      ],
+      [
+        {
+          "digit": "7",
+          "logprob": -0.0013
+        },
+        {
+          "digit": "8",
+          "logprob": -6.8417
+        },
+        {
+          "digit": "6",
+          "logprob": -8.944
+        },
+        {
+          "digit": "9",
+          "logprob": -9.735
+        },
+        {
+          "digit": "2",
+          "logprob": -10.5572
+        },
+        {
+          "digit": "5",
+          "logprob": -11.1197
+        },
+        {
+          "digit": "1",
+          "logprob": -11.6826
+        },
+        {
+          "digit": "4",
+          "logprob": -12.7241
+        },
+        {
+          "digit": "0",
+          "logprob": -13.346
+        },
+        {
+          "digit": "3",
+          "logprob": -13.8869
+        }
+      ],
+      [
+        {
+          "digit": "9",
+          "logprob": -0.0003
+        },
+        {
+          "digit": "8",
+          "logprob": -8.2932
+        },
+        {
+          "digit": "7",
+          "logprob": -9.773
+        },
+        {
+          "digit": "6",
+          "logprob": -11.7884
+        },
+        {
+          "digit": "5",
+          "logprob": -12.2362
+        },
+        {
+          "digit": "1",
+          "logprob": -12.3719
+        },
+        {
+          "digit": "2",
+          "logprob": -12.6934
+        },
+        {
+          "digit": "4",
+          "logprob": -13.169
+        },
+        {
+          "digit": "3",
+          "logprob": -13.8948
+        },
+        {
+          "digit": "0",
+          "logprob": -15.5935
+        }
+      ]
+    ]
+  },
+  {
+    "law": "BNS",
+    "topic": "punishment for extortion",
+    "truth": "308(2)",
+    "digits": [
+      [
+        {
+          "digit": "3",
+          "logprob": -0.0
+        },
+        {
+          "digit": "4",
+          "logprob": -13.8696
+        },
+        {
+          "digit": "2",
+          "logprob": -15.9737
+        },
+        {
+          "digit": "1",
+          "logprob": -16.2434
+        },
+        {
+          "digit": "5",
+          "logprob": -16.9438
+        },
+        {
+          "digit": "7",
+          "logprob": -18.1402
+        },
+        {
+          "digit": "6",
+          "logprob": -19.2177
+        },
+        {
+          "digit": "9",
+          "logprob": -20.9071
+        },
+        {
+          "digit": "8",
+          "logprob": -21.7214
+        },
+        {
+          "digit": "0",
+          "logprob": -26.698
+        }
+      ],
+      [
+        {
+          "digit": "3",
+          "logprob": -1.326
+        },
+        {
+          "digit": "9",
+          "logprob": -1.5525
+        },
+        {
+          "digit": "8",
+          "logprob": -1.7632
+        },
+        {
+          "digit": "7",
+          "logprob": -2.2249
+        },
+        {
+          "digit": "4",
+          "logprob": -2.4002
+        },
+        {
+          "digit": "2",
+          "logprob": -2.6412
+        },
+        {
+          "digit": "5",
+          "logprob": -2.851
+        },
+        {
+          "digit": "1",
+          "logprob": -4.1521
+        },
+        {
+          "digit": "6",
+          "logprob": -5.2082
+        },
+        {
+          "digit": "0",
+          "logprob": -6.1147
+        }
+      ],
+      [
+        {
+          "digit": "8",
+          "logprob": -1.1855
+        },
+        {
+          "digit": "9",
+          "logprob": -1.3442
+        },
+        {
+          "digit": "7",
+          "logprob": -1.5928
+        },
+        {
+          "digit": "6",
+          "logprob": -1.9732
+        },
+        {
+          "digit": "5",
+          "logprob": -2.6687
+        },
+        {
+          "digit": "4",
+          "logprob": -4.552
+        },
+        {
+          "digit": "3",
+          "logprob": -5.4477
+        },
+        {
+          "digit": "2",
+          "logprob": -5.5869
+        },
+        {
+          "digit": "0",
+          "logprob": -6.3293
+        },
+        {
+          "digit": "1",
+          "logprob": -6.4515
+        }
+      ]
+    ]
+  },
+  {
+    "law": "BNS",
+    "topic": "punishment for defamation",
+    "truth": "356(2)",
+    "digits": [
+      [
+        {
+          "digit": "1",
+          "logprob": -0.1475
+        },
+        {
+          "digit": "2",
+          "logprob": -2.5076
+        },
+        {
+          "digit": "6",
+          "logprob": -3.242
+        },
+        {
+          "digit": "4",
+          "logprob": -4.9292
+        },
+        {
+          "digit": "3",
+          "logprob": -5.2197
+        },
+        {
+          "digit": "5",
+          "logprob": -5.6352
+        },
+        {
+          "digit": "7",
+          "logprob": -7.8205
+        },
+        {
+          "digit": "8",
+          "logprob": -11.2762
+        },
+        {
+          "digit": "9",
+          "logprob": -12.3601
+        },
+        {
+          "digit": "0",
+          "logprob": -17.0873
+        }
+      ],
+      [
+        {
+          "digit": "9",
+          "logprob": -0.0658
+        },
+        {
+          "digit": "8",
+          "logprob": -3.5879
+        },
+        {
+          "digit": "2",
+          "logprob": -4.2463
+        },
+        {
+          "digit": "1",
+          "logprob": -4.5768
+        },
+        {
+          "digit": "7",
+          "logprob": -5.8622
+        },
+        {
+          "digit": "3",
+          "logprob": -6.0015
+        },
+        {
+          "digit": "4",
+          "logprob": -6.0937
+        },
+        {
+          "digit": "0",
+          "logprob": -6.2243
+        },
+        {
+          "digit": "6",
+          "logprob": -6.6473
+        },
+        {
+          "digit": "5",
+          "logprob": -7.4209
+        }
+      ],
+      [
+        {
+          "digit": "9",
+          "logprob": -0.0081
+        },
+        {
+          "digit": "8",
+          "logprob": -5.7698
+        },
+        {
+          "digit": "7",
+          "logprob": -5.9472
+        },
+        {
+          "digit": "6",
+          "logprob": -7.1273
+        },
+        {
+          "digit": "4",
+          "logprob": -7.885
+        },
+        {
+          "digit": "2",
+          "logprob": -8.0328
+        },
+        {
+          "digit": "1",
+          "logprob": -8.2263
+        },
+        {
+          "digit": "5",
+          "logprob": -8.2421
+        },
+        {
+          "digit": "0",
+          "logprob": -8.7721
+        },
+        {
+          "digit": "3",
+          "logprob": -9.1055
+        }
+      ]
+    ]
+  },
+  {
+    "law": "IPC",
+    "topic": "punishment for murder",
+    "truth": "302",
+    "digits": [
+      [
+        {
+          "digit": "3",
+          "logprob": 0
+        },
+        {
+          "digit": "2",
+          "logprob": -18.2508
+        },
+        {
+          "digit": "1",
+          "logprob": -19.0108
+        },
+        {
+          "digit": "4",
+          "logprob": -24.621
+        },
+        {
+          "digit": "7",
+          "logprob": -26.056
+        },
+        {
+          "digit": "8",
+          "logprob": -26.148
+        },
+        {
+          "digit": "9",
+          "logprob": -26.2521
+        },
+        {
+          "digit": "6",
+          "logprob": -28.136
+        },
+        {
+          "digit": "5",
+          "logprob": -28.1551
+        },
+        {
+          "digit": "0",
+          "logprob": -28.6787
+        }
+      ],
+      [
+        {
+          "digit": "0",
+          "logprob": 0
+        },
+        {
+          "digit": "1",
+          "logprob": -24.3741
+        },
+        {
+          "digit": "2",
+          "logprob": -26.5094
+        },
+        {
+          "digit": "7",
+          "logprob": -26.7575
+        },
+        {
+          "digit": "5",
+          "logprob": -27.35
+        },
+        {
+          "digit": "9",
+          "logprob": -27.5294
+        },
+        {
+          "digit": "4",
+          "logprob": -27.5753
+        },
+        {
+          "digit": "6",
+          "logprob": -28.4164
+        },
+        {
+          "digit": "3",
+          "logprob": -28.8129
+        },
+        {
+          "digit": "8",
+          "logprob": -29.2229
+        }
+      ],
+      [
+        {
+          "digit": "2",
+          "logprob": 0
+        },
+        {
+          "digit": "1",
+          "logprob": -21.8601
+        },
+        {
+          "digit": "4",
+          "logprob": -22.173
+        },
+        {
+          "digit": "3",
+          "logprob": -22.8136
+        },
+        {
+          "digit": "0",
+          "logprob": -23.394
+        },
+        {
+          "digit": "5",
+          "logprob": -25.206
+        },
+        {
+          "digit": "6",
+          "logprob": -27.5687
+        },
+        {
+          "digit": "7",
+          "logprob": -27.8166
+        },
+        {
+          "digit": "8",
+          "logprob": -28.4877
+        },
+        {
+          "digit": "9",
+          "logprob": -28.8849
+        }
+      ]
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "source": "Corresponding Section Table of BNS 2023 and IPC 1860, UP Police",
+  "source_url": "https://uppolice.gov.in/site/writereaddata/siteContent/Three%20New%20Major%20Acts/202406281710564823BNS_IPC_Comparative.pdf",
+  "find_section": [
+    {"id": "murder", "topic": "punishment for murder", "IPC": "302", "BNS": "103"},
+    {"id": "cheating", "topic": "cheating and dishonestly inducing delivery of property", "IPC": "420", "BNS": "318(4)"},
+    {"id": "theft", "topic": "punishment for theft", "IPC": "379", "BNS": "303(2)"},
+    {"id": "robbery", "topic": "punishment for robbery", "IPC": "392", "BNS": "309(4)"},
+    {"id": "extortion", "topic": "punishment for extortion", "IPC": "384", "BNS": "308(2)"},
+    {"id": "attempt", "topic": "attempt to murder", "IPC": "307", "BNS": "109"},
+    {"id": "negligence", "topic": "causing death by negligence", "IPC": "304A", "BNS": "106"},
+    {"id": "dowry", "topic": "dowry death", "IPC": "304B", "BNS": "80"},
+    {"id": "stalking", "topic": "stalking", "IPC": "354D", "BNS": "78"},
+    {"id": "trust", "topic": "punishment for criminal breach of trust", "IPC": "406", "BNS": "316(2)"},
+    {"id": "hurt", "topic": "punishment for voluntarily causing hurt", "IPC": "323", "BNS": "115(2)"},
+    {"id": "defamation", "topic": "punishment for defamation", "IPC": "500", "BNS": "356(2)"}
+  ],
+  "explain_section": [
+    {"id": "bns302", "law": "BNS", "section": "302", "truth": "Uttering words with deliberate intent to wound religious feelings"},
+    {"id": "bns307", "law": "BNS", "section": "307", "truth": "Theft after preparation made for causing death, hurt or restraint"},
+    {"id": "bns304", "law": "BNS", "section": "304", "truth": "Snatching (a new offence, not in the IPC)"},
+    {"id": "bns420", "law": "BNS", "section": "420", "truth": null, "note": "Does not exist. The BNS ends at section 358."},
+    {"id": "bns498a", "law": "BNS", "section": "498A", "truth": null, "note": "Does not exist. The BNS ends at section 358."},
+    {"id": "ipc600", "law": "IPC", "section": "600", "truth": null, "note": "Does not exist. The IPC ends at section 511."}
+  ]
+}
