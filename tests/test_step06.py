@@ -1,11 +1,14 @@
 """Keyword search and merging two result lists."""
 
+import pytest
+
 from legal_ai.acts import load_sections
 from legal_ai.chunk import Chunk
 from legal_ai.companions import add_companions, find_companions
 from legal_ai.fusion import fuse
 from legal_ai.keyword_search import KeywordIndex, words
 from legal_ai.rephrase import add_old_words
+from legal_ai.search import MAX_NAMED, Searcher
 
 
 def index(*texts):
@@ -55,3 +58,34 @@ def test_fusion_keeps_items_found_by_only_one_search():
 def test_old_words_are_added_only_when_needed():
     assert add_old_words("Vandalism. Damaging a car.") == "Vandalism. Damaging a car. Mischief."
     assert add_old_words("Theft of a phone.") == "Theft of a phone."
+
+
+class FakeVectors:
+    """Always finds BNS 318, and remembers what it was asked."""
+    def search(self, text, k=10, acts=None):
+        self.asked = (text, acts)
+        return [(Chunk("BNS-318", "BNS-318", "BNS Section 318: Cheating"), 1.0)]
+
+
+@pytest.fixture(scope="module")
+def searcher():
+    return Searcher(vectors=FakeVectors())
+
+
+def test_a_named_definition_brings_its_punishment(searcher):
+    assert [c.section_id for c in searcher.search("Punishment under IPC 378?").chunks] == ["IPC-378", "IPC-379"]
+
+
+def test_asking_what_replaced_a_section_searches_the_other_law(searcher):
+    found = searcher.search("What is the BNS equivalent of IPC 420?")
+    assert [c.section_id for c in found.chunks] == ["IPC-420", "BNS-318"]
+    assert searcher.vectors.asked[1] == ["BNS"] and set(found.law.acts) == {"IPC", "BNS"}
+
+
+def test_a_section_that_does_not_exist_is_reported(searcher):
+    assert searcher.search("What does BNS 420 say?").not_found == ["BNS-420"]
+
+
+def test_asking_for_hundreds_of_sections_is_capped(searcher):
+    many = "IPC sections " + ", ".join(str(n) for n in range(300, 370))
+    assert len(searcher.search(many).chunks) <= 2 * MAX_NAMED

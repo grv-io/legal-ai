@@ -1,5 +1,6 @@
 """The full search. Every part can be switched off, so we can measure what each one adds."""
 
+import re
 from dataclasses import dataclass, field
 
 from .acts import load_sections
@@ -13,8 +14,10 @@ from .rerank import rerank
 from .vector_search import VectorIndex, load_chunks
 
 DEPTH = 50              # results taken from each search before merging
+MAX_NAMED = 5           # sections looked up from one question
 RERANK_DEPTH = 12       # results the model re-orders
 USE_RERANK = True
+OTHER_LAW = re.compile(r"\b(equivalent|correspond\w*|replac\w*|same as|(?:new|old) (?:law|code|section|number|version)|now called)\b", re.I)
 
 
 @dataclass
@@ -42,13 +45,8 @@ class Searcher:
         law = pick_law(question, offence_date, today)
         result = SearchResult([], law)
 
-        if lookup:
-            named = named_sections(question)
-            result.looked_up = [n for n in named if n in self.first_chunk]
-            result.not_found = [n for n in named if n not in self.first_chunk]
-            if named:
-                result.chunks = [self.first_chunk[n] for n in result.looked_up]
-                return result
+        if lookup and self.look_up(question, result):
+            return result
 
         # (index, text to search with, weight when merging)
         searches = [(self.vectors, question, 2)]
@@ -71,6 +69,27 @@ class Searcher:
             lists.append(found)
         result.chunks = take_turns(lists)[:k]
         return result
+
+
+    def look_up(self, question, result):
+        """Fill in the sections the question names. True if it named any."""
+        named = named_sections(question)[:MAX_NAMED]
+        result.looked_up = [n for n in named if n in self.first_chunk]
+        result.not_found = [n for n in named if n not in self.first_chunk]
+        if not named:
+            return False
+        acts = list(dict.fromkeys(n.split("-")[0] for n in result.looked_up))
+        if acts:
+            result.law = LawChoice(acts, "The question names the section.")
+        ids = add_companions(result.looked_up, self.companions)
+        chunks = [self.first_chunk[i] for i in ids]
+        if len(acts) == 1 and OTHER_LAW.search(question):
+            # "What replaced IPC 420?": use that section's own text to search the other law.
+            other = "IPC" if acts == ["BNS"] else "BNS"
+            chunks += [c for c, _ in self.vectors.search(chunks[0].text, 3, [other])]
+            result.law = LawChoice([*acts, other], "The question compares the two laws.")
+        result.chunks = chunks
+        return True
 
 
 def run_and_merge(searches, acts):

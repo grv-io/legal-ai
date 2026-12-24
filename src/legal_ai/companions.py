@@ -32,9 +32,10 @@ def punishment_section(sections, position):
 def find_companions(sections):
     """{definition id: punishment id} for one Act, worked out once."""
     pairs = {}
+    not_offences = {"IPC-479"}         # defines a property mark; using a false one is IPC 481
     for i, section in enumerate(sections):
         punishment = punishment_section(sections, i)
-        if punishment:
+        if punishment and section.id not in not_offences:
             pairs[section.id] = punishment.id
     return pairs
 
