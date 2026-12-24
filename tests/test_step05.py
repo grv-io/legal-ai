@@ -52,3 +52,38 @@ def test_section_lookup():
     assert named_sections("Explain section 304A of the IPC") == ["IPC-304A"]
     assert named_sections("Explain ipc 498a") == ["IPC-498A"]
     assert named_sections("What happened in 1999?") == []
+
+
+@pytest.mark.parametrize("question, ids", [
+    ("Explain IPC 498-A", ["IPC-498A"]),
+    ("Explain IPC 498 A", ["IPC-498A"]),
+    ("IPC 379 a man took my phone", ["IPC-379"]),
+    ("What is 302 IPC?", ["IPC-302"]),
+    ("booked u/s 302 IPC", ["IPC-302"]),
+    ("sec 302 and 304 IPC", ["IPC-302", "IPC-304"]),
+    ("IPC sections 302, 307", ["IPC-302", "IPC-307"]),
+    ("IPC 302 and 307", ["IPC-302", "IPC-307"]),
+    ("ipc-302", ["IPC-302"]),
+    ("section 302 of the Indian Penal Code", ["IPC-302"]),
+    ("What does BNS 106(2) say?", ["BNS-106"]),
+    ("What does BNS section 420 say?", ["BNS-420"]),
+    ("Under the BNS, 3 men robbed me", []),
+    ("under IPC 50,000 rupees was taken", []),
+    ("Under IPC 600 rupees fine", []),
+])
+def test_ways_people_write_sections(question, ids):
+    assert named_sections(question) == ids
+
+
+@pytest.mark.parametrize("question, acts", [
+    ("I was born in 1990. Someone stole my phone.", ["BNS", "IPC"]),
+    ("My phone was stolen, FIR in August 2024", ["BNS", "IPC"]),
+    ("He hit me in May 2024, FIR in August 2024", ["IPC"]),
+    ("Is this murder under IPC, it was in August 2025?", ["BNS"]),      # the date beats the name
+])
+def test_dates_that_are_not_the_offence(question, acts):
+    assert pick_law(question, today=TODAY).acts == acts
+
+
+def test_absurd_dates_do_not_crash():
+    assert pick_law("after 9999-12-31", today=TODAY).acts == ["BNS", "IPC"]

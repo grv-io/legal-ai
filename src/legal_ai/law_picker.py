@@ -59,16 +59,17 @@ def find_dates(text, today=None):
         def use(match):
             try:
                 earliest, latest = build(match)
-            except ValueError:      # a date that doesn't exist, such as 31 June
+                day_before, day_after = earliest - timedelta(1), latest + timedelta(1)
+            except (ValueError, OverflowError):     # a date that doesn't exist, such as 31 June
                 return match.group(0)
             direction = DIRECTION.search(match.string[:match.start()] + " " + match.group(0).split()[0] + " ")
             word = direction[1] if direction else ""
             if word == "after":
-                after.append(latest + timedelta(1))
+                after.append(day_after)
             elif word == "since":
                 after.append(earliest)
             elif word == "before":
-                before.append(earliest - timedelta(1))
+                before.append(day_before)
             else:
                 found.append((earliest, latest))
             return " "
@@ -98,18 +99,40 @@ def find_dates(text, today=None):
     return found
 
 
+# In "FIR in August 2024" or "born in 1990", the date is not when the offence happened.
+OTHER_EVENT = re.compile(r"\b(born|birth|married|marriage|wedding|fir|reported|arrested|joined|retired)\b", re.I)
+
+
+def split_dates(question, today=None):
+    """Dates that may be the offence, and whether some dates belonged to another event."""
+    clauses = re.split(r"(?<=[.;!?])\s+|,\s+(?!\d{4})|\s+(?:but|then)\s+", question)
+    offence = " . ".join(c for c in clauses if not OTHER_EVENT.search(c))
+    ranges = find_dates(offence, today)
+    set_aside = len(find_dates(question, today)) > len(ranges)
+    return ranges, set_aside
+
+
 def pick_law(question, offence_date=None, today=None):
     """offence_date is an ISO date from the form on the page. It wins over the text."""
     if offence_date:
         d = date.fromisoformat(offence_date)
         ranges = [(d, d)]
     else:
+        ranges, set_aside = split_dates(question, today)
         named = [act for act, pattern in NAMED.items() if pattern.search(question)]
+        by_date = law_for(ranges) if ranges else None
         if len(named) == 1:
+            if by_date and by_date.certain and by_date.acts != named:
+                return LawChoice(by_date.acts, f"You named the {named[0]}, but the date decides the law. {by_date.reason}")
             return LawChoice(named, f"The question names the {named[0]}.")
-        ranges = find_dates(question, today)
+        if not ranges and set_aside:
+            return LawChoice(["BNS", "IPC"], "The date given may not be the day of the offence, so either law could apply.")
     if not ranges:
         return LawChoice(["BNS", "IPC"], "No date was given, so either law could apply.")
+    return law_for(ranges)
+
+
+def law_for(ranges):
     earliest, latest = min(r[0] for r in ranges), max(r[1] for r in ranges)
     if earliest >= CHANGE_DAY:
         return LawChoice(["BNS"], "It happened on or after 1 July 2024, when the BNS started.")
@@ -118,9 +141,18 @@ def pick_law(question, offence_date=None, today=None):
     return LawChoice(["BNS", "IPC"], "The dates given could fall on either side of 1 July 2024.")
 
 
-SECTION = r"(?:section|sec\.?|s\.|§)?\s*(\d{1,3}[A-Z]{0,2})\b"
+# Section lookup. A number is written before or after the Act, alone or in a list:
+# "IPC 379", "302 IPC", "u/s 302 and 304 of the IPC", "BNS sections 303, 305".
+ACT = r"(?P<{0}>BNS|IPC|Indian Penal Code|Bharatiya Nyaya Sanhita)"
+WORD = r"(?:u/s|under sections?|sections?|secs?\.?|s\.|§)"
+# 498A, 498-A or "498 A" (only with a capital, so "IPC 379 a man..." is not 379A)
+NUMBER = r"\d{1,3}(?:-?[a-z]{1,2}\b|\s(?-i:[A-Z]{1,2})\b)?(?:\s*\(\w+\))*(?![\d,]*\d)"
+LIST = rf"{NUMBER}(?:\s*(?:,|and|&|/|or|read with|r/w)\s*{NUMBER})*"
+# "Under IPC 3 men..." and "IPC 600 rupees" are not sections.
+NOT_A_COUNT = r"(?!\s*(?:years?|months?|days?|rupees|rs|men|women|people|persons|boys|girls|times|lakhs?|thousand|crores?|%))"
 LOOKUP = re.compile(
-    rf"\b(BNS|IPC)\b[\s,]*{SECTION}|(?:section|sec\.?|§)\s*(\d{{1,3}}[A-Z]{{0,2}})(?:\s*\(\w+\))*\s*(?:of|under|in)?\s*(?:the\s*)?\b(BNS|IPC)\b",
+    rf"{WORD}?\s*(?P<before>{LIST})\s*(?:of|under|in)?\s*(?:the\s+)?{ACT.format('act1')}\b"
+    rf"|\b{ACT.format('act2')}(?:[\s,:-]*{WORD}\s*|[\s-]+)(?P<after>{LIST}){NOT_A_COUNT}",
     re.I,
 )
 
@@ -129,6 +161,9 @@ def named_sections(question):
     """Section ids written in the question: "IPC 379" or "section 304 of the BNS"."""
     ids = []
     for m in LOOKUP.finditer(question):
-        act, number = (m[1], m[2]) if m[1] else (m[4], m[3])
-        ids.append(f"{act.upper()}-{number.upper()}")
+        name = (m["act1"] or m["act2"]).upper()
+        act = "BNS" if name in ("BNS", "BHARATIYA NYAYA SANHITA") else "IPC"
+        numbers = re.sub(r"\(\w+\)", " ", m["before"] or m["after"])
+        for number in re.findall(r"\d{1,3}(?:[-\s]?[A-Z]{1,2}\b)?", re.sub(r"\b(and|or|read with|r/w)\b", ",", numbers, flags=re.I), re.I):
+            ids.append(f"{act}-{re.sub(r'[-\s]', '', number).upper()}")
     return list(dict.fromkeys(ids))
