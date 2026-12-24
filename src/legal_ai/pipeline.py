@@ -8,8 +8,8 @@ from dataclasses import asdict, dataclass, field
 from .answer import section_by_id, write_answer
 from .check import check_answer
 
-FIRST_K = 5
-RETRY_K = 8
+FIRST_K = 3         # sections given to the model, for each law that may apply
+RETRY_K = 6
 
 OUT_OF_SCOPE = ("I can't answer this from the two criminal codes I have (the BNS and the IPC). "
                 "It may be covered by another law, or need a lawyer who knows the facts.")
@@ -39,7 +39,7 @@ class Answer:
 
 
 def answer_question(question, searcher, offence_date=None, today=None, retry=True, check=True,
-                    on_step=None, **search_options):
+                    on_step=None, first_k=FIRST_K, **search_options):
     """on_step, if given, is called with each trace entry as it happens."""
     result = Answer(question, "refused")
 
@@ -50,12 +50,12 @@ def answer_question(question, searcher, offence_date=None, today=None, retry=Tru
             on_step(entry)
 
     def search(k):
-        found = searcher.search(question, k=k, offence_date=offence_date, today=today, **search_options)
+        found = searcher.search(question, k=k, per_law=True, offence_date=offence_date, today=today, **search_options)
         result.law, result.law_reason = found.law.acts, found.law.reason
         result.sources = [c.section_id for c in found.chunks]
         return found
 
-    found = search(FIRST_K)
+    found = search(first_k)
     log("law", result.law_reason)
     if found.rephrased:
         log("rephrase", found.rephrased)

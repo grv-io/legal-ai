@@ -28,7 +28,7 @@ from legal_ai.pipeline import Answer, answer_question  # noqa: E402
 from legal_ai.search import Searcher  # noqa: E402
 
 TODAY = date(2026, 12, 25)
-BASIC = dict(law_filter=False, lookup=False, use_keywords=False, use_rephrase=False, use_rerank=False,
+BASIC = dict(first_k=5, law_filter=False, lookup=False, use_keywords=False, use_rephrase=False, use_rerank=False,
              companions=False,
              retry=False, check=False)
 CLOSED_SYSTEM = SYSTEM.replace(
@@ -123,7 +123,7 @@ def main():
         rows.append(row)
         report = {"summary": summarise(rows, questions), "rows": rows}
         path.write_text(json.dumps(report, indent=1, ensure_ascii=False), encoding="utf-8", newline="\n")
-        if len(rows) % 10 == 0:
+        if len(rows) % 5 == 0:
             unload()
         print(q.id, answer.status, [p.section for p in answer.points], "wanted", q.sections, f"{row['seconds']}s", flush=True)
     print(json.dumps(summarise(rows, questions), indent=1))

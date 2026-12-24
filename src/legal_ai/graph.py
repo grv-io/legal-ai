@@ -31,7 +31,7 @@ class State(TypedDict, total=False):
 def build_graph(searcher, today=None):
     def search(state):
         k = state.get("k", FIRST_K)
-        return {"found": searcher.search(state["question"], k=k, offence_date=state.get("offence_date"), today=today)}
+        return {"found": searcher.search(state["question"], k=k, per_law=True, offence_date=state.get("offence_date"), today=today)}
 
     def write(state):
         draft = write_answer(state["question"], state["found"].chunks, state.get("feedback", ""))

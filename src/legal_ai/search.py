@@ -41,7 +41,8 @@ class Searcher:
 
     def search(self, question, k=5, offence_date=None, today=None,
                law_filter=True, lookup=True, use_keywords=True, use_rephrase=True, use_rerank=USE_RERANK,
-               companions=True):
+               companions=True, per_law=False):
+        """k results in total, or k for each possible law if per_law is set."""
         law = pick_law(question, offence_date, today)
         result = SearchResult([], law)
 
@@ -67,7 +68,7 @@ class Searcher:
                 chunk_for = self.first_chunk | {c.section_id: c for c in found}
                 found = [chunk_for[i] for i in add_companions([c.section_id for c in found], self.companions)]
             lists.append(found)
-        result.chunks = take_turns(lists)[:k]
+        result.chunks = take_turns(lists)[:k * len(lists) if per_law else k]
         return result
 
 

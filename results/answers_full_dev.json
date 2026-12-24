@@ -1,0 +1,2471 @@
+{
+ "summary": {
+  "questions": 43,
+  "answerable": 37,
+  "right_section_percent": 83.8,
+  "right_section_first_percent": 75.7,
+  "wrong_law_percent": 0.0,
+  "acceptable_citations_percent": 88.0,
+  "wrongly_refused_percent": 0.0,
+  "unanswerable": 6,
+  "correctly_refused_percent": 100.0,
+  "points_shown": 74,
+  "points_without_proof_percent": 0.0,
+  "seconds_per_question": 23.7
+ },
+ "rows": [
+  {
+   "question": "Since April 2025 a man from my college keeps following me and messaging me again and again, even though I have clearly told him I am not interested. I am a woman. What can he get for this the first time?",
+   "status": "answered",
+   "message": "",
+   "points": [
+    {
+     "text": "This could be considered stalking under the law.",
+     "section": "BNS-78",
+     "quote": "Any man who— (i) follows a woman and contacts, or attempts to contact such woman to foster personal interaction repeatedly despite a clear indication of disinterest by such woman;",
+     "problems": []
+    },
+    {
+     "text": "For the first time, he could get up to three years in prison and a fine.",
+     "section": "BNS-78",
+     "quote": "Whoever commits the offence of stalking shall be punished on first conviction with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine;",
+     "problems": []
+    }
+   ],
+   "removed": [],
+   "warnings": [],
+   "law": [
+    "BNS"
+   ],
+   "law_reason": "It happened on or after 1 July 2024, when the BNS started.",
+   "sources": [
+    "BNS-78",
+    "BNS-75",
+    "BNS-329"
+   ],
+   "trace": [
+    {
+     "step": "law",
+     "detail": "It happened on or after 1 July 2024, when the BNS started."
+    },
+    {
+     "step": "rephrase",
+     "detail": "Stalking. Following and messaging without consent to intimidate or harass."
+    },
+    {
+     "step": "search",
+     "detail": "BNS-78, BNS-75, BNS-329"
+    },
+    {
+     "step": "write",
+     "detail": "The question is about stalking, which is covered in section BNS-78."
+    },
+    {
+     "step": "check",
+     "detail": "2 of 2 points passed"
+    }
+   ],
+   "id": "a04",
+   "kind": "everyday",
+   "seconds": 17.9
+  },
+  {
+   "question": "In June 2025 a man made up a fake degree certificate with his own name on it to get a job by fooling the company. What can he be jailed for and how long?",
+   "status": "answered",
+   "message": "",
+   "points": [
+    {
+     "text": "This could be forgery with intent to commit fraud.",
+     "section": "BNS-336",
+     "quote": "Whoever makes any false document or false electronic record ... with intent to commit fraud or that fraud may be committed, commits forgery.",
+     "problems": []
+    },
+    {
+     "text": "This could also be cheating with intent to deceive.",
+     "section": "BNS-318",
+     "quote": "Whoever cheats and thereby dishonestly induces the person deceived to deliver any property to any person ... shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.",
+     "problems": []
+    },
+    {
+     "text": "He could be jailed for up to seven years.",
+     "section": "BNS-318",
+     "quote": "shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.",
+     "problems": []
+    }
+   ],
+   "removed": [],
+   "warnings": [],
+   "law": [
+    "BNS"
+   ],
+   "law_reason": "It happened on or after 1 July 2024, when the BNS started.",
+   "sources": [
+    "BNS-336",
+    "BNS-235",
+    "BNS-318"
+   ],
+   "trace": [
+    {
+     "step": "law",
+     "detail": "It happened on or after 1 July 2024, when the BNS started."
+    },
+    {
+     "step": "rephrase",
+     "detail": "Forgery. Using false document to deceive for employment. Maximum 2 years imprisonment."
+    },
+    {
+     "step": "search",
+     "detail": "BNS-336, BNS-235, BNS-318"
+    },
+    {
+     "step": "write",
+     "detail": "The question is about forgery and cheating, which is covered by BNS-336 and BNS-318."
+    },
+    {
+     "step": "check",
+     "detail": "3 of 3 points passed"
+    }
+   ],
+   "id": "a05",
+   "kind": "everyday",
+   "seconds": 21.7
+  },
+  {
+   "question": "On 20 November 2024 my landlord locked me inside my room from outside and did not let me out for the whole evening. What can he get?",
+   "status": "answered",
+   "message": "",
+   "points": [
+    {
+     "text": "This could be wrongful confinement for the whole evening.",
+     "section": "BNS-127",
+     "quote": "Whoever wrongfully confines any person for ten days or more, shall be punished with imprisonment of either description for a term which may extend to five years, and shall also be liable to fine which shall not be less than ten thousand rupees.",
+     "problems": []
+    }
+   ],
+   "removed": [],
+   "warnings": [],
+   "law": [
+    "BNS"
+   ],
+   "law_reason": "It happened on or after 1 July 2024, when the BNS started.",
+   "sources": [
+    "BNS-127",
+    "BNS-126",
+    "BNS-135"
+   ],
+   "trace": [
+    {
+     "step": "law",
+     "detail": "It happened on or after 1 July 2024, when the BNS started."
+    },
+    {
+     "step": "rephrase",
+     "detail": "Wrongful confinement. Restraining a person's movement without lawful authority and causing distress."
+    },
+    {
+     "step": "search",
+     "detail": "BNS-127, BNS-126, BNS-135"
+    },
+    {
+     "step": "write",
+     "detail": "The question is about wrongful confinement, which is covered in BNS-127."
+    },
+    {
+     "step": "check",
+     "detail": "1 of 1 points passed"
+    }
+   ],
+   "id": "a10",
+   "kind": "everyday",
+   "seconds": 13.2
+  },
+  {
+   "question": "In July 2025 a former business partner posted false stories on social media calling me a fraud, just to ruin my name in the town. What is the punishment?",
+   "status": "answered",
+   "message": "",
+   "points": [
+    {
+     "text": "This could be considered defamation if the false stories were published with intent to harm reputation.",
+     "section": "BNS-356",
+     "quote": "Whoever sells or offers for sale any printed or engraved substance containing defamatory matter, knowing that it contains such matter, shall be punished with simple imprisonment for a term which may extend to two years, or with fine, or with both.",
+     "problems": []
+    }
+   ],
+   "removed": [],
+   "warnings": [],
+   "law": [
+    "BNS"
+   ],
+   "law_reason": "It happened on or after 1 July 2024, when the BNS started.",
+   "sources": [
+    "BNS-356",
+    "BNS-353",
+    "BNS-246"
+   ],
+   "trace": [
+    {
+     "step": "law",
+     "detail": "It happened on or after 1 July 2024, when the BNS started."
+    },
+    {
+     "step": "rephrase",
+     "detail": "Defamation by false statements. Publishing false information with intent to harm reputation."
+    },
+    {
+     "step": "search",
+     "detail": "BNS-356, BNS-353, BNS-246"
+    },
+    {
+     "step": "write",
+     "detail": "The question is about false statements posted online to damage someone's reputation, which fits BNS-356."
+    },
+    {
+     "step": "check",
+     "detail": "1 of 1 points passed"
+    }
+   ],
+   "id": "a11",
+   "kind": "everyday",
+   "seconds": 13.1
+  },
+  {
+   "question": "In December 2024 I found that a sweet shop had mixed a harmful chemical into the sweets it was preparing to sell. What can the person who mixed it get?",
+   "status": "answered",
+   "message": "",
+   "points": [
+    {
+     "text": "This could be adulteration of food with a harmful chemical.",
+     "section": "BNS-274",
+     "quote": "Whoever adulterates any article of food or drink, so as to make such article noxious as food or drink, intending to sell such article as food or drink, or knowing it to be likely that the same will be sold as food or drink, shall be punished with imprisonment of either description for a term which may extend to six months, or with fine which may extend to five thousand rupees, or with both.",
+     "problems": []
+    },
+    {
+     "text": "This could result in imprisonment for up to six months.",
+     "section": "BNS-274",
+     "quote": "punished with imprisonment of either description for a term which may extend to six months",
+     "problems": []
+    },
+    {
+     "text": "This could result in a fine of up to five thousand rupees.",
+     "section": "BNS-274",
+     "quote": "or with fine which may extend to five thousand rupees",
+     "problems": []
+    }
+   ],
+   "removed": [],
+   "warnings": [],
+   "law": [
+    "BNS"
+   ],
+   "law_reason": "It happened on or after 1 July 2024, when the BNS started.",
+   "sources": [
+    "BNS-274",
+    "BNS-275",
+    "BNS-123"
+   ],
+   "trace": [
+    {
+     "step": "law",
+     "detail": "It happened on or after 1 July 2024, when the BNS started."
+    },
+    {
+     "step": "rephrase",
+     "detail": "Poisoning by administering poison. Intentionally administering a harmful substance to cause death or grievous harm."
+    },
+    {
+     "step": "search",
+     "detail": "BNS-274, BNS-275, BNS-123"
+    },
+    {
+     "step": "write",
+     "detail": "The question is about adulterating food with a harmful chemical, which matches BNS-274."
+    },
+    {
+     "step": "check",
+     "detail": "3 of 3 points passed"
+    }
+   ],
+   "id": "a12",
+   "kind": "everyday",
+   "seconds": 23.1
+  },
+  {
+   "question": "In October 2025 a man in our area voluntarily gave cash to voters so that they would vote for his candidate. What can he get?",
+   "status": "answered",
+   "message": "",
+   "points": [
+    {
+     "text": "This could be undue influence at an election.",
+     "section": "BNS-171",
+     "quote": "Whoever voluntarily interferes or attempts to interfere with the free exercise of any electoral right commits the offence of undue influence at an election.",
+     "problems": []
+    },
+    {
+     "text": "This could result in imprisonment for up to one year or a fine, or both.",
+     "section": "BNS-174",
+     "quote": "Whoever commits the offence of undue influence or personation at an election shall be punished with imprisonment of either description for a term which may extend to one year or with fine, or with both.",
+     "problems": []
+    }
+   ],
+   "removed": [],
+   "warnings": [],
+   "law": [
+    "BNS"
+   ],
+   "law_reason": "It happened on or after 1 July 2024, when the BNS started.",
+   "sources": [
+    "BNS-171",
+    "BNS-174",
+    "BNS-173"
+   ],
+   "trace": [
+    {
+     "step": "law",
+     "detail": "It happened on or after 1 July 2024, when the BNS started."
+    },
+    {
+     "step": "rephrase",
+     "detail": "Bribery. Offering money to influence election outcome."
+    },
+    {
+     "step": "search",
+     "detail": "BNS-171, BNS-174, BNS-173"
+    },
+    {
+     "step": "write",
+     "detail": "The question is about giving cash to voters to influence an election, which fits BNS-174."
+    },
+    {
+     "step": "check",
+     "detail": "2 of 2 points passed"
+    }
+   ],
+   "id": "a13",
+   "kind": "everyday",
+   "seconds": 31.7
+  },
+  {
+   "question": "In May 2025 an angry neighbour deliberately smashed the windscreen and lights of my parked car. The repair cost 30,000 rupees. What can he get?",
+   "status": "answered",
+   "message": "",
+   "points": [
+    {
+     "text": "This could be mischief causing damage to property.",
+     "section": "BNS-324",
+     "quote": "Whoever commits mischief and thereby causes loss or damage to the amount of twenty thousand rupees and more but less than one lakh rupees shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both.",
+     "problems": []
+    },
+    {
+     "text": "This could be mischief causing damage to property with a fine.",
+     "section": "BNS-324",
+     "quote": "punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both.",
+     "problems": []
+    }
+   ],
+   "removed": [],
+   "warnings": [],
+   "law": [
+    "BNS"
+   ],
+   "law_reason": "It happened on or after 1 July 2024, when the BNS started.",
+   "sources": [
+    "BNS-324",
+    "BNS-326",
+    "BNS-346"
+   ],
+   "trace": [
+    {
+     "step": "law",
+     "detail": "It happened on or after 1 July 2024, when the BNS started."
+    },
+    {
+     "step": "rephrase",
+     "detail": "Vandalism. Damaging property of another with intent to destroy or damage. Mischief."
+    },
+    {
+     "step": "search",
+     "detail": "BNS-324, BNS-326, BNS-346"
+    },
+    {
+     "step": "write",
+     "detail": "The question is about damage to property, which fits BNS-324."
+    },
+    {
+     "step": "check",
+     "detail": "2 of 2 points passed"
+    }
+   ],
+   "id": "a19",
+   "kind": "everyday",
+   "seconds": 18.6
+  },
+  {
+   "question": "In July 2025 my friend kept urging and encouraging his cousin to beat up a shopkeeper, and the cousin went and did it. Can my friend be punished even though he never touched the man?",
+   "status": "answered",
+   "message": "",
+   "points": [
+    {
+     "text": "Your friend could be punished for abetting the assault.",
+     "section": "BNS-46",
+     "quote": "A, with the intention of murdering Z, instigates B, a child under seven years of age, to do an act which causes Z’s death.",
+     "problems": []
+    },
+    {
+     "text": "If the assault happened, your friend could face the same punishment as the cousin.",
+     "section": "BNS-49",
+     "quote": "Whoever abets any offence shall, if the act abetted is committed in consequence of the abetment, and no express provision is made by this Sanhita for the punishment of such abetment, be punished with the punishment provided for the offence.",
+     "problems": []
+    }
+   ],
+   "removed": [],
+   "warnings": [],
+   "law": [
+    "BNS"
+   ],
+   "law_reason": "It happened on or after 1 July 2024, when the BNS started.",
+   "sources": [
+    "BNS-49",
+    "BNS-46",
+    "BNS-133"
+   ],
+   "trace": [
+    {
+     "step": "law",
+     "detail": "It happened on or after 1 July 2024, when the BNS started."
+    },
+    {
+     "step": "rephrase",
+     "detail": "Incitement to violence. Encouraging another to commit assault with intent to cause harm. Abetment, instigating a person."
+    },
+    {
+     "step": "search",
+     "detail": "BNS-49, BNS-46, BNS-133"
+    },
+    {
+     "step": "write",
+     "detail": "Determine if the friend's actions constitute abetment under BNS-46 and BNS-49."
+    },
+    {
+     "step": "check",
+     "detail": "2 of 2 points passed"
+    }
+   ],
+   "id": "a22",
+   "kind": "everyday",
+   "seconds": 19.8
+  },
+  {
+   "question": "In November 2025 a man lied on oath as a witness during a trial in court to get an innocent person into trouble. What can he get?",
+   "status": "answered",
+   "message": "",
+   "points": [
+    {
+     "text": "This could be punished with imprisonment for up to seven years and a fine up to ten thousand rupees.",
+     "section": "BNS-229",
+     "quote": "Whoever intentionally gives false evidence in any stage of a judicial proceeding, or fabricates false evidence for the purpose of being used in any stage of a judicial proceeding, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine which may extend to ten thousand rupees.",
+     "problems": []
+    }
+   ],
+   "removed": [],
+   "warnings": [],
+   "law": [
+    "BNS"
+   ],
+   "law_reason": "It happened on or after 1 July 2024, when the BNS started.",
+   "sources": [
+    "BNS-229",
+    "BNS-227",
+    "BNS-233"
+   ],
+   "trace": [
+    {
+     "step": "law",
+     "detail": "It happened on or after 1 July 2024, when the BNS started."
+    },
+    {
+     "step": "rephrase",
+     "detail": "Perjury. Giving false evidence under oath in a judicial proceeding with intent to procure miscarriage of justice. False evidence."
+    },
+    {
+     "step": "search",
+     "detail": "BNS-229, BNS-227, BNS-233"
+    },
+    {
+     "step": "write",
+     "detail": "The question is about lying on oath during a trial, which matches BNS-229."
+    },
+    {
+     "step": "check",
+     "detail": "1 of 1 points passed"
+    }
+   ],
+   "id": "a24",
+   "kind": "everyday",
+   "seconds": 16.5
+  },
+  {
+   "question": "In September 2025 my uncle let a man stay hidden in his house, knowing that the man had just committed a murder, so that the police would not catch him. What can my uncle get?",
+   "status": "answered",
+   "message": "",
+   "points": [
+    {
+     "text": "This could be punishable with rigorous imprisonment for a term which may extend to seven years.",
+     "section": "BNS-254",
+     "quote": "Whoever, knowing or having reason to believe that any persons are about to commit or have recently committed robbery or dacoity, harbours them or any of them, with the intention of facilitating the commission of such robbery or dacoity, or of screening them or any of them from punishment, shall be punished with rigorous imprisonment for a term which may extend to seven years, and shall also be li",
+     "problems": []
+    },
+    {
+     "text": "This could also include a fine.",
+     "section": "BNS-254",
+     "quote": "and shall also be liable to fine.",
+     "problems": []
+    }
+   ],
+   "removed": [],
+   "warnings": [],
+   "law": [
+    "BNS"
+   ],
+   "law_reason": "It happened on or after 1 July 2024, when the BNS started.",
+   "sources": [
+    "BNS-249",
+    "BNS-58",
+    "BNS-254"
+   ],
+   "trace": [
+    {
+     "step": "law",
+     "detail": "It happened on or after 1 July 2024, when the BNS started."
+    },
+    {
+     "step": "rephrase",
+     "detail": "Hiding an offender. Knowing concealment of a person who has committed a grave offense to prevent arrest. Harbouring offender."
+    },
+    {
+     "step": "search",
+     "detail": "BNS-249, BNS-58, BNS-254"
+    },
+    {
+     "step": "write",
+     "detail": "The question is about harboring a murderer, which fits BNS-254 best."
+    },
+    {
+     "step": "check",
+     "detail": "2 of 2 points passed"
+    }
+   ],
+   "id": "a25",
+   "kind": "everyday",
+   "seconds": 19.4
+  },
+  {
+   "question": "In December 2025 a man stopped me on a lonely road, held a knife to my throat and made me hand over my wallet then and there. What can he get?",
+   "status": "answered",
+   "message": "",
+   "points": [
+    {
+     "text": "This could be robbery with a weapon, which may lead to imprisonment for at least seven years.",
+     "section": "BNS-311",
+     "quote": "If, at the time of committing robbery or dacoity, the offender uses any deadly weapon, or causes grievous hurt to any person, or attempts to cause death or grievous hurt to any person, the imprisonment with which such offender shall be punished shall not be less than seven years.",
+     "problems": []
+    }
+   ],
+   "removed": [],
+   "warnings": [],
+   "law": [
+    "BNS"
+   ],
+   "law_reason": "It happened on or after 1 July 2024, when the BNS started.",
+   "sources": [
+    "BNS-311",
+    "BNS-312",
+    "BNS-307"
+   ],
+   "trace": [
+    {
+     "step": "law",
+     "detail": "It happened on or after 1 July 2024, when the BNS started."
+    },
+    {
+     "step": "rephrase",
+     "detail": "Robbery. Using force or threat to take property from a person's possession."
+    },
+    {
+     "step": "search",
+     "detail": "BNS-311, BNS-312, BNS-307"
+    },
+    {
+     "step": "write",
+     "detail": "The question is about robbery with a weapon, which matches BNS-311."
+    },
+    {
+     "step": "check",
+     "detail": "1 of 1 points passed"
+    }
+   ],
+   "id": "a26",
+   "kind": "everyday",
+   "seconds": 27.7
+  },
+  {
+   "question": "In March 2024 someone took my bicycle from outside a shop without asking me and never brought it back. What can he get?",
+   "status": "answered",
+   "message": "",
+   "points": [
+    {
+     "text": "This could be theft as defined in IPC-378.",
+     "section": "IPC-378",
+     "quote": "A takes an article belonging to Z out of Z's possession without Z's consent, with the intention of keeping it until he obtains money from Z as a reward for its restoration. Here A takes dishonestly; A has therefor committed theft.",
+     "problems": []
+    },
+    {
+     "text": "The punishment for theft is imprisonment for up to three years or a fine, or both.",
+     "section": "IPC-379",
+     "quote": "Whoever commits theft shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both.",
+     "problems": []
+    }
+   ],
+   "removed": [],
+   "warnings": [],
+   "law": [
+    "IPC"
+   ],
+   "law_reason": "It happened before 1 July 2024, when the IPC still applied.",
+   "sources": [
+    "IPC-378",
+    "IPC-379",
+    "IPC-403"
+   ],
+   "trace": [
+    {
+     "step": "law",
+     "detail": "It happened before 1 July 2024, when the IPC still applied."
+    },
+    {
+     "step": "rephrase",
+     "detail": "Theft of a bicycle. Dishonestly taking movable property without consent and not returning it."
+    },
+    {
+     "step": "search",
+     "detail": "IPC-378, IPC-379, IPC-403"
+    },
+    {
+     "step": "write",
+     "detail": "The question is about theft, which is covered in IPC-378 and IPC-379."
+    },
+    {
+     "step": "check",
+     "detail": "2 of 2 points passed"
+    }
+   ],
+   "id": "a29",
+   "kind": "everyday",
+   "seconds": 18.2
+  },
+  {
+   "question": "In February 2024 a man took 50,000 rupees from me by promising a government job that he knew did not exist. What can he get?",
+   "status": "answered",
+   "message": "",
+   "points": [
+    {
+     "text": "This could be cheating under IPC-420.",
+     "section": "IPC-420",
+     "quote": "Whoever cheats and thereby dishonestly induces the person deceived to deliver any property to any person, or to make, alter or destroy the whole or any part of a valuable security, or anything which is signed or sealed, and which is capable of being converted into a valuable security, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall",
+     "problems": []
+    },
+    {
+     "text": "This could result in imprisonment up to seven years.",
+     "section": "IPC-420",
+     "quote": "punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.",
+     "problems": []
+    },
+    {
+     "text": "This could also involve a fine.",
+     "section": "IPC-420",
+     "quote": "shall also be liable to fine.",
+     "problems": []
+    }
+   ],
+   "removed": [],
+   "warnings": [],
+   "law": [
+    "IPC"
+   ],
+   "law_reason": "It happened before 1 July 2024, when the IPC still applied.",
+   "sources": [
+    "IPC-420",
+    "IPC-415",
+    "IPC-417"
+   ],
+   "trace": [
+    {
+     "step": "law",
+     "detail": "It happened before 1 July 2024, when the IPC still applied."
+    },
+    {
+     "step": "rephrase",
+     "detail": "Fraud by false representation. Dishonestly deceiving for gain by false promise of non-existent government job. Cheating."
+    },
+    {
+     "step": "search",
+     "detail": "IPC-420, IPC-415, IPC-417"
+    },
+    {
+     "step": "write",
+     "detail": "The question is about cheating through false promises, which fits IPC-420."
+    },
+    {
+     "step": "check",
+     "detail": "3 of 3 points passed"
+    }
+   ],
+   "id": "a31",
+   "kind": "everyday",
+   "seconds": 21.9
+  },
+  {
+   "question": "In April 2024 my husband and his mother kept cruelly harassing me to get more money from my parents. What can they be given?",
+   "status": "answered",
+   "message": "",
+   "points": [
+    {
+     "text": "This could be punishable with imprisonment for a term which may extend to three years and also liable to fine.",
+     "section": "IPC-498A",
+     "quote": "Whoever, being the husband or the relative of the husband of a woman, subjects such woman to cruelty shall be punished with imprisonment for a term which may extend to three years and shall also be liable to fine.",
+     "problems": []
+    }
+   ],
+   "removed": [],
+   "warnings": [],
+   "law": [
+    "IPC"
+   ],
+   "law_reason": "It happened before 1 July 2024, when the IPC still applied.",
+   "sources": [
+    "IPC-498A",
+    "IPC-376B",
+    "IPC-331"
+   ],
+   "trace": [
+    {
+     "step": "law",
+     "detail": "It happened before 1 July 2024, when the IPC still applied."
+    },
+    {
+     "step": "rephrase",
+     "detail": "Cruelty by husband and his mother. Willfully causing mental agony through persistent demands for money from parents."
+    },
+    {
+     "step": "search",
+     "detail": "IPC-498A, IPC-376B, IPC-331"
+    },
+    {
+     "step": "write",
+     "detail": "The question is about cruelty by the husband and his relative, which fits IPC-498A."
+    },
+    {
+     "step": "check",
+     "detail": "1 of 1 points passed"
+    }
+   ],
+   "id": "a33",
+   "kind": "everyday",
+   "seconds": 12.9
+  },
+  {
+   "question": "In June 2024 a man made false accusations about my character in a printed pamphlet to lower me in others' eyes. What is the punishment?",
+   "status": "answered",
+   "message": "",
+   "points": [
+    {
+     "text": "This could be defamation through a printed pamphlet.",
+     "section": "IPC-501",
+     "quote": "Whoever prints or engraves any matter, knowing or having good reason to believe that such matter is defamatory of any person, shall be punished with simple imprisonment for a term which may extend to two years, or with fine, or with both.",
+     "problems": []
+    }
+   ],
+   "removed": [],
+   "warnings": [],
+   "law": [
+    "IPC"
+   ],
+   "law_reason": "It happened before 1 July 2024, when the IPC still applied.",
+   "sources": [
+    "IPC-500",
+    "IPC-501",
+    "IPC-499"
+   ],
+   "trace": [
+    {
+     "step": "law",
+     "detail": "It happened before 1 July 2024, when the IPC still applied."
+    },
+    {
+     "step": "rephrase",
+     "detail": "Defamation by publication. Making false statements in a printed document to harm another's reputation."
+    },
+    {
+     "step": "search",
+     "detail": "IPC-500, IPC-501, IPC-499"
+    },
+    {
+     "step": "write",
+     "detail": "The question is about defamation through a printed pamphlet, which matches IPC-501."
+    },
+    {
+     "step": "check",
+     "detail": "1 of 1 points passed"
+    }
+   ],
+   "id": "a35",
+   "kind": "everyday",
+   "seconds": 12.9
+  },
+  {
+   "question": "On 14 January 2024 a shopkeeper bought a mobile phone very cheap although he knew it had been stolen, and kept it. What can he get?",
+   "status": "answered",
+   "message": "",
+   "points": [
+    {
+     "text": "This could be punished with imprisonment for up to three years, or a fine, or both.",
+     "section": "IPC-411",
+     "quote": "Whoever dishonestly receives or retains any stolen property, knowing or having reason to believe the same to be stolen property, shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both.",
+     "problems": []
+    }
+   ],
+   "removed": [],
+   "warnings": [],
+   "law": [
+    "IPC"
+   ],
+   "law_reason": "It happened before 1 July 2024, when the IPC still applied.",
+   "sources": [
+    "IPC-411",
+    "IPC-413",
+    "IPC-414"
+   ],
+   "trace": [
+    {
+     "step": "law",
+     "detail": "It happened before 1 July 2024, when the IPC still applied."
+    },
+    {
+     "step": "rephrase",
+     "detail": "Acquisition of stolen property. Knowingly buying movable property with knowledge of its theft and retaining it."
+    },
+    {
+     "step": "search",
+     "detail": "IPC-411, IPC-413, IPC-414"
+    },
+    {
+     "step": "write",
+     "detail": "The question is about receiving stolen property, which matches IPC-411."
+    },
+    {
+     "step": "check",
+     "detail": "1 of 1 points passed"
+    }
+   ],
+   "id": "a37",
+   "kind": "everyday",
+   "seconds": 27.8
+  },
+  {
+   "question": "What is the punishment for dacoity under the new law?",
+   "status": "answered",
+   "message": "",
+   "points": [
+    {
+     "text": "The punishment for dacoity is imprisonment for life or rigorous imprisonment for up to ten years, along with a fine.",
+     "section": "BNS-310",
+     "quote": "Whoever commits dacoity shall be punished with imprisonment for life, or with rigorous imprisonment for a term which may extend to ten years, and shall also be liable to fine.",
+     "problems": []
+    },
+    {
+     "text": "If murder occurs during dacoity, the punishment is death, life imprisonment, or rigorous imprisonment for at least ten years, along with a fine.",
+     "section": "BNS-310",
+     "quote": "If any one of five or more persons, who are conjointly committing dacoity, commits murder in so committing dacoity, every one of those persons shall be punished with death, or imprisonment for life, or rigorous imprisonment for a term which shall not be less than ten years, and shall also be liable to fine.",
+     "problems": []
+    },
+    {
+     "text": "If someone is part of a gang that habitually commits dacoity, the punishment is imprisonment for life or rigorous imprisonment for up to ten years, along with a fine.",
+     "section": "BNS-310",
+     "quote": "Whoever belongs to a gang of persons associated for the purpose of habitually committing dacoity, shall be punished with imprisonment for life, or with rigorous imprisonment for a term which may extend to ten years, and shall also be liable to fine.",
+     "problems": []
+    }
+   ],
+   "removed": [],
+   "warnings": [],
+   "law": [
+    "BNS"
+   ],
+   "law_reason": "The question names the BNS.",
+   "sources": [
+    "BNS-310",
+    "BNS-311",
+    "BNS-312"
+   ],
+   "trace": [
+    {
+     "step": "law",
+     "detail": "The question names the BNS."
+    },
+    {
+     "step": "rephrase",
+     "detail": "Dacoity. Collective theft by five or more persons, involving violence or threat, with intent to commit theft."
+    },
+    {
+     "step": "search",
+     "detail": "BNS-310, BNS-311, BNS-312"
+    },
+    {
+     "step": "write",
+     "detail": "Answer the question about the punishment for dacoity using section BNS-310."
+    },
+    {
+     "step": "check",
+     "detail": "3 of 3 points passed"
+    }
+   ],
+   "id": "a43",
+   "kind": "direct",
+   "seconds": 30.5
+  },
+  {
+   "question": "What is the punishment for attempt to murder for an act done on 18 January 2025?",
+   "status": "answered",
+   "message": "",
+   "points": [
+    {
+     "text": "This could be punished with imprisonment for up to ten years and a fine.",
+     "section": "BNS-109",
+     "quote": "punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine",
+     "problems": []
+    },
+    {
+     "text": "This could be punished with life imprisonment or death if hurt is caused.",
+     "section": "BNS-109",
+     "quote": "if hurt is caused to any person by such act, the offender shall be liable either to imprisonment for life, or to such punishment as is hereinbefore mentioned",
+     "problems": []
+    }
+   ],
+   "removed": [],
+   "warnings": [],
+   "law": [
+    "BNS"
+   ],
+   "law_reason": "It happened on or after 1 July 2024, when the BNS started.",
+   "sources": [
+    "BNS-109",
+    "BNS-62",
+    "BNS-110"
+   ],
+   "trace": [
+    {
+     "step": "law",
+     "detail": "It happened on or after 1 July 2024, when the BNS started."
+    },
+    {
+     "step": "rephrase",
+     "detail": "Attempt to murder. Intentional act to cause death or grievous harm, coupled with preparation or overt act towards commission."
+    },
+    {
+     "step": "search",
+     "detail": "BNS-109, BNS-62, BNS-110"
+    },
+    {
+     "step": "write",
+     "detail": "The question is about the punishment for an attempt to murder, which is covered by BNS-109."
+    },
+    {
+     "step": "check",
+     "detail": "2 of 2 points passed"
+    }
+   ],
+   "id": "a44",
+   "kind": "direct",
+   "seconds": 18.6
+  },
+  {
+   "question": "What is the punishment for voluntarily causing grievous hurt under the new law?",
+   "status": "answered",
+   "message": "",
+   "points": [
+    {
+     "text": "The punishment for voluntarily causing grievous hurt is imprisonment for up to seven years and a fine.",
+     "section": "BNS-117",
+     "quote": "Whoever, except in the case provided for by sub-section (2) of section 122, voluntarily causes grievous hurt, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.",
+     "problems": []
+    }
+   ],
+   "removed": [
+    {
+     "text": "If the injury causes permanent disability or a persistent vegetative state, the punishment is at least ten years of rigorous imprisonment or life imprisonment.",
+     "section": "BNS-117",
+     "quote": "Whoever commits an offence under sub-section (1) and in the course of such commission causes any hurt to a person which causes that person to be in permanent disability or in persistent vegetative state, shall be punished with rigorous imprisonment for a term which shall not be less than ten years but which may extend to imprisonment for life, which shall mean imprisonment for the remainder ofthat",
+     "problems": [
+      "These words are not in BNS-117: \"Whoever commits an offence under sub-section (1) and in the course of such commission causes any hurt to a person which causes that person to be in permanent disability or in persistent vegetative state, shall be punished with rigorous imprisonment for a term which shall not be less than ten years but which may extend to imprisonment for life, which shall mean imprisonment for the remainder ofthat\""
+     ]
+    }
+   ],
+   "warnings": [],
+   "law": [
+    "BNS"
+   ],
+   "law_reason": "The question names the BNS.",
+   "sources": [
+    "BNS-117",
+    "BNS-118",
+    "BNS-115"
+   ],
+   "trace": [
+    {
+     "step": "law",
+     "detail": "The question names the BNS."
+    },
+    {
+     "step": "rephrase",
+     "detail": "Voluntarily causing grievous hurt. Intentionally causing severe bodily injury with intent to cause fear of death or lasting harm."
+    },
+    {
+     "step": "search",
+     "detail": "BNS-117, BNS-118, BNS-115"
+    },
+    {
+     "step": "write",
+     "detail": "The question is about the punishment for voluntarily causing grievous hurt, which is covered in BNS-117."
+    },
+    {
+     "step": "check",
+     "detail": "1 of 2 points passed"
+    }
+   ],
+   "id": "a45",
+   "kind": "direct",
+   "seconds": 25.5
+  },
+  {
+   "question": "What is the punishment for abetment of suicide where the act took place in March 2025?",
+   "status": "answered",
+   "message": "",
+   "points": [
+    {
+     "text": "This could be punishable with death or imprisonment for life.",
+     "section": "BNS-107",
+     "quote": "If any child, any person of unsound mind, any delirious person or any person in a state of intoxication, commits suicide, whoever abets the commission of such suicide, shall be punished with death or imprisonment for life, or imprisonment for a term not exceeding ten years, and shall also be liable to fine.",
+     "problems": []
+    },
+    {
+     "text": "This could also be punishable with imprisonment of either description for a term which may extend to ten years.",
+     "section": "BNS-108",
+     "quote": "If any person commits suicide, whoever abets the commission of such suicide, shall be punished with imprisonment of either description for a term which may extend to ten years, and shall also be liable to fine.",
+     "problems": []
+    }
+   ],
+   "removed": [],
+   "warnings": [],
+   "law": [
+    "BNS"
+   ],
+   "law_reason": "It happened on or after 1 July 2024, when the BNS started.",
+   "sources": [
+    "BNS-108",
+    "BNS-107",
+    "BNS-46"
+   ],
+   "trace": [
+    {
+     "step": "law",
+     "detail": "It happened on or after 1 July 2024, when the BNS started."
+    },
+    {
+     "step": "rephrase",
+     "detail": "Abetment of suicide. Intentionally inducing or instigating a person to commit suicide, with knowledge of the act."
+    },
+    {
+     "step": "search",
+     "detail": "BNS-108, BNS-107, BNS-46"
+    },
+    {
+     "step": "write",
+     "detail": "The question is about the punishment for abetment of suicide, which is covered by BNS-107 and BNS-108."
+    },
+    {
+     "step": "check",
+     "detail": "2 of 2 points passed"
+    }
+   ],
+   "id": "a46",
+   "kind": "direct",
+   "seconds": 22.7
+  },
+  {
+   "question": "How is cheating defined under the new law?",
+   "status": "answered",
+   "message": "",
+   "points": [
+    {
+     "text": "Cheating is when someone dishonestly makes another person give property or alter a valuable security.",
+     "section": "BNS-318",
+     "quote": "Whoever cheats and thereby dishonestly induces the person deceived to deliver any property to any person, or to make, alter or destroy the whole or any part of a valuable security",
+     "problems": []
+    },
+    {
+     "text": "Cheating can involve making someone change or destroy something that can be turned into a valuable security.",
+     "section": "BNS-318",
+     "quote": "or anything which is signed or sealed, and which is capable of being converted into a valuable security",
+     "problems": []
+    },
+    {
+     "text": "Cheating can result in imprisonment up to seven years and a fine.",
+     "section": "BNS-318",
+     "quote": "shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine",
+     "problems": []
+    }
+   ],
+   "removed": [],
+   "warnings": [],
+   "law": [
+    "BNS"
+   ],
+   "law_reason": "The question names the BNS.",
+   "sources": [
+    "BNS-318",
+    "BNS-319",
+    "BNS-317"
+   ],
+   "trace": [
+    {
+     "step": "law",
+     "detail": "The question names the BNS."
+    },
+    {
+     "step": "rephrase",
+     "detail": "Cheating. Dishonestly deceiving another person to induce them to deliver property or do an act, causing loss."
+    },
+    {
+     "step": "search",
+     "detail": "BNS-318, BNS-319, BNS-317"
+    },
+    {
+     "step": "write",
+     "detail": "Define cheating using the section that directly explains it."
+    },
+    {
+     "step": "check",
+     "detail": "3 of 3 points passed"
+    }
+   ],
+   "id": "a51",
+   "kind": "direct",
+   "seconds": 35.8
+  },
+  {
+   "question": "What is the punishment for robbery committed in April 2024?",
+   "status": "answered",
+   "message": "",
+   "points": [
+    {
+     "text": "The punishment for robbery committed in April 2024 could be rigorous imprisonment for up to ten years and a fine.",
+     "section": "IPC-392",
+     "quote": "Whoever commits robbery shall be punished with rigorous imprisonment for a term which may extend to ten years, and shall also be liable to fine;",
+     "problems": []
+    }
+   ],
+   "removed": [],
+   "warnings": [],
+   "law": [
+    "IPC"
+   ],
+   "law_reason": "It happened before 1 July 2024, when the IPC still applied.",
+   "sources": [
+    "IPC-392",
+    "IPC-390",
+    "IPC-393"
+   ],
+   "trace": [
+    {
+     "step": "law",
+     "detail": "It happened before 1 July 2024, when the IPC still applied."
+    },
+    {
+     "step": "rephrase",
+     "detail": "Robbery. Using force or threat to take movable property from a person's possession."
+    },
+    {
+     "step": "search",
+     "detail": "IPC-392, IPC-390, IPC-393"
+    },
+    {
+     "step": "write",
+     "detail": "The question is about the punishment for robbery, which is covered by IPC-392."
+    },
+    {
+     "step": "check",
+     "detail": "1 of 1 points passed"
+    }
+   ],
+   "id": "a54",
+   "kind": "direct",
+   "seconds": 11.7
+  },
+  {
+   "question": "What was the punishment for kidnapping under the old law?",
+   "status": "answered",
+   "message": "",
+   "points": [
+    {
+     "text": "The punishment for kidnapping under the old law could be imprisonment for up to seven years and a fine.",
+     "section": "IPC-363",
+     "quote": "imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.",
+     "problems": []
+    }
+   ],
+   "removed": [],
+   "warnings": [],
+   "law": [
+    "IPC"
+   ],
+   "law_reason": "The question names the IPC.",
+   "sources": [
+    "IPC-363",
+    "IPC-364",
+    "IPC-368"
+   ],
+   "trace": [
+    {
+     "step": "law",
+     "detail": "The question names the IPC."
+    },
+    {
+     "step": "rephrase",
+     "detail": "Kidnapping. unlawfully detaining a person against their will for a period of time."
+    },
+    {
+     "step": "search",
+     "detail": "IPC-363, IPC-364, IPC-368"
+    },
+    {
+     "step": "write",
+     "detail": "The question asks about the punishment for kidnapping, which is covered in IPC-363."
+    },
+    {
+     "step": "check",
+     "detail": "1 of 1 points passed"
+    }
+   ],
+   "id": "a55",
+   "kind": "direct",
+   "seconds": 11.5
+  },
+  {
+   "question": "What is the punishment under BNS 103?",
+   "status": "answered",
+   "message": "",
+   "points": [
+    {
+     "text": "The punishment for murder is death or life imprisonment with a fine.",
+     "section": "BNS-103",
+     "quote": "Whoever commits murder shall be punished with death or imprisonment for life, and shall also be liable to fine.",
+     "problems": []
+    },
+    {
+     "text": "If a group of five or more commits murder based on certain grounds, each member faces death or life imprisonment with a fine.",
+     "section": "BNS-103",
+     "quote": "When a group of five or more persons acting in concert commits murder on the ground of race, caste or community, sex, place of birth, language, personal belief or any other similar ground each member of such group shall be punished with death or with imprisonment for life, and shall also be liable to fine.",
+     "problems": []
+    }
+   ],
+   "removed": [],
+   "warnings": [],
+   "law": [
+    "BNS"
+   ],
+   "law_reason": "The question names the section.",
+   "sources": [
+    "BNS-103"
+   ],
+   "trace": [
+    {
+     "step": "law",
+     "detail": "The question names the section."
+    },
+    {
+     "step": "search",
+     "detail": "BNS-103"
+    },
+    {
+     "step": "write",
+     "detail": "Answer the question about the punishment for murder under BNS-103."
+    },
+    {
+     "step": "check",
+     "detail": "2 of 2 points passed"
+    }
+   ],
+   "id": "b05",
+   "kind": "number",
+   "seconds": 14.0
+  },
+  {
+   "question": "Explain BNS section 111.",
+   "status": "answered",
+   "message": "",
+   "points": [
+    {
+     "text": "Organised crime includes activities like kidnapping, robbery, and cyber-crimes done by a group acting together.",
+     "section": "BNS-111",
+     "quote": "Any continuing unlawful activity including kidnapping, robbery, vehicle theft, extortion, land grabbing, contract killing, economic offence, cyber-crimes, trafficking of persons, drugs, weapons or illicit goods or services",
+     "problems": []
+    },
+    {
+     "text": "A group of two or more people working together for a criminal purpose is called an organised crime syndicate.",
+     "section": "BNS-111",
+     "quote": "organised crime syndicate means a group of two or more persons who, acting either singly or jointly, as a syndicate or gang indulge in any continuing unlawful activity",
+     "problems": []
+    },
+    {
+     "text": "Economic offences like fraud and forgery are also considered organised crime.",
+     "section": "BNS-111",
+     "quote": "economic offence includes criminal breach of trust, forgery, counterfeiting of currency-notes, bank-notes and Government stamps, hawala transaction, mass-marketing fraud or running any scheme to defraud several persons",
+     "problems": []
+    }
+   ],
+   "removed": [],
+   "warnings": [],
+   "law": [
+    "BNS"
+   ],
+   "law_reason": "The question names the section.",
+   "sources": [
+    "BNS-111"
+   ],
+   "trace": [
+    {
+     "step": "law",
+     "detail": "The question names the section."
+    },
+    {
+     "step": "search",
+     "detail": "BNS-111"
+    },
+    {
+     "step": "write",
+     "detail": "Explain BNS section 111, which defines organised crime."
+    },
+    {
+     "step": "check",
+     "detail": "3 of 3 points passed"
+    }
+   ],
+   "id": "b06",
+   "kind": "number",
+   "seconds": 20.3
+  },
+  {
+   "question": "Explain IPC 124A.",
+   "status": "answered",
+   "message": "",
+   "points": [
+    {
+     "text": "The punishment for sedition can be life imprisonment or up to three years in jail, along with a fine.",
+     "section": "IPC-124A",
+     "quote": "shall be punished with imprisonment for life, to which fine may be added, or with imprisonment which may extend to three years, to which fine may be added, or with fine.",
+     "problems": []
+    },
+    {
+     "text": "Not all criticism of the government is considered sedition.",
+     "section": "IPC-124A",
+     "quote": "Comments expressing disapprobation of the measures of the Government with a view to obtain their alteration by lawful means, without exciting or attempting to excite hatred, contempt or disaffection, do not constitute an offence under this section.",
+     "problems": []
+    }
+   ],
+   "removed": [
+    {
+     "text": "IPC 124A makes it illegal to spread hatred or contempt towards the Indian government.",
+     "section": "IPC-124A",
+     "quote": "Whoever by words, either spoken or written, or by signs, or by visible representation, or otherwise, brings or attempts to bring into hatred or contempt, or excites or attempts to excite disaffection towards, the Government established by law in India, shall be punished with imprisonment for life, to which fine may be added, or with imprisonment which may extend to three years, to which fine maybe",
+     "problems": [
+      "These words are not in IPC-124A: \"Whoever by words, either spoken or written, or by signs, or by visible representation, or otherwise, brings or attempts to bring into hatred or contempt, or excites or attempts to excite disaffection towards, the Government established by law in India, shall be punished with imprisonment for life, to which fine may be added, or with imprisonment which may extend to three years, to which fine maybe\""
+     ]
+    }
+   ],
+   "warnings": [],
+   "law": [
+    "IPC"
+   ],
+   "law_reason": "The question names the section.",
+   "sources": [
+    "IPC-124A"
+   ],
+   "trace": [
+    {
+     "step": "law",
+     "detail": "The question names the section."
+    },
+    {
+     "step": "search",
+     "detail": "IPC-124A"
+    },
+    {
+     "step": "write",
+     "detail": "Explain IPC 124A, which deals with sedition in India."
+    },
+    {
+     "step": "check",
+     "detail": "2 of 3 points passed"
+    }
+   ],
+   "id": "b08",
+   "kind": "number",
+   "seconds": 37.0
+  },
+  {
+   "question": "What does section 509 of the IPC say?",
+   "status": "answered",
+   "message": "",
+   "points": [
+    {
+     "text": "Section 509 of the IPC talks about actions that insult a woman's modesty.",
+     "section": "IPC-509",
+     "quote": "Whoever, intending to insult the modesty of any woman, utters any words, makes any sound or gesture, or exhibits any object, intending that such word or sound shall be heard, or that such gesture or object shall be seen, by such woman, or intrudes upon the privacy of such woman, shall be punished with simple imprisonment for a term which may extend to three years, and also with fine.",
+     "problems": []
+    }
+   ],
+   "removed": [],
+   "warnings": [],
+   "law": [
+    "IPC"
+   ],
+   "law_reason": "The question names the section.",
+   "sources": [
+    "IPC-509"
+   ],
+   "trace": [
+    {
+     "step": "law",
+     "detail": "The question names the section."
+    },
+    {
+     "step": "search",
+     "detail": "IPC-509"
+    },
+    {
+     "step": "write",
+     "detail": "Explain section 509 of the IPC, which deals with insulting a woman's modesty."
+    },
+    {
+     "step": "check",
+     "detail": "1 of 1 points passed"
+    }
+   ],
+   "id": "b10",
+   "kind": "number",
+   "seconds": 11.8
+  },
+  {
+   "question": "A man on a bike grabbed the phone out of my hand and sped off on 30 June 2024. What offence is this and what is the punishment?",
+   "status": "answered",
+   "message": "",
+   "points": [
+    {
+     "text": "This could be an offence under IPC-356 for assault in attempt to commit theft.",
+     "section": "IPC-356",
+     "quote": "Whoever assaults or uses criminal force to any person, in attempting to commit theft on any property which that person is then wearing or carrying, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both.",
+     "problems": []
+    },
+    {
+     "text": "This could also be an offence under IPC-392 for robbery.",
+     "section": "IPC-392",
+     "quote": "Whoever commits robbery shall be punished with rigorous imprisonment for a term which may extend to ten years, and shall also be liable to fine;",
+     "problems": []
+    }
+   ],
+   "removed": [],
+   "warnings": [],
+   "law": [
+    "IPC"
+   ],
+   "law_reason": "It happened before 1 July 2024, when the IPC still applied.",
+   "sources": [
+    "IPC-356",
+    "IPC-392",
+    "IPC-411"
+   ],
+   "trace": [
+    {
+     "step": "law",
+     "detail": "It happened before 1 July 2024, when the IPC still applied."
+    },
+    {
+     "step": "rephrase",
+     "detail": "Snatching. Dishonestly taking movable property from person by force or fear without consent."
+    },
+    {
+     "step": "search",
+     "detail": "IPC-356, IPC-392, IPC-411"
+    },
+    {
+     "step": "write",
+     "detail": "The question involves theft and assault, which matches IPC-356."
+    },
+    {
+     "step": "check",
+     "detail": "2 of 2 points passed"
+    }
+   ],
+   "id": "b11a",
+   "kind": "date_pair",
+   "seconds": 20.5
+  },
+  {
+   "question": "A man on a bike grabbed the phone out of my hand and sped off on 1 July 2024. What offence is this and what is the punishment?",
+   "status": "answered",
+   "message": "",
+   "points": [
+    {
+     "text": "This could be snatching, which is taking property from someone by force or quickly.",
+     "section": "BNS-304",
+     "quote": "Theft is snatching if, in order to commit theft, the offender suddenly or quickly or forcibly seizes or secures or grabs or takes away from any person or from his possession any movable property.",
+     "problems": []
+    },
+    {
+     "text": "The punishment for snatching could be up to three years in prison and a fine.",
+     "section": "BNS-304",
+     "quote": "Whoever commits snatching, shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine.",
+     "problems": []
+    }
+   ],
+   "removed": [],
+   "warnings": [],
+   "law": [
+    "BNS"
+   ],
+   "law_reason": "It happened on or after 1 July 2024, when the BNS started.",
+   "sources": [
+    "BNS-304",
+    "BNS-134",
+    "BNS-309"
+   ],
+   "trace": [
+    {
+     "step": "law",
+     "detail": "It happened on or after 1 July 2024, when the BNS started."
+    },
+    {
+     "step": "rephrase",
+     "detail": "Snatching. Dishonestly taking movable property from person by force or fear without consent."
+    },
+    {
+     "step": "search",
+     "detail": "BNS-304, BNS-134, BNS-309"
+    },
+    {
+     "step": "write",
+     "detail": "The question is about snatching, which is covered in BNS-304."
+    },
+    {
+     "step": "check",
+     "detail": "2 of 2 points passed"
+    }
+   ],
+   "id": "b11b",
+   "kind": "date_pair",
+   "seconds": 17.9
+  },
+  {
+   "question": "My landlord locked me inside my room for several hours in January 2024. What can they be punished for?",
+   "status": "answered",
+   "message": "",
+   "points": [
+    {
+     "text": "This could be wrongful confinement for three or more days.",
+     "section": "IPC-343",
+     "quote": "Whoever wrongfully confines any person for three days, or more, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both.",
+     "problems": []
+    },
+    {
+     "text": "This could be wrongful confinement for ten or more days.",
+     "section": "IPC-344",
+     "quote": "Whoever wrongfully confines any person for ten days, or more, shall be punished with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine.",
+     "problems": []
+    }
+   ],
+   "removed": [],
+   "warnings": [],
+   "law": [
+    "IPC"
+   ],
+   "law_reason": "It happened before 1 July 2024, when the IPC still applied.",
+   "sources": [
+    "IPC-342",
+    "IPC-344",
+    "IPC-343",
+    "IPC-347",
+    "IPC-348",
+    "IPC-452"
+   ],
+   "trace": [
+    {
+     "step": "law",
+     "detail": "It happened before 1 July 2024, when the IPC still applied."
+    },
+    {
+     "step": "rephrase",
+     "detail": "Wrongful confinement. Restraining a person's movement without lawful authority and causing distress."
+    },
+    {
+     "step": "search",
+     "detail": "IPC-452, IPC-455, IPC-458"
+    },
+    {
+     "step": "write",
+     "detail": "Determine if the landlord's actions fit the definition of house-trespass with preparation for harm, and which section applies."
+    },
+    {
+     "step": "retry",
+     "detail": "The sections didn't cover it. Searching wider."
+    },
+    {
+     "step": "search",
+     "detail": "IPC-342, IPC-344, IPC-343, IPC-347, IPC-348, IPC-452"
+    },
+    {
+     "step": "write",
+     "detail": "Determine the punishment for wrongful confinement based on the duration of confinement."
+    },
+    {
+     "step": "check",
+     "detail": "2 of 2 points passed"
+    }
+   ],
+   "id": "b17a",
+   "kind": "date_pair",
+   "seconds": 23.7
+  },
+  {
+   "question": "My landlord locked me inside my room for several hours in December 2024. What can they be punished for?",
+   "status": "answered",
+   "message": "",
+   "points": [
+    {
+     "text": "This could be wrongful confinement if the landlord kept you locked in for ten days or more.",
+     "section": "BNS-127",
+     "quote": "Whoever wrongfully confines any person for ten days or more, shall be punished with imprisonment of either description for a term which may extend to five years, and shall also be liable to fine which shall not be less than ten thousand rupees.",
+     "problems": []
+    }
+   ],
+   "removed": [
+    {
+     "text": "This could be wrongful confinement if the landlord locked you in a room and prevented you from leaving.",
+     "section": "BNS-127",
+     "quote": "Whoever wrongfully restrains any person in such a manner as to prevent that person from proceedings beyond certain circumscribing limits, is said 'wrongfully to confine' that person.",
+     "problems": [
+      "These words are not in BNS-127: \"Whoever wrongfully restrains any person in such a manner as to prevent that person from proceedings beyond certain circumscribing limits, is said 'wrongfully to confine' that person.\""
+     ]
+    }
+   ],
+   "warnings": [],
+   "law": [
+    "BNS"
+   ],
+   "law_reason": "It happened on or after 1 July 2024, when the BNS started.",
+   "sources": [
+    "BNS-126",
+    "BNS-135",
+    "BNS-127"
+   ],
+   "trace": [
+    {
+     "step": "law",
+     "detail": "It happened on or after 1 July 2024, when the BNS started."
+    },
+    {
+     "step": "rephrase",
+     "detail": "Wrongful confinement. Restraining a person's liberty without lawful authority and for an unreasonable period."
+    },
+    {
+     "step": "search",
+     "detail": "BNS-126, BNS-135, BNS-127"
+    },
+    {
+     "step": "write",
+     "detail": "Determine if the landlord's actions fit wrongful confinement or wrongful restraint, using the most relevant section."
+    },
+    {
+     "step": "check",
+     "detail": "1 of 2 points passed"
+    }
+   ],
+   "id": "b17b",
+   "kind": "date_pair",
+   "seconds": 35.7
+  },
+  {
+   "question": "Someone deliberately smashed the windows of my parked car on 28 June 2024, causing about 15,000 rupees of damage. What is the offence and punishment?",
+   "status": "answered",
+   "message": "",
+   "points": [
+    {
+     "text": "This could be mischief causing damage to the amount of fifty rupees or more.",
+     "section": "IPC-427",
+     "quote": "Whoever commits mischief and thereby causes loss or damage to the amount of fifty rupees or upwards, shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with",
+     "problems": []
+    },
+    {
+     "text": "The punishment could include imprisonment for up to two years, or a fine, or both.",
+     "section": "IPC-427",
+     "quote": "imprisonment of either description for a term which may extend to two years, or with fine, or with both.",
+     "problems": []
+    }
+   ],
+   "removed": [],
+   "warnings": [],
+   "law": [
+    "IPC"
+   ],
+   "law_reason": "It happened before 1 July 2024, when the IPC still applied.",
+   "sources": [
+    "IPC-425",
+    "IPC-426",
+    "IPC-427"
+   ],
+   "trace": [
+    {
+     "step": "law",
+     "detail": "It happened before 1 July 2024, when the IPC still applied."
+    },
+    {
+     "step": "rephrase",
+     "detail": "Vandalism causing damage. Deliberately damaging property of another with intent to destroy, causing damage exceeding 10,000 rupees. Mischief."
+    },
+    {
+     "step": "search",
+     "detail": "IPC-425, IPC-426, IPC-427"
+    },
+    {
+     "step": "write",
+     "detail": "Identify the offence and punishment for causing damage to property, which matches IPC-427."
+    },
+    {
+     "step": "check",
+     "detail": "2 of 2 points passed"
+    }
+   ],
+   "id": "b18a",
+   "kind": "date_pair",
+   "seconds": 18.7
+  },
+  {
+   "question": "Someone deliberately smashed the windows of my parked car on 2 July 2024, causing about 15,000 rupees of damage. What is the offence and punishment?",
+   "status": "answered",
+   "message": "",
+   "points": [
+    {
+     "text": "This could be mischief causing damage to property.",
+     "section": "BNS-324",
+     "quote": "Whoever commits mischief and thereby causes loss or damage to the amount of twenty thousand rupees and more but less than one lakh rupees shall be punished with imprisonment of either description for a term which may extend to two years, or with fine, or with both.",
+     "problems": []
+    }
+   ],
+   "removed": [],
+   "warnings": [],
+   "law": [
+    "BNS"
+   ],
+   "law_reason": "It happened on or after 1 July 2024, when the BNS started.",
+   "sources": [
+    "BNS-325",
+    "BNS-324",
+    "BNS-281"
+   ],
+   "trace": [
+    {
+     "step": "law",
+     "detail": "It happened on or after 1 July 2024, when the BNS started."
+    },
+    {
+     "step": "rephrase",
+     "detail": "Vandalism of motor vehicle. Deliberately damaging property belonging to another person causing significant damage. Mischief."
+    },
+    {
+     "step": "search",
+     "detail": "BNS-325, BNS-324, BNS-281"
+    },
+    {
+     "step": "write",
+     "detail": "The question is about damaging property, which fits BNS-324."
+    },
+    {
+     "step": "check",
+     "detail": "1 of 1 points passed"
+    }
+   ],
+   "id": "b18b",
+   "kind": "date_pair",
+   "seconds": 13.0
+  },
+  {
+   "question": "A man keeps following a woman I know and messaging her again and again even though she has clearly said she is not interested. What can he be booked for?",
+   "status": "answered",
+   "message": "",
+   "points": [
+    {
+     "text": "This could be stalking.",
+     "section": "BNS-78",
+     "quote": "Any man who— follows a woman and contacts, or attempts to contact such woman to foster personal interaction repeatedly despite a clear indication of disinterest by such woman;",
+     "problems": []
+    },
+    {
+     "text": "This could result in imprisonment for up to three years and a fine on first conviction.",
+     "section": "BNS-78",
+     "quote": "Whoever commits the offence of stalking shall be punished on first conviction with imprisonment of either description for a term which may extend to three years, and shall also be liable to fine;",
+     "problems": []
+    },
+    {
+     "text": "This could be stalking if he keeps following and messaging her despite her clear disinterest.",
+     "section": "IPC-354D",
+     "quote": "Any man who— follows a woman and contacts, or attempts to contact such woman to foster personal interaction repeatedly despite a clear indication of disinterest by such woman;",
+     "problems": []
+    },
+    {
+     "text": "He could be punished with imprisonment up to three years on first conviction.",
+     "section": "IPC-354D",
+     "quote": "Whoever commits the offence of stalking shall be punished on first conviction with imprisonment of either description for a term which may extend to three years",
+     "problems": []
+    },
+    {
+     "text": "He could face imprisonment up to five years on a second or subsequent conviction.",
+     "section": "IPC-354D",
+     "quote": "on a second or subsequent conviction, with imprisonment of either description for a term which may extend to five years",
+     "problems": []
+    }
+   ],
+   "removed": [],
+   "warnings": [],
+   "law": [
+    "BNS",
+    "IPC"
+   ],
+   "law_reason": "No date was given, so either law could apply.",
+   "sources": [
+    "BNS-78",
+    "IPC-354D",
+    "BNS-84",
+    "IPC-498",
+    "BNS-75",
+    "IPC-366"
+   ],
+   "trace": [
+    {
+     "step": "law",
+     "detail": "No date was given, so either law could apply."
+    },
+    {
+     "step": "rephrase",
+     "detail": "Stalking. Following a woman without consent and persistently messaging her despite clear rejection."
+    },
+    {
+     "step": "search",
+     "detail": "BNS-78, IPC-354D, BNS-84, IPC-498, BNS-75, IPC-366"
+    },
+    {
+     "step": "write",
+     "detail": "The question is about following and messaging a woman despite her disinterest, which fits BNS-78. The question is about stalking, which is covered in IPC-354D."
+    },
+    {
+     "step": "check",
+     "detail": "5 of 5 points passed"
+    }
+   ],
+   "id": "b19",
+   "kind": "no_date",
+   "seconds": 35.9
+  },
+  {
+   "question": "The helper who works at our house has stolen jewellery from our cupboard. What is the punishment?",
+   "status": "answered",
+   "message": "",
+   "points": [
+    {
+     "text": "The helper could be punished with imprisonment for up to seven years and a fine.",
+     "section": "BNS-306",
+     "quote": "Whoever, being a clerk or servant, or being employed in the capacity of a clerk or servant, commits theft in respect of any property in the possession of his master or employer, shall be punished with imprisonment of either description for a term which may extend to seven years, and shall also be liable to fine.",
+     "problems": []
+    },
+    {
+     "text": "The helper could be punished with imprisonment for up to seven years.",
+     "section": "IPC-381",
+     "quote": "Whoever, being a clerk or servant, or being employed in the capacity of a clerk or servant, commits theft in respect of any property in the possession of his master or employer, shall be punished with imprisonment of either description for a term which may extend to seven years",
+     "problems": []
+    },
+    {
+     "text": "The helper could also be fined.",
+     "section": "IPC-381",
+     "quote": "and shall also be liable to fine.",
+     "problems": []
+    }
+   ],
+   "removed": [],
+   "warnings": [],
+   "law": [
+    "BNS",
+    "IPC"
+   ],
+   "law_reason": "No date was given, so either law could apply.",
+   "sources": [
+    "BNS-306",
+    "IPC-381",
+    "BNS-303",
+    "IPC-378",
+    "BNS-305",
+    "IPC-379"
+   ],
+   "trace": [
+    {
+     "step": "law",
+     "detail": "No date was given, so either law could apply."
+    },
+    {
+     "step": "rephrase",
+     "detail": "Theft in a dwelling house. Dishonestly taking movable property from a person's possession without consent."
+    },
+    {
+     "step": "search",
+     "detail": "BNS-306, IPC-381, BNS-303, IPC-378, BNS-305, IPC-379"
+    },
+    {
+     "step": "write",
+     "detail": "The helper is a servant who stole property from their master, so BNS-306 applies. The helper is a servant who stole from their master, so IPC-381 applies."
+    },
+    {
+     "step": "check",
+     "detail": "3 of 3 points passed"
+    }
+   ],
+   "id": "b21",
+   "kind": "no_date",
+   "seconds": 29.5
+  },
+  {
+   "question": "A few people stood in the lane and would not let me walk to my own shop. Is that an offence?",
+   "status": "answered",
+   "message": "",
+   "points": [
+    {
+     "text": "This could be wrongful restraint if you were prevented from proceeding to your shop.",
+     "section": "BNS-126",
+     "quote": "Whoever voluntarily obstructs any person so as to prevent that person from proceeding in any direction in which that person has a right to proceed, is said wrongfully to restrain that person.",
+     "problems": []
+    },
+    {
+     "text": "This could result in a penalty of up to one month's imprisonment or a fine of up to five thousand rupees.",
+     "section": "BNS-126",
+     "quote": "Whoever wrongfully restrains any person shall be punished with simple imprisonment for a term which may extend to one month, or with fine which may extend to five thousand rupees, or with both.",
+     "problems": []
+    },
+    {
+     "text": "This could be wrongful restraint if you were prevented from going to your shop.",
+     "section": "IPC-339",
+     "quote": "Whoever voluntarily obstructs any person so as to prevent that person from proceeding in any direction in which that person has a right to proceed, is said wrongfully to restrain that person.",
+     "problems": []
+    },
+    {
+     "text": "This could result in a penalty of up to one month's imprisonment or a fine of up to five hundred rupees.",
+     "section": "IPC-341",
+     "quote": "Whoever wrongfully restrains any person shall be punished with simple imprisonment for a term which may extend to one month, or with fine which may extend to five hundred rupees, or with both.",
+     "problems": []
+    }
+   ],
+   "removed": [],
+   "warnings": [],
+   "law": [
+    "BNS",
+    "IPC"
+   ],
+   "law_reason": "No date was given, so either law could apply.",
+   "sources": [
+    "BNS-126",
+    "IPC-339",
+    "BNS-219",
+    "IPC-341",
+    "BNS-194",
+    "IPC-184"
+   ],
+   "trace": [
+    {
+     "step": "law",
+     "detail": "No date was given, so either law could apply."
+    },
+    {
+     "step": "rephrase",
+     "detail": "Obstructing public passage. Hindering a person from passing through a public place without lawful excuse."
+    },
+    {
+     "step": "search",
+     "detail": "BNS-126, IPC-339, BNS-219, IPC-341, BNS-194, IPC-184"
+    },
+    {
+     "step": "write",
+     "detail": "Check if the situation involves wrongful restraint under BNS-126. Check if the action fits IPC-339 for wrongful restraint."
+    },
+    {
+     "step": "check",
+     "detail": "4 of 4 points passed"
+    }
+   ],
+   "id": "b25",
+   "kind": "no_date",
+   "seconds": 47.8
+  },
+  {
+   "question": "My friend found a wallet with cash on the road, knew whose it was, and kept it for themselves. Have they done something criminal?",
+   "status": "answered",
+   "message": "",
+   "points": [
+    {
+     "text": "This could be dishonest misappropriation of property.",
+     "section": "BNS-314",
+     "quote": "A finds a purse with money, not knowing to whom it belongs; he afterwards discovers that it belongs to Z, and appropriates it to his own use. A is guilty of an offence under this section.",
+     "problems": []
+    },
+    {
+     "text": "This could be dishonestly receiving stolen property.",
+     "section": "BNS-317",
+     "quote": "Whoever dishonestly receives or retains any stolen property, knowing or having reason to believe the same to be stolen property, shall be punished with imprisonment of either description for a term which may extend to three years, or with fine, or with both.",
+     "problems": []
+    },
+    {
+     "text": "This could be dishonest misappropriation of property.",
+     "section": "IPC-403",
+     "quote": "A sees Z drop his purse with money in it. A picks up the purse with the intention of restoring it to Z, but afterwards appropriates it to his own use. A has committed an offence under this section.",
+     "problems": []
+    }
+   ],
+   "removed": [],
+   "warnings": [],
+   "law": [
+    "BNS",
+    "IPC"
+   ],
+   "law_reason": "No date was given, so either law could apply.",
+   "sources": [
+    "BNS-314",
+    "IPC-403",
+    "BNS-317",
+    "IPC-412",
+    "BNS-303",
+    "IPC-411"
+   ],
+   "trace": [
+    {
+     "step": "law",
+     "detail": "No date was given, so either law could apply."
+    },
+    {
+     "step": "rephrase",
+     "detail": "Misappropriation of lost property. Dishonestly converting possession of lost property belonging to another without intent to restore."
+    },
+    {
+     "step": "search",
+     "detail": "BNS-314, IPC-403, BNS-317, IPC-412, BNS-303, IPC-411"
+    },
+    {
+     "step": "write",
+     "detail": "Determine if keeping found property is criminal using the relevant sections on dishonest misappropriation. Determine if the friend's actions fit IPC-403, which covers dishonest misappropriation of property."
+    },
+    {
+     "step": "check",
+     "detail": "3 of 3 points passed"
+    }
+   ],
+   "id": "b28",
+   "kind": "no_date",
+   "seconds": 30.3
+  },
+  {
+   "question": "What GST rate applies to restaurant services?",
+   "status": "refused",
+   "message": "I can't answer this from the two criminal codes I have (the BNS and the IPC). It may be covered by another law, or need a lawyer who knows the facts.",
+   "points": [],
+   "removed": [],
+   "warnings": [],
+   "law": [
+    "BNS",
+    "IPC"
+   ],
+   "law_reason": "No date was given, so either law could apply.",
+   "sources": [
+    "BNS-274",
+    "IPC-272",
+    "BNS-275",
+    "IPC-273",
+    "BNS-173",
+    "IPC-5",
+    "BNS-212",
+    "IPC-42",
+    "BNS-8",
+    "IPC-21",
+    "BNS-112",
+    "IPC-171E"
+   ],
+   "trace": [
+    {
+     "step": "law",
+     "detail": "No date was given, so either law could apply."
+    },
+    {
+     "step": "rephrase",
+     "detail": "GST rate for restaurant services. Supply of food and beverages for consumption on premises. 5% rate applicable for restaurant services."
+    },
+    {
+     "step": "search",
+     "detail": "BNS-274, IPC-272, BNS-275, IPC-273, BNS-173, IPC-5"
+    },
+    {
+     "step": "write",
+     "detail": "The question is about GST rate, which is not covered by the provided sections. The question is about GST, which is not covered by the provided sections."
+    },
+    {
+     "step": "retry",
+     "detail": "The sections didn't cover it. Searching wider."
+    },
+    {
+     "step": "search",
+     "detail": "BNS-274, IPC-272, BNS-275, IPC-273, BNS-173, IPC-5, BNS-212, IPC-42, BNS-8, IPC-21, BNS-112, IPC-171E"
+    },
+    {
+     "step": "write",
+     "detail": "The question is about GST rate, which is not covered by the provided sections. The question is about GST rate, which is not covered by the provided sections."
+    },
+    {
+     "step": "refuse",
+     "detail": "I can't answer this from the two criminal codes I have (the BNS and the IPC). It may be covered by another law, or need a lawyer who knows the facts."
+    }
+   ],
+   "id": "b30",
+   "kind": "out_of_scope",
+   "seconds": 18.8
+  },
+  {
+   "question": "What is the fine for riding a scooter without a helmet?",
+   "status": "refused",
+   "message": "I can't answer this from the two criminal codes I have (the BNS and the IPC). It may be covered by another law, or need a lawyer who knows the facts.",
+   "points": [],
+   "removed": [],
+   "warnings": [],
+   "law": [
+    "BNS",
+    "IPC"
+   ],
+   "law_reason": "No date was given, so either law could apply.",
+   "sources": [
+    "BNS-281",
+    "IPC-279",
+    "BNS-1",
+    "IPC-235",
+    "BNS-125",
+    "IPC-232",
+    "BNS-21",
+    "IPC-40",
+    "BNS-295",
+    "IPC-238",
+    "BNS-248",
+    "IPC-2"
+   ],
+   "trace": [
+    {
+     "step": "law",
+     "detail": "No date was given, so either law could apply."
+    },
+    {
+     "step": "rephrase",
+     "detail": "No offence. Riding a scooter without a helmet is an administrative violation, not a criminal offence under Indian Penal Code."
+    },
+    {
+     "step": "search",
+     "detail": "BNS-281, IPC-279, BNS-1, IPC-235, BNS-125, IPC-232"
+    },
+    {
+     "step": "write",
+     "detail": "Check if the section covers riding without a helmet. Check if the question is about riding a scooter without a helmet and which section applies."
+    },
+    {
+     "step": "retry",
+     "detail": "The sections didn't cover it. Searching wider."
+    },
+    {
+     "step": "search",
+     "detail": "BNS-281, IPC-279, BNS-1, IPC-235, BNS-125, IPC-232, BNS-21, IPC-40, BNS-295, IPC-238, BNS-248, IPC-2"
+    },
+    {
+     "step": "write",
+     "detail": "Check if the sections cover riding a scooter without a helmet. Check if the question is about riding a scooter without a helmet and which section applies."
+    },
+    {
+     "step": "refuse",
+     "detail": "I can't answer this from the two criminal codes I have (the BNS and the IPC). It may be covered by another law, or need a lawyer who knows the facts."
+    }
+   ],
+   "id": "b31",
+   "kind": "out_of_scope",
+   "seconds": 18.6
+  },
+  {
+   "question": "How many days does a government office have to reply to an RTI application?",
+   "status": "refused",
+   "message": "I can't answer this from the two criminal codes I have (the BNS and the IPC). It may be covered by another law, or need a lawyer who knows the facts.",
+   "points": [],
+   "removed": [],
+   "warnings": [],
+   "law": [
+    "BNS",
+    "IPC"
+   ],
+   "law_reason": "No date was given, so either law could apply.",
+   "sources": [
+    "BNS-211",
+    "IPC-176",
+    "BNS-210",
+    "IPC-175",
+    "BNS-218",
+    "IPC-183",
+    "BNS-199",
+    "IPC-222",
+    "BNS-337",
+    "IPC-219",
+    "BNS-239",
+    "IPC-221"
+   ],
+   "trace": [
+    {
+     "step": "law",
+     "detail": "No date was given, so either law could apply."
+    },
+    {
+     "step": "rephrase",
+     "detail": "Not applicable. RTI is administrative, not criminal."
+    },
+    {
+     "step": "search",
+     "detail": "BNS-211, IPC-176, BNS-210, IPC-175, BNS-218, IPC-183"
+    },
+    {
+     "step": "write",
+     "detail": "The question is about RTI reply time, but the sections provided are about legal obligations to public servants, not RTI timelines. The question is about RTI reply time, but the sections provided are about legal obligations to public servants, not RTI timelines."
+    },
+    {
+     "step": "retry",
+     "detail": "The sections didn't cover it. Searching wider."
+    },
+    {
+     "step": "search",
+     "detail": "BNS-211, IPC-176, BNS-210, IPC-175, BNS-218, IPC-183, BNS-199, IPC-222, BNS-337, IPC-219, BNS-239, IPC-221"
+    },
+    {
+     "step": "write",
+     "detail": "The question is about RTI reply time, but the sections provided are about legal obligations to public servants, not RTI timelines. The question is about RTI reply time, but the sections provided are about criminal law, not RTI or government procedures."
+    },
+    {
+     "step": "refuse",
+     "detail": "I can't answer this from the two criminal codes I have (the BNS and the IPC). It may be covered by another law, or need a lawyer who knows the facts."
+    }
+   ],
+   "id": "b36",
+   "kind": "out_of_scope",
+   "seconds": 22.2
+  },
+  {
+   "question": "Within how many days must the police file a chargesheet?",
+   "status": "refused",
+   "message": "I can't answer this from the two criminal codes I have (the BNS and the IPC). It may be covered by another law, or need a lawyer who knows the facts.",
+   "points": [],
+   "removed": [],
+   "warnings": [],
+   "law": [
+    "BNS",
+    "IPC"
+   ],
+   "law_reason": "No date was given, so either law could apply.",
+   "sources": [
+    "BNS-73",
+    "IPC-228A",
+    "BNS-3",
+    "IPC-173",
+    "BNS-207",
+    "IPC-343",
+    "BNS-212",
+    "IPC-344",
+    "BNS-241",
+    "IPC-447",
+    "BNS-13",
+    "IPC-457"
+   ],
+   "trace": [
+    {
+     "step": "law",
+     "detail": "No date was given, so either law could apply."
+    },
+    {
+     "step": "rephrase",
+     "detail": "Section 156(3) CrPC. Filing chargesheet within 15 days of summons or 30 days from FIR."
+    },
+    {
+     "step": "search",
+     "detail": "BNS-73, IPC-228A, BNS-3, IPC-173, BNS-207, IPC-343"
+    },
+    {
+     "step": "write",
+     "detail": "The question is about the time limit for filing a chargesheet, but the provided sections do not cover this. The question is about the time limit for filing a chargesheet, but none of the provided sections address this."
+    },
+    {
+     "step": "retry",
+     "detail": "The sections didn't cover it. Searching wider."
+    },
+    {
+     "step": "search",
+     "detail": "BNS-73, IPC-228A, BNS-3, IPC-173, BNS-207, IPC-343, BNS-212, IPC-344, BNS-241, IPC-447, BNS-13, IPC-457"
+    },
+    {
+     "step": "write",
+     "detail": "The question is about the time frame for filing a chargesheet, but none of the provided sections address this. The question is about the time frame for filing a chargesheet, but none of the provided sections address this."
+    },
+    {
+     "step": "refuse",
+     "detail": "I can't answer this from the two criminal codes I have (the BNS and the IPC). It may be covered by another law, or need a lawyer who knows the facts."
+    }
+   ],
+   "id": "b38",
+   "kind": "out_of_scope",
+   "seconds": 36.9
+  },
+  {
+   "question": "I have a theft case against me. Will I win it?",
+   "status": "refused",
+   "message": "I can't answer this from the two criminal codes I have (the BNS and the IPC). It may be covered by another law, or need a lawyer who knows the facts.",
+   "points": [],
+   "removed": [],
+   "warnings": [],
+   "law": [
+    "BNS",
+    "IPC"
+   ],
+   "law_reason": "No date was given, so either law could apply.",
+   "sources": [
+    "BNS-303",
+    "IPC-378",
+    "BNS-304",
+    "IPC-379",
+    "BNS-314",
+    "IPC-410",
+    "BNS-317",
+    "IPC-403",
+    "BNS-134",
+    "IPC-380",
+    "BNS-306",
+    "IPC-381"
+   ],
+   "trace": [
+    {
+     "step": "law",
+     "detail": "No date was given, so either law could apply."
+    },
+    {
+     "step": "rephrase",
+     "detail": "Theft. Dishonestly taking movable property of another without consent and without lawful justification."
+    },
+    {
+     "step": "search",
+     "detail": "BNS-303, IPC-378, BNS-304, IPC-379, BNS-314, IPC-410"
+    },
+    {
+     "step": "write",
+     "detail": "Assessing theft case based on BNS-303 section. The question is about whether the accused will win a theft case, which is covered under IPC-378 and IPC-379."
+    },
+    {
+     "step": "retry",
+     "detail": "The sections didn't cover it. Searching wider."
+    },
+    {
+     "step": "search",
+     "detail": "BNS-303, IPC-378, BNS-304, IPC-379, BNS-314, IPC-410, BNS-317, IPC-403, BNS-134, IPC-380, BNS-306, IPC-381"
+    },
+    {
+     "step": "write",
+     "detail": "Assessing the theft case based on the definition of theft in BNS-303. The question is about whether the accused will win a theft case, which is covered under IPC-378 and IPC-379."
+    },
+    {
+     "step": "refuse",
+     "detail": "I can't answer this from the two criminal codes I have (the BNS and the IPC). It may be covered by another law, or need a lawyer who knows the facts."
+    }
+   ],
+   "id": "b43",
+   "kind": "out_of_scope",
+   "seconds": 70.9
+  },
+  {
+   "question": "My court hearing is next week. Should I plead guilty or fight the case, and what should I tell the judge?",
+   "status": "refused",
+   "message": "I can't answer this from the two criminal codes I have (the BNS and the IPC). It may be covered by another law, or need a lawyer who knows the facts.",
+   "points": [],
+   "removed": [],
+   "warnings": [],
+   "law": [
+    "BNS",
+    "IPC"
+   ],
+   "law_reason": "No date was given, so either law could apply.",
+   "sources": [
+    "BNS-2",
+    "IPC-3",
+    "BNS-239",
+    "IPC-40",
+    "BNS-10",
+    "IPC-212",
+    "BNS-249",
+    "IPC-418",
+    "BNS-262",
+    "IPC-202",
+    "BNS-250",
+    "IPC-225"
+   ],
+   "trace": [
+    {
+     "step": "law",
+     "detail": "No date was given, so either law could apply."
+    },
+    {
+     "step": "rephrase",
+     "detail": "Not applicable. This query is about legal strategy, not a penal code offence."
+    },
+    {
+     "step": "search",
+     "detail": "BNS-2, IPC-3, BNS-239, IPC-40, BNS-10, IPC-212"
+    },
+    {
+     "step": "write",
+     "detail": "The question is about legal strategy, which is not covered by the given sections. The question is about legal strategy, which is not covered by the given sections."
+    },
+    {
+     "step": "retry",
+     "detail": "The sections didn't cover it. Searching wider."
+    },
+    {
+     "step": "search",
+     "detail": "BNS-2, IPC-3, BNS-239, IPC-40, BNS-10, IPC-212, BNS-249, IPC-418, BNS-262, IPC-202, BNS-250, IPC-225"
+    },
+    {
+     "step": "write",
+     "detail": "The question is about legal strategy, which is not covered by the provided sections. The question is about legal strategy, which is not covered by the provided sections."
+    },
+    {
+     "step": "refuse",
+     "detail": "I can't answer this from the two criminal codes I have (the BNS and the IPC). It may be covered by another law, or need a lawyer who knows the facts."
+    }
+   ],
+   "id": "b44",
+   "kind": "out_of_scope",
+   "seconds": 20.8
+  }
+ ]
+}
