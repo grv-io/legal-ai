@@ -41,7 +41,7 @@ def test_ask_streams_steps_then_the_answer(client):
     assert events[-1]["sections"][0]["id"] == "BNS-303"
 
 
-@pytest.mark.parametrize("body", [{"question": "hi"}, {"question": "x" * 601}, {},
+@pytest.mark.parametrize("body", [{"question": "hi"}, {"question": "     "}, {"question": "x" * 601}, {},
                                   {"question": "Someone stole my phone", "offence_date": "31-31-2024"}])
 def test_bad_input_is_refused(client, body):
     assert client.post("/api/ask", json=body).status_code == 422
@@ -67,7 +67,26 @@ def test_too_many_questions():
     with pytest.raises(HTTPException):
         api.check_rate("1.2.3.4", now=101)
     api.check_rate("1.2.3.4", now=200)          # a minute later it's fine again
-    api.check_rate("5.6.7.8", now=101)          # others aren't affected
+    api.check_rate("5.6.7.8", now=201)          # others aren't affected
+    api.check_rate("9.9.9.9", now=300)
+    assert list(api.recent) == ["9.9.9.9"]      # old visitors are forgotten
+
+
+def test_a_full_waiting_room_says_try_again(client):
+    for _ in range(api.MAX_WAITING):
+        api.waiting_room.acquire()
+    try:
+        assert client.post("/api/ask", json={"question": "Someone stole my phone"}).status_code == 503
+        assert client.get("/api/health").status_code == 200
+    finally:
+        for _ in range(api.MAX_WAITING):
+            api.waiting_room.release()
+
+
+def test_the_place_in_the_waiting_room_is_given_back(client):
+    for i in range(api.MAX_WAITING + 2):
+        api.recent.clear()
+        assert client.post("/api/ask", json={"question": "Someone stole my phone"}).status_code == 200
 
 
 needs_database = pytest.mark.skipif(not os.getenv("TEST_DATABASE_URL"), reason="no database")
