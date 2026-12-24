@@ -31,6 +31,7 @@ def test_true_points_pass(text):
     "Theft can bring up to three months in jail.",             # right number, wrong unit
     "Theft can bring at least three years in jail.",           # a maximum called a minimum
     "Theft can bring at least three years.",                   # the full stop once hid this one
+    "Theft can bring at least three years",
     "Theft can bring the death penalty.",
     "Theft can bring life imprisonment.",
     "Theft can bring a 3 crore fine.",

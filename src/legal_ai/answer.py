@@ -18,8 +18,7 @@ Reply in JSON:
   - "section": the id of the one section that proves it, such as "BNS-303".
   - "quote": 5 to 25 words in a row, copied exactly from that section. Don't shorten it with "...".
 
-Start with the offence that fits best. Some sections only apply to special facts, such as a certain weapon, place or kind of case. Use them only if the story has those facts. When a punishment is asked, or the question asks what can happen to someone, give the longest jail term and the fine exactly as the section says.
-If sections from both laws are given because the date is unknown, make points for each law."""
+The sections are listed best match first. Use the first one unless the story clearly doesn't fit it. Some sections only apply to special facts, such as a certain weapon, place, number of days or kind of case. Use them only if the story has those facts. When a punishment is asked, or the question asks what can happen to someone, give the longest jail term and the fine exactly as the section says."""
 
 def schema_for(section_ids):
     """The shape of a reply. "section" can only be one of the ids we gave the model."""
@@ -87,6 +86,20 @@ def build_prompt(question, chunks, feedback=""):
 
 
 def write_answer(question, chunks, feedback=""):
+    """With sections from both laws, write one answer for each. Asked for both at once, the
+    model often covered only one."""
+    groups = {}
+    for chunk in chunks:
+        groups.setdefault(chunk.section_id.split("-")[0], []).append(chunk)
+    drafts = [write_from(question, group, feedback) for group in groups.values()]
+    return Draft(
+        any(d.can_answer for d in drafts),
+        [p for d in drafts if d.can_answer for p in d.points],
+        " ".join(d.plan for d in drafts),
+    )
+
+
+def write_from(question, chunks, feedback):
     reply = ask_json(build_prompt(question, chunks, feedback), schema_for([c.section_id for c in chunks]), system=SYSTEM, max_tokens=700)
     if reply is None:
         return Draft(False, [], "The model's answer was cut off.")

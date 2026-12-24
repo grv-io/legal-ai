@@ -116,7 +116,7 @@ def missing_amounts(text, law_text, question):
 
 def unsupported_minimum(text, law_text):
     """"At least three years" is only true if the law sets three years as a minimum."""
-    pattern = r"(?:at least|minimum(?: of)?|not (?:be )?less than|no less than)\s+((?:\w+\W+){1,4})"
+    pattern = r"(?:at least|minimum(?: of)?|not (?:be )?less than|no less than)\s+((?:\w+\W*){1,4})"
     said = {a for m in re.finditer(pattern, text, re.I) for a in amounts(m[1]) if a[1]}
     in_law = {a for m in re.finditer(pattern, law_text, re.I) for a in amounts(m[1]) if a[1]}
     return said - in_law
