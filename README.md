@@ -47,6 +47,8 @@ Share of the needed sections found in the top 5:
   flatters the system. The final column is the one to trust.
 - Keyword search didn't clearly help. With the raw story it lowered the score on both sets.
 - Choosing the law takes plain date rules and no AI. It is one of the largest gains.
+- The retry didn't rescue any answer. It ran on 7 of the 67 final questions and all 7 were still
+  refused, 6 of them correctly.
 
 ## How it works
 1. **Law:** date rules pick the IPC, the BNS, or both when the date is unclear.
