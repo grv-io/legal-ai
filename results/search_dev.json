@@ -1,0 +1,5653 @@
+{
+ "nomic": {
+  "label": "Step 3: vectors, nomic-embed-text",
+  "seconds_per_question": 0.2,
+  "overall": {
+   "questions": 37,
+   "mrr": 0.341,
+   "recall@1": 21.6,
+   "recall@3": 41.9,
+   "recall@5": 45.9,
+   "recall@10": 52.7
+  },
+  "by_kind": {
+   "everyday": {
+    "questions": 16,
+    "mrr": 0.154,
+    "recall@1": 6.2,
+    "recall@3": 25.0,
+    "recall@5": 25.0,
+    "recall@10": 31.2
+   },
+   "direct": {
+    "questions": 7,
+    "mrr": 0.635,
+    "recall@1": 42.9,
+    "recall@3": 85.7,
+    "recall@5": 85.7,
+    "recall@10": 100.0
+   },
+   "number": {
+    "questions": 4,
+    "mrr": 0.633,
+    "recall@1": 50.0,
+    "recall@3": 75.0,
+    "recall@5": 100.0,
+    "recall@10": 100.0
+   },
+   "date_pair": {
+    "questions": 6,
+    "mrr": 0.167,
+    "recall@1": 16.7,
+    "recall@3": 16.7,
+    "recall@5": 16.7,
+    "recall@10": 16.7
+   },
+   "no_date": {
+    "questions": 4,
+    "mrr": 0.542,
+    "recall@1": 25.0,
+    "recall@3": 37.5,
+    "recall@5": 50.0,
+    "recall@10": 62.5
+   }
+  },
+  "rows": [
+   {
+    "id": "a04",
+    "kind": "everyday",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-78",
+     "IPC-354D",
+     "BNS-75",
+     "BNS-77",
+     "IPC-354C",
+     "IPC-215",
+     "BNS-63",
+     "BNS-252",
+     "BNS-250",
+     "IPC-375"
+    ]
+   },
+   {
+    "id": "a05",
+    "kind": "everyday",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "IPC-465",
+     "IPC-195",
+     "IPC-468",
+     "BNS-231",
+     "IPC-469",
+     "IPC-496",
+     "IPC-209",
+     "IPC-482",
+     "IPC-265",
+     "IPC-195A"
+    ]
+   },
+   {
+    "id": "a10",
+    "kind": "everyday",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "IPC-458",
+     "IPC-457",
+     "IPC-456",
+     "IPC-444",
+     "IPC-460",
+     "IPC-452",
+     "IPC-454",
+     "IPC-455",
+     "IPC-446",
+     "IPC-380"
+    ]
+   },
+   {
+    "id": "a11",
+    "kind": "everyday",
+    "rr": 0.5,
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-482",
+     "BNS-356",
+     "BNS-246",
+     "IPC-195A",
+     "IPC-488",
+     "IPC-500",
+     "BNS-245",
+     "IPC-496",
+     "IPC-246",
+     "BNS-212"
+    ]
+   },
+   {
+    "id": "a12",
+    "kind": "everyday",
+    "rr": 0.125,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-276",
+     "IPC-275",
+     "IPC-272",
+     "BNS-277",
+     "IPC-420",
+     "BNS-278",
+     "IPC-502",
+     "BNS-274",
+     "IPC-274",
+     "IPC-246"
+    ]
+   },
+   {
+    "id": "a13",
+    "kind": "everyday",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "BNS-176",
+     "IPC-215",
+     "BNS-252",
+     "BNS-203",
+     "IPC-185",
+     "BNS-170",
+     "IPC-171B",
+     "BNS-220",
+     "IPC-169",
+     "IPC-171H"
+    ]
+   },
+   {
+    "id": "a19",
+    "kind": "everyday",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "IPC-427",
+     "IPC-154",
+     "IPC-448",
+     "IPC-435",
+     "BNS-281",
+     "IPC-428",
+     "BNS-292",
+     "IPC-447",
+     "IPC-290",
+     "IPC-279"
+    ]
+   },
+   {
+    "id": "a22",
+    "kind": "everyday",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "IPC-394",
+     "BNS-85",
+     "IPC-325",
+     "IPC-213",
+     "IPC-323",
+     "BNS-122",
+     "BNS-115",
+     "IPC-329",
+     "BNS-250",
+     "IPC-327"
+    ]
+   },
+   {
+    "id": "a24",
+    "kind": "everyday",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "IPC-209",
+     "IPC-181",
+     "IPC-195A",
+     "IPC-205",
+     "BNS-216",
+     "BNS-246",
+     "IPC-193",
+     "IPC-229",
+     "IPC-178",
+     "IPC-191"
+    ]
+   },
+   {
+    "id": "a25",
+    "kind": "everyday",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "IPC-215",
+     "IPC-201",
+     "IPC-414",
+     "IPC-213",
+     "BNS-238",
+     "IPC-216",
+     "IPC-118",
+     "BNS-250",
+     "IPC-212",
+     "IPC-214"
+    ]
+   },
+   {
+    "id": "a26",
+    "kind": "everyday",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "IPC-215",
+     "BNS-252",
+     "IPC-378",
+     "IPC-397",
+     "IPC-394",
+     "IPC-382",
+     "BNS-311",
+     "IPC-334",
+     "IPC-330",
+     "IPC-390"
+    ]
+   },
+   {
+    "id": "a29",
+    "kind": "everyday",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "IPC-215",
+     "IPC-378",
+     "BNS-252",
+     "BNS-303",
+     "IPC-411",
+     "IPC-413",
+     "BNS-314",
+     "BNS-317",
+     "IPC-414",
+     "IPC-239"
+    ]
+   },
+   {
+    "id": "a31",
+    "kind": "everyday",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "IPC-427",
+     "BNS-222",
+     "BNS-214",
+     "BNS-218",
+     "IPC-180",
+     "IPC-179",
+     "BNS-215",
+     "IPC-187",
+     "IPC-184",
+     "BNS-176"
+    ]
+   },
+   {
+    "id": "a33",
+    "kind": "everyday",
+    "rr": 0.5,
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-85",
+     "IPC-498A",
+     "BNS-250",
+     "BNS-252",
+     "IPC-215",
+     "BNS-120",
+     "BNS-251",
+     "BNS-139",
+     "IPC-378",
+     "BNS-303"
+    ]
+   },
+   {
+    "id": "a35",
+    "kind": "everyday",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "IPC-488",
+     "IPC-482",
+     "BNS-356",
+     "IPC-195A",
+     "IPC-195",
+     "IPC-205",
+     "IPC-193",
+     "IPC-246",
+     "BNS-242",
+     "IPC-194"
+    ]
+   },
+   {
+    "id": "a37",
+    "kind": "everyday",
+    "rr": 0.3333333333333333,
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-413",
+     "IPC-378",
+     "IPC-411",
+     "IPC-381",
+     "IPC-215",
+     "IPC-414",
+     "BNS-306",
+     "BNS-303",
+     "BNS-317",
+     "BNS-252"
+    ]
+   },
+   {
+    "id": "a43",
+    "kind": "direct",
+    "rr": 0.3333333333333333,
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-395",
+     "IPC-400",
+     "BNS-310",
+     "IPC-396",
+     "IPC-402",
+     "IPC-399",
+     "IPC-216A",
+     "BNS-254",
+     "BNS-311",
+     "IPC-397"
+    ]
+   },
+   {
+    "id": "a44",
+    "kind": "direct",
+    "rr": 0.1111111111111111,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-307",
+     "IPC-308",
+     "BNS-110",
+     "BNS-32",
+     "IPC-506",
+     "BNS-62",
+     "BNS-312",
+     "BNS-226",
+     "BNS-109",
+     "IPC-511"
+    ]
+   },
+   {
+    "id": "a45",
+    "kind": "direct",
+    "rr": 0.5,
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-325",
+     "BNS-117",
+     "IPC-329",
+     "IPC-335",
+     "BNS-122",
+     "BNS-119",
+     "IPC-326",
+     "IPC-338",
+     "IPC-322",
+     "IPC-333"
+    ]
+   },
+   {
+    "id": "a46",
+    "kind": "direct",
+    "rr": 0.5,
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-306",
+     "BNS-108",
+     "BNS-107",
+     "IPC-305",
+     "BNS-226",
+     "IPC-115",
+     "BNS-55",
+     "BNS-49",
+     "IPC-109",
+     "BNS-52"
+    ]
+   },
+   {
+    "id": "a51",
+    "kind": "direct",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-318",
+     "IPC-415",
+     "IPC-418",
+     "BNS-319",
+     "BNS-316",
+     "IPC-420",
+     "IPC-417",
+     "IPC-416",
+     "IPC-419",
+     "BNS-69"
+    ]
+   },
+   {
+    "id": "a54",
+    "kind": "direct",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-392",
+     "BNS-254",
+     "IPC-394",
+     "BNS-134",
+     "IPC-447",
+     "IPC-393",
+     "IPC-216A",
+     "BNS-311",
+     "BNS-312",
+     "BNS-328"
+    ]
+   },
+   {
+    "id": "a55",
+    "kind": "direct",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-363",
+     "BNS-140",
+     "BNS-87",
+     "BNS-97",
+     "IPC-365",
+     "IPC-364",
+     "BNS-142",
+     "IPC-369",
+     "IPC-367",
+     "BNS-137"
+    ]
+   },
+   {
+    "id": "b05",
+    "kind": "number",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-103",
+     "BNS-200",
+     "BNS-104",
+     "BNS-10",
+     "BNS-62",
+     "BNS-313",
+     "BNS-4",
+     "BNS-71",
+     "BNS-113",
+     "BNS-133"
+    ]
+   },
+   {
+    "id": "b06",
+    "kind": "number",
+    "rr": 0.3333333333333333,
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-212",
+     "BNS-114",
+     "BNS-111",
+     "BNS-339",
+     "BNS-294",
+     "BNS-113",
+     "BNS-234",
+     "BNS-321",
+     "BNS-1",
+     "BNS-196"
+    ]
+   },
+   {
+    "id": "b08",
+    "kind": "number",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-124A",
+     "IPC-124",
+     "IPC-174A",
+     "IPC-127",
+     "IPC-204",
+     "IPC-121A",
+     "IPC-4",
+     "IPC-197",
+     "IPC-499",
+     "IPC-491"
+    ]
+   },
+   {
+    "id": "b10",
+    "kind": "number",
+    "rr": 0.2,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-499",
+     "IPC-50",
+     "IPC-491",
+     "IPC-489",
+     "IPC-509",
+     "IPC-477",
+     "IPC-508",
+     "IPC-399",
+     "IPC-409",
+     "IPC-505"
+    ]
+   },
+   {
+    "id": "b11a",
+    "kind": "date_pair",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "BNS-281",
+     "IPC-279",
+     "IPC-392",
+     "IPC-439",
+     "IPC-447",
+     "IPC-511",
+     "IPC-356",
+     "BNS-328",
+     "IPC-451",
+     "IPC-454"
+    ]
+   },
+   {
+    "id": "b11b",
+    "kind": "date_pair",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "BNS-281",
+     "IPC-279",
+     "IPC-392",
+     "IPC-439",
+     "IPC-447",
+     "IPC-511",
+     "IPC-451",
+     "BNS-328",
+     "IPC-454",
+     "IPC-379"
+    ]
+   },
+   {
+    "id": "b17a",
+    "kind": "date_pair",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "IPC-456",
+     "IPC-457",
+     "IPC-458",
+     "BNS-333",
+     "IPC-452",
+     "IPC-451",
+     "IPC-460",
+     "IPC-448",
+     "BNS-331",
+     "IPC-380"
+    ]
+   },
+   {
+    "id": "b17b",
+    "kind": "date_pair",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "IPC-456",
+     "IPC-457",
+     "IPC-458",
+     "IPC-460",
+     "IPC-342",
+     "IPC-452",
+     "IPC-448",
+     "IPC-346",
+     "IPC-462",
+     "IPC-417"
+    ]
+   },
+   {
+    "id": "b18a",
+    "kind": "date_pair",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-427",
+     "IPC-428",
+     "IPC-448",
+     "IPC-447",
+     "IPC-435",
+     "IPC-154",
+     "BNS-281",
+     "IPC-341",
+     "IPC-160",
+     "BNS-125"
+    ]
+   },
+   {
+    "id": "b18b",
+    "kind": "date_pair",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "IPC-427",
+     "IPC-428",
+     "IPC-448",
+     "IPC-447",
+     "IPC-435",
+     "BNS-281",
+     "IPC-160",
+     "IPC-154",
+     "IPC-341",
+     "BNS-125"
+    ]
+   },
+   {
+    "id": "b19",
+    "kind": "no_date",
+    "rr": 1.0,
+    "recall@1": 0.5,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-78",
+     "IPC-354D",
+     "BNS-84",
+     "IPC-498",
+     "IPC-493",
+     "BNS-81",
+     "IPC-172",
+     "BNS-206",
+     "BNS-87",
+     "IPC-354C"
+    ]
+   },
+   {
+    "id": "b21",
+    "kind": "no_date",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "IPC-215",
+     "BNS-252",
+     "BNS-303",
+     "IPC-454",
+     "IPC-414",
+     "IPC-457",
+     "BNS-120",
+     "IPC-459",
+     "IPC-330",
+     "BNS-62"
+    ]
+   },
+   {
+    "id": "b25",
+    "kind": "no_date",
+    "rr": 0.16666666666666666,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.5,
+    "top": [
+     "IPC-283",
+     "IPC-339",
+     "BNS-285",
+     "IPC-460",
+     "IPC-441",
+     "BNS-126",
+     "IPC-268",
+     "IPC-454",
+     "BNS-18",
+     "IPC-455"
+    ]
+   },
+   {
+    "id": "b28",
+    "kind": "no_date",
+    "rr": 1.0,
+    "recall@1": 0.5,
+    "recall@3": 0.5,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-314",
+     "IPC-378",
+     "BNS-303",
+     "IPC-403",
+     "IPC-405",
+     "IPC-412",
+     "IPC-394",
+     "BNS-309",
+     "IPC-215",
+     "BNS-252"
+    ]
+   }
+  ]
+ },
+ "vectors": {
+  "label": "Step 3: vectors, qwen3-embedding",
+  "seconds_per_question": 0.13,
+  "overall": {
+   "questions": 37,
+   "mrr": 0.455,
+   "recall@1": 27.0,
+   "recall@3": 52.7,
+   "recall@5": 58.1,
+   "recall@10": 66.2
+  },
+  "by_kind": {
+   "everyday": {
+    "questions": 16,
+    "mrr": 0.314,
+    "recall@1": 25.0,
+    "recall@3": 31.2,
+    "recall@5": 37.5,
+    "recall@10": 50.0
+   },
+   "direct": {
+    "questions": 7,
+    "mrr": 0.619,
+    "recall@1": 28.6,
+    "recall@3": 100.0,
+    "recall@5": 100.0,
+    "recall@10": 100.0
+   },
+   "number": {
+    "questions": 4,
+    "mrr": 0.75,
+    "recall@1": 50.0,
+    "recall@3": 100.0,
+    "recall@5": 100.0,
+    "recall@10": 100.0
+   },
+   "date_pair": {
+    "questions": 6,
+    "mrr": 0.083,
+    "recall@1": 0.0,
+    "recall@3": 16.7,
+    "recall@5": 16.7,
+    "recall@10": 33.3
+   },
+   "no_date": {
+    "questions": 4,
+    "mrr": 1.0,
+    "recall@1": 50.0,
+    "recall@3": 62.5,
+    "recall@5": 87.5,
+    "recall@10": 87.5
+   }
+  },
+  "rows": [
+   {
+    "id": "a04",
+    "kind": "everyday",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-78",
+     "IPC-354D",
+     "IPC-498",
+     "BNS-75",
+     "BNS-84",
+     "IPC-354B",
+     "IPC-354",
+     "BNS-76",
+     "IPC-509",
+     "BNS-74"
+    ]
+   },
+   {
+    "id": "a05",
+    "kind": "everyday",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "BNS-242",
+     "IPC-205",
+     "BNS-234",
+     "IPC-469",
+     "IPC-197",
+     "IPC-476",
+     "BNS-342",
+     "BNS-341",
+     "IPC-198",
+     "IPC-468"
+    ]
+   },
+   {
+    "id": "a10",
+    "kind": "everyday",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "IPC-458",
+     "IPC-455",
+     "IPC-457",
+     "IPC-456",
+     "BNS-331",
+     "IPC-452",
+     "IPC-460",
+     "IPC-453",
+     "BNS-333",
+     "IPC-451"
+    ]
+   },
+   {
+    "id": "a11",
+    "kind": "everyday",
+    "rr": 0.25,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-246",
+     "IPC-209",
+     "IPC-469",
+     "BNS-356",
+     "BNS-242",
+     "IPC-205",
+     "IPC-203",
+     "BNS-240",
+     "IPC-488",
+     "BNS-212"
+    ]
+   },
+   {
+    "id": "a12",
+    "kind": "everyday",
+    "rr": 0.5,
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-272",
+     "BNS-274",
+     "IPC-273",
+     "BNS-275",
+     "IPC-284",
+     "BNS-286",
+     "IPC-328",
+     "IPC-274",
+     "IPC-275",
+     "BNS-123"
+    ]
+   },
+   {
+    "id": "a13",
+    "kind": "everyday",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "BNS-176",
+     "BNS-170",
+     "BNS-171",
+     "IPC-171H",
+     "IPC-171C",
+     "IPC-171B",
+     "BNS-174",
+     "BNS-172",
+     "IPC-171F",
+     "IPC-171D"
+    ]
+   },
+   {
+    "id": "a19",
+    "kind": "everyday",
+    "rr": 0.14285714285714285,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-279",
+     "BNS-281",
+     "IPC-427",
+     "IPC-338",
+     "IPC-323",
+     "IPC-334",
+     "BNS-324",
+     "IPC-459",
+     "IPC-325",
+     "BNS-119"
+    ]
+   },
+   {
+    "id": "a22",
+    "kind": "everyday",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "BNS-192",
+     "BNS-133",
+     "IPC-153",
+     "IPC-350",
+     "BNS-129",
+     "IPC-355",
+     "IPC-334",
+     "IPC-160",
+     "BNS-194",
+     "BNS-122"
+    ]
+   },
+   {
+    "id": "a24",
+    "kind": "everyday",
+    "rr": 0.125,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-181",
+     "BNS-216",
+     "BNS-231",
+     "IPC-194",
+     "IPC-195",
+     "BNS-230",
+     "IPC-195A",
+     "BNS-229",
+     "IPC-193",
+     "IPC-200"
+    ]
+   },
+   {
+    "id": "a25",
+    "kind": "everyday",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "IPC-457",
+     "IPC-458",
+     "IPC-118",
+     "IPC-460",
+     "IPC-120",
+     "BNS-58",
+     "IPC-454",
+     "IPC-212",
+     "BNS-60",
+     "IPC-443"
+    ]
+   },
+   {
+    "id": "a26",
+    "kind": "everyday",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-309",
+     "BNS-311",
+     "IPC-398",
+     "IPC-388",
+     "IPC-392",
+     "IPC-382",
+     "BNS-312",
+     "IPC-397",
+     "BNS-307",
+     "IPC-386"
+    ]
+   },
+   {
+    "id": "a29",
+    "kind": "everyday",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "BNS-134",
+     "IPC-356",
+     "BNS-35",
+     "IPC-403",
+     "IPC-97",
+     "IPC-378",
+     "IPC-411",
+     "BNS-303",
+     "BNS-43",
+     "IPC-154"
+    ]
+   },
+   {
+    "id": "a31",
+    "kind": "everyday",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "BNS-243",
+     "IPC-251",
+     "BNS-244",
+     "IPC-240",
+     "IPC-250",
+     "IPC-243",
+     "IPC-415",
+     "BNS-314",
+     "IPC-206",
+     "IPC-239"
+    ]
+   },
+   {
+    "id": "a33",
+    "kind": "everyday",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-498A",
+     "BNS-85",
+     "IPC-498",
+     "BNS-133",
+     "IPC-355",
+     "IPC-366",
+     "BNS-84",
+     "IPC-509",
+     "BNS-86",
+     "IPC-354"
+    ]
+   },
+   {
+    "id": "a35",
+    "kind": "everyday",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "IPC-501",
+     "IPC-502",
+     "IPC-469",
+     "BNS-356",
+     "IPC-205",
+     "BNS-242",
+     "IPC-295A",
+     "IPC-488",
+     "IPC-499",
+     "BNS-175"
+    ]
+   },
+   {
+    "id": "a37",
+    "kind": "everyday",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-411",
+     "IPC-413",
+     "BNS-304",
+     "BNS-317",
+     "IPC-410",
+     "IPC-378",
+     "IPC-403",
+     "BNS-303",
+     "BNS-314",
+     "IPC-412"
+    ]
+   },
+   {
+    "id": "a43",
+    "kind": "direct",
+    "rr": 0.5,
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-395",
+     "BNS-310",
+     "IPC-402",
+     "IPC-396",
+     "IPC-400",
+     "IPC-399",
+     "IPC-391",
+     "BNS-254",
+     "IPC-412",
+     "IPC-216A"
+    ]
+   },
+   {
+    "id": "a44",
+    "kind": "direct",
+    "rr": 0.3333333333333333,
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-307",
+     "IPC-511",
+     "BNS-109",
+     "BNS-62",
+     "IPC-309",
+     "BNS-110",
+     "IPC-308",
+     "BNS-103",
+     "IPC-357",
+     "BNS-135"
+    ]
+   },
+   {
+    "id": "a45",
+    "kind": "direct",
+    "rr": 0.5,
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-325",
+     "BNS-117",
+     "BNS-122",
+     "IPC-335",
+     "IPC-322",
+     "BNS-115",
+     "BNS-118",
+     "BNS-119",
+     "IPC-323",
+     "IPC-329"
+    ]
+   },
+   {
+    "id": "a46",
+    "kind": "direct",
+    "rr": 0.5,
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-306",
+     "BNS-108",
+     "IPC-305",
+     "BNS-107",
+     "BNS-55",
+     "IPC-115",
+     "BNS-46",
+     "IPC-108",
+     "BNS-49",
+     "IPC-109"
+    ]
+   },
+   {
+    "id": "a51",
+    "kind": "direct",
+    "rr": 0.5,
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-417",
+     "BNS-318",
+     "IPC-418",
+     "IPC-420",
+     "IPC-419",
+     "IPC-415",
+     "IPC-468",
+     "BNS-319",
+     "BNS-112",
+     "BNS-81"
+    ]
+   },
+   {
+    "id": "a54",
+    "kind": "direct",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-392",
+     "IPC-393",
+     "BNS-309",
+     "IPC-394",
+     "IPC-397",
+     "IPC-401",
+     "BNS-311",
+     "IPC-398",
+     "BNS-312",
+     "BNS-254"
+    ]
+   },
+   {
+    "id": "a55",
+    "kind": "direct",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-363",
+     "BNS-137",
+     "BNS-139",
+     "IPC-369",
+     "BNS-97",
+     "IPC-367",
+     "IPC-365",
+     "IPC-366",
+     "BNS-140",
+     "BNS-87"
+    ]
+   },
+   {
+    "id": "b05",
+    "kind": "number",
+    "rr": 0.5,
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-13",
+     "BNS-103",
+     "BNS-332",
+     "BNS-108",
+     "BNS-10",
+     "BNS-4",
+     "BNS-109",
+     "BNS-1",
+     "BNS-123",
+     "BNS-333"
+    ]
+   },
+   {
+    "id": "b06",
+    "kind": "number",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-111",
+     "BNS-91",
+     "BNS-212",
+     "BNS-13",
+     "BNS-119",
+     "BNS-1",
+     "BNS-96",
+     "BNS-118",
+     "BNS-109",
+     "BNS-10"
+    ]
+   },
+   {
+    "id": "b08",
+    "kind": "number",
+    "rr": 0.5,
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-121A",
+     "IPC-124A",
+     "IPC-454",
+     "IPC-448",
+     "IPC-449",
+     "IPC-120",
+     "IPC-342",
+     "IPC-455",
+     "IPC-40",
+     "IPC-441"
+    ]
+   },
+   {
+    "id": "b10",
+    "kind": "number",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-509",
+     "IPC-395",
+     "IPC-295A",
+     "IPC-139",
+     "IPC-439",
+     "IPC-459",
+     "IPC-309",
+     "BNS-249",
+     "IPC-500",
+     "IPC-429"
+    ]
+   },
+   {
+    "id": "b11a",
+    "kind": "date_pair",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "IPC-279",
+     "BNS-281",
+     "IPC-392",
+     "IPC-341",
+     "IPC-457",
+     "IPC-355",
+     "IPC-327",
+     "IPC-356",
+     "BNS-134",
+     "BNS-133"
+    ]
+   },
+   {
+    "id": "b11b",
+    "kind": "date_pair",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "IPC-279",
+     "BNS-281",
+     "IPC-341",
+     "IPC-457",
+     "IPC-392",
+     "BNS-134",
+     "IPC-327",
+     "IPC-458",
+     "IPC-356",
+     "IPC-355"
+    ]
+   },
+   {
+    "id": "b17a",
+    "kind": "date_pair",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "IPC-458",
+     "BNS-331",
+     "IPC-455",
+     "IPC-456",
+     "IPC-457",
+     "IPC-452",
+     "IPC-453",
+     "IPC-448",
+     "IPC-460",
+     "IPC-450"
+    ]
+   },
+   {
+    "id": "b17b",
+    "kind": "date_pair",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "IPC-458",
+     "BNS-331",
+     "IPC-456",
+     "IPC-455",
+     "IPC-457",
+     "IPC-452",
+     "IPC-453",
+     "IPC-448",
+     "IPC-450",
+     "IPC-454"
+    ]
+   },
+   {
+    "id": "b18a",
+    "kind": "date_pair",
+    "rr": 0.3333333333333333,
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-279",
+     "BNS-281",
+     "IPC-427",
+     "IPC-338",
+     "IPC-459",
+     "BNS-324",
+     "IPC-435",
+     "BNS-331",
+     "IPC-355",
+     "IPC-489"
+    ]
+   },
+   {
+    "id": "b18b",
+    "kind": "date_pair",
+    "rr": 0.16666666666666666,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-279",
+     "BNS-281",
+     "IPC-427",
+     "IPC-338",
+     "IPC-459",
+     "BNS-324",
+     "IPC-435",
+     "BNS-331",
+     "IPC-355",
+     "IPC-325"
+    ]
+   },
+   {
+    "id": "b19",
+    "kind": "no_date",
+    "rr": 1.0,
+    "recall@1": 0.5,
+    "recall@3": 0.5,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-78",
+     "BNS-84",
+     "IPC-498",
+     "IPC-354D",
+     "BNS-69",
+     "BNS-75",
+     "BNS-67",
+     "BNS-81",
+     "IPC-493",
+     "IPC-366"
+    ]
+   },
+   {
+    "id": "b21",
+    "kind": "no_date",
+    "rr": 1.0,
+    "recall@1": 0.5,
+    "recall@3": 0.5,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-381",
+     "IPC-451",
+     "IPC-457",
+     "BNS-306",
+     "IPC-380",
+     "IPC-454",
+     "BNS-317",
+     "BNS-331",
+     "IPC-215",
+     "IPC-448"
+    ]
+   },
+   {
+    "id": "b25",
+    "kind": "no_date",
+    "rr": 1.0,
+    "recall@1": 0.5,
+    "recall@3": 0.5,
+    "recall@5": 0.5,
+    "recall@10": 0.5,
+    "top": [
+     "BNS-126",
+     "IPC-339",
+     "IPC-154",
+     "IPC-279",
+     "BNS-134",
+     "BNS-281",
+     "IPC-458",
+     "IPC-356",
+     "IPC-441",
+     "IPC-457"
+    ]
+   },
+   {
+    "id": "b28",
+    "kind": "no_date",
+    "rr": 1.0,
+    "recall@1": 0.5,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-403",
+     "BNS-314",
+     "IPC-378",
+     "BNS-303",
+     "IPC-411",
+     "IPC-412",
+     "BNS-112",
+     "BNS-317",
+     "IPC-414",
+     "IPC-401"
+    ]
+   }
+  ]
+ },
+ "law": {
+  "label": "Step 5: + right law, + lookup",
+  "seconds_per_question": 0.04,
+  "overall": {
+   "questions": 37,
+   "mrr": 0.633,
+   "recall@1": 48.6,
+   "recall@3": 64.9,
+   "recall@5": 74.3,
+   "recall@10": 82.4
+  },
+  "by_kind": {
+   "everyday": {
+    "questions": 16,
+    "mrr": 0.432,
+    "recall@1": 31.2,
+    "recall@3": 50.0,
+    "recall@5": 56.2,
+    "recall@10": 75.0
+   },
+   "direct": {
+    "questions": 7,
+    "mrr": 1.0,
+    "recall@1": 100.0,
+    "recall@3": 100.0,
+    "recall@5": 100.0,
+    "recall@10": 100.0
+   },
+   "number": {
+    "questions": 4,
+    "mrr": 1.0,
+    "recall@1": 100.0,
+    "recall@3": 100.0,
+    "recall@5": 100.0,
+    "recall@10": 100.0
+   },
+   "date_pair": {
+    "questions": 6,
+    "mrr": 0.25,
+    "recall@1": 0.0,
+    "recall@3": 33.3,
+    "recall@5": 66.7,
+    "recall@10": 66.7
+   },
+   "no_date": {
+    "questions": 4,
+    "mrr": 1.0,
+    "recall@1": 50.0,
+    "recall@3": 75.0,
+    "recall@5": 87.5,
+    "recall@10": 87.5
+   }
+  },
+  "rows": [
+   {
+    "id": "a04",
+    "kind": "everyday",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-78",
+     "BNS-75",
+     "BNS-84",
+     "BNS-76",
+     "BNS-74",
+     "BNS-79",
+     "BNS-77",
+     "BNS-87",
+     "BNS-69",
+     "BNS-67"
+    ]
+   },
+   {
+    "id": "a05",
+    "kind": "everyday",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "BNS-242",
+     "BNS-234",
+     "BNS-342",
+     "BNS-341",
+     "BNS-235",
+     "BNS-204",
+     "BNS-338",
+     "BNS-344",
+     "BNS-340",
+     "BNS-347"
+    ]
+   },
+   {
+    "id": "a10",
+    "kind": "everyday",
+    "rr": 0.1,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-331",
+     "BNS-333",
+     "BNS-43",
+     "BNS-330",
+     "BNS-329",
+     "BNS-41",
+     "BNS-35",
+     "BNS-193",
+     "BNS-135",
+     "BNS-127"
+    ]
+   },
+   {
+    "id": "a11",
+    "kind": "everyday",
+    "rr": 0.5,
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-246",
+     "BNS-356",
+     "BNS-242",
+     "BNS-240",
+     "BNS-212",
+     "BNS-336",
+     "BNS-175",
+     "BNS-353",
+     "BNS-248",
+     "BNS-321"
+    ]
+   },
+   {
+    "id": "a12",
+    "kind": "everyday",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-274",
+     "BNS-275",
+     "BNS-286",
+     "BNS-123",
+     "BNS-277",
+     "BNS-276",
+     "BNS-350",
+     "BNS-124",
+     "BNS-356",
+     "BNS-278"
+    ]
+   },
+   {
+    "id": "a13",
+    "kind": "everyday",
+    "rr": 0.1111111111111111,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-176",
+     "BNS-170",
+     "BNS-171",
+     "BNS-174",
+     "BNS-172",
+     "BNS-175",
+     "BNS-177",
+     "BNS-169",
+     "BNS-173",
+     "BNS-250"
+    ]
+   },
+   {
+    "id": "a19",
+    "kind": "everyday",
+    "rr": 0.5,
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-281",
+     "BNS-324",
+     "BNS-119",
+     "BNS-133",
+     "BNS-115",
+     "BNS-122",
+     "BNS-326",
+     "BNS-125",
+     "BNS-331",
+     "BNS-290"
+    ]
+   },
+   {
+    "id": "a22",
+    "kind": "everyday",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "BNS-192",
+     "BNS-133",
+     "BNS-129",
+     "BNS-194",
+     "BNS-122",
+     "BNS-191",
+     "BNS-134",
+     "BNS-115",
+     "BNS-189",
+     "BNS-135"
+    ]
+   },
+   {
+    "id": "a24",
+    "kind": "everyday",
+    "rr": 0.25,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-216",
+     "BNS-231",
+     "BNS-230",
+     "BNS-229",
+     "BNS-246",
+     "BNS-232",
+     "BNS-213",
+     "BNS-237",
+     "BNS-233",
+     "BNS-212"
+    ]
+   },
+   {
+    "id": "a25",
+    "kind": "everyday",
+    "rr": 0.3333333333333333,
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-58",
+     "BNS-60",
+     "BNS-249",
+     "BNS-142",
+     "BNS-317",
+     "BNS-59",
+     "BNS-331",
+     "BNS-253",
+     "BNS-254",
+     "BNS-265"
+    ]
+   },
+   {
+    "id": "a26",
+    "kind": "everyday",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-309",
+     "BNS-311",
+     "BNS-312",
+     "BNS-307",
+     "BNS-134",
+     "BNS-135",
+     "BNS-254",
+     "BNS-304",
+     "BNS-32",
+     "BNS-140"
+    ]
+   },
+   {
+    "id": "a29",
+    "kind": "everyday",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "IPC-356",
+     "IPC-403",
+     "IPC-97",
+     "IPC-378",
+     "IPC-411",
+     "IPC-154",
+     "IPC-458",
+     "IPC-413",
+     "IPC-105",
+     "IPC-457"
+    ]
+   },
+   {
+    "id": "a31",
+    "kind": "everyday",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "IPC-251",
+     "IPC-240",
+     "IPC-250",
+     "IPC-243",
+     "IPC-415",
+     "IPC-206",
+     "IPC-239",
+     "IPC-253",
+     "IPC-424",
+     "IPC-403"
+    ]
+   },
+   {
+    "id": "a33",
+    "kind": "everyday",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-498A",
+     "IPC-498",
+     "IPC-355",
+     "IPC-366",
+     "IPC-509",
+     "IPC-354",
+     "IPC-376B",
+     "IPC-354A",
+     "IPC-452",
+     "IPC-459"
+    ]
+   },
+   {
+    "id": "a35",
+    "kind": "everyday",
+    "rr": 0.125,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-501",
+     "IPC-502",
+     "IPC-469",
+     "IPC-205",
+     "IPC-295A",
+     "IPC-488",
+     "IPC-499",
+     "IPC-500",
+     "IPC-228A",
+     "IPC-211"
+    ]
+   },
+   {
+    "id": "a37",
+    "kind": "everyday",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-411",
+     "IPC-413",
+     "IPC-410",
+     "IPC-378",
+     "IPC-403",
+     "IPC-412",
+     "IPC-215",
+     "IPC-379",
+     "IPC-380",
+     "IPC-414"
+    ]
+   },
+   {
+    "id": "a43",
+    "kind": "direct",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-310",
+     "BNS-254",
+     "BNS-311",
+     "BNS-312",
+     "BNS-249",
+     "BNS-313",
+     "BNS-111",
+     "BNS-32",
+     "BNS-317",
+     "BNS-112"
+    ]
+   },
+   {
+    "id": "a44",
+    "kind": "direct",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-109",
+     "BNS-62",
+     "BNS-110",
+     "BNS-103",
+     "BNS-135",
+     "BNS-3",
+     "BNS-189",
+     "BNS-151",
+     "BNS-105",
+     "BNS-159"
+    ]
+   },
+   {
+    "id": "a45",
+    "kind": "direct",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-117",
+     "BNS-122",
+     "BNS-115",
+     "BNS-118",
+     "BNS-119",
+     "BNS-124",
+     "BNS-121",
+     "BNS-120",
+     "BNS-116",
+     "BNS-114"
+    ]
+   },
+   {
+    "id": "a46",
+    "kind": "direct",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-108",
+     "BNS-107",
+     "BNS-55",
+     "BNS-46",
+     "BNS-49",
+     "BNS-50",
+     "BNS-56",
+     "BNS-48",
+     "BNS-226",
+     "BNS-52"
+    ]
+   },
+   {
+    "id": "a51",
+    "kind": "direct",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-318",
+     "BNS-319",
+     "BNS-112",
+     "BNS-81",
+     "BNS-69",
+     "BNS-246",
+     "BNS-83",
+     "BNS-314",
+     "BNS-212",
+     "BNS-274"
+    ]
+   },
+   {
+    "id": "a54",
+    "kind": "direct",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-392",
+     "IPC-393",
+     "IPC-394",
+     "IPC-397",
+     "IPC-401",
+     "IPC-398",
+     "IPC-390",
+     "IPC-216A",
+     "IPC-384",
+     "IPC-391"
+    ]
+   },
+   {
+    "id": "a55",
+    "kind": "direct",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-363",
+     "IPC-369",
+     "IPC-367",
+     "IPC-365",
+     "IPC-366",
+     "IPC-364",
+     "IPC-363A",
+     "IPC-364A",
+     "IPC-359",
+     "IPC-368"
+    ]
+   },
+   {
+    "id": "b05",
+    "kind": "number",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-103"
+    ]
+   },
+   {
+    "id": "b06",
+    "kind": "number",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-111"
+    ]
+   },
+   {
+    "id": "b08",
+    "kind": "number",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-124A"
+    ]
+   },
+   {
+    "id": "b10",
+    "kind": "number",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-509"
+    ]
+   },
+   {
+    "id": "b11a",
+    "kind": "date_pair",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "IPC-279",
+     "IPC-392",
+     "IPC-341",
+     "IPC-457",
+     "IPC-355",
+     "IPC-327",
+     "IPC-356",
+     "IPC-458",
+     "IPC-388",
+     "IPC-451"
+    ]
+   },
+   {
+    "id": "b11b",
+    "kind": "date_pair",
+    "rr": 0.25,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-281",
+     "BNS-134",
+     "BNS-133",
+     "BNS-304",
+     "BNS-331",
+     "BNS-119",
+     "BNS-135",
+     "BNS-192",
+     "BNS-309",
+     "BNS-125"
+    ]
+   },
+   {
+    "id": "b17a",
+    "kind": "date_pair",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "IPC-458",
+     "IPC-455",
+     "IPC-456",
+     "IPC-457",
+     "IPC-452",
+     "IPC-453",
+     "IPC-448",
+     "IPC-460",
+     "IPC-450",
+     "IPC-454"
+    ]
+   },
+   {
+    "id": "b17b",
+    "kind": "date_pair",
+    "rr": 0.25,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-331",
+     "BNS-333",
+     "BNS-329",
+     "BNS-127",
+     "BNS-332",
+     "BNS-330",
+     "BNS-43",
+     "BNS-135",
+     "BNS-193",
+     "BNS-306"
+    ]
+   },
+   {
+    "id": "b18a",
+    "kind": "date_pair",
+    "rr": 0.5,
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-279",
+     "IPC-427",
+     "IPC-338",
+     "IPC-459",
+     "IPC-435",
+     "IPC-355",
+     "IPC-489",
+     "IPC-325",
+     "IPC-334",
+     "IPC-458"
+    ]
+   },
+   {
+    "id": "b18b",
+    "kind": "date_pair",
+    "rr": 0.5,
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-281",
+     "BNS-324",
+     "BNS-331",
+     "BNS-133",
+     "BNS-122",
+     "BNS-119",
+     "BNS-115",
+     "BNS-125",
+     "BNS-346",
+     "BNS-326"
+    ]
+   },
+   {
+    "id": "b19",
+    "kind": "no_date",
+    "rr": 1.0,
+    "recall@1": 0.5,
+    "recall@3": 0.5,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-78",
+     "IPC-498",
+     "BNS-84",
+     "IPC-354D",
+     "BNS-69",
+     "IPC-493",
+     "BNS-75",
+     "IPC-366",
+     "BNS-67",
+     "IPC-354C"
+    ]
+   },
+   {
+    "id": "b21",
+    "kind": "no_date",
+    "rr": 1.0,
+    "recall@1": 0.5,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-306",
+     "IPC-381",
+     "BNS-317",
+     "IPC-451",
+     "BNS-331",
+     "IPC-457",
+     "BNS-254",
+     "IPC-380",
+     "BNS-305",
+     "IPC-454"
+    ]
+   },
+   {
+    "id": "b25",
+    "kind": "no_date",
+    "rr": 1.0,
+    "recall@1": 0.5,
+    "recall@3": 0.5,
+    "recall@5": 0.5,
+    "recall@10": 0.5,
+    "top": [
+     "BNS-126",
+     "IPC-339",
+     "BNS-134",
+     "IPC-154",
+     "BNS-281",
+     "IPC-279",
+     "BNS-193",
+     "IPC-458",
+     "BNS-189",
+     "IPC-356"
+    ]
+   },
+   {
+    "id": "b28",
+    "kind": "no_date",
+    "rr": 1.0,
+    "recall@1": 0.5,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-314",
+     "IPC-403",
+     "BNS-303",
+     "IPC-378",
+     "BNS-112",
+     "IPC-411",
+     "BNS-317",
+     "IPC-412",
+     "BNS-134",
+     "IPC-414"
+    ]
+   }
+  ]
+ },
+ "keywords": {
+  "label": "Step 6: + keyword search",
+  "seconds_per_question": 0.04,
+  "overall": {
+   "questions": 37,
+   "mrr": 0.61,
+   "recall@1": 54.1,
+   "recall@3": 60.8,
+   "recall@5": 67.6,
+   "recall@10": 68.9
+  },
+  "by_kind": {
+   "everyday": {
+    "questions": 16,
+    "mrr": 0.341,
+    "recall@1": 25.0,
+    "recall@3": 37.5,
+    "recall@5": 50.0,
+    "recall@10": 50.0
+   },
+   "direct": {
+    "questions": 7,
+    "mrr": 1.0,
+    "recall@1": 100.0,
+    "recall@3": 100.0,
+    "recall@5": 100.0,
+    "recall@10": 100.0
+   },
+   "number": {
+    "questions": 4,
+    "mrr": 1.0,
+    "recall@1": 100.0,
+    "recall@3": 100.0,
+    "recall@5": 100.0,
+    "recall@10": 100.0
+   },
+   "date_pair": {
+    "questions": 6,
+    "mrr": 0.667,
+    "recall@1": 66.7,
+    "recall@3": 66.7,
+    "recall@5": 66.7,
+    "recall@10": 66.7
+   },
+   "no_date": {
+    "questions": 4,
+    "mrr": 0.528,
+    "recall@1": 25.0,
+    "recall@3": 37.5,
+    "recall@5": 50.0,
+    "recall@10": 62.5
+   }
+  },
+  "rows": [
+   {
+    "id": "a04",
+    "kind": "everyday",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-78",
+     "BNS-75",
+     "BNS-84",
+     "BNS-81",
+     "BNS-79",
+     "BNS-76",
+     "BNS-74",
+     "BNS-77",
+     "BNS-63",
+     "BNS-87"
+    ]
+   },
+   {
+    "id": "a05",
+    "kind": "everyday",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "BNS-234",
+     "BNS-235",
+     "BNS-335",
+     "BNS-337",
+     "BNS-340",
+     "BNS-2",
+     "BNS-319",
+     "BNS-182",
+     "BNS-247",
+     "BNS-242"
+    ]
+   },
+   {
+    "id": "a10",
+    "kind": "everyday",
+    "rr": 0.5,
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-330",
+     "BNS-127",
+     "BNS-2",
+     "BNS-12",
+     "BNS-11",
+     "BNS-331",
+     "BNS-333",
+     "BNS-43",
+     "BNS-329",
+     "BNS-41"
+    ]
+   },
+   {
+    "id": "a11",
+    "kind": "everyday",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "BNS-336",
+     "BNS-246",
+     "BNS-217",
+     "BNS-175",
+     "BNS-353",
+     "BNS-232",
+     "BNS-233",
+     "BNS-248",
+     "BNS-344",
+     "BNS-335"
+    ]
+   },
+   {
+    "id": "a12",
+    "kind": "everyday",
+    "rr": 0.25,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-277",
+     "BNS-278",
+     "BNS-276",
+     "BNS-274",
+     "BNS-275",
+     "BNS-356",
+     "BNS-295",
+     "BNS-201",
+     "BNS-98",
+     "BNS-145"
+    ]
+   },
+   {
+    "id": "a13",
+    "kind": "everyday",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "BNS-176",
+     "BNS-171",
+     "BNS-175",
+     "BNS-169",
+     "BNS-172",
+     "BNS-2",
+     "BNS-170",
+     "BNS-156",
+     "BNS-193",
+     "BNS-174"
+    ]
+   },
+   {
+    "id": "a19",
+    "kind": "everyday",
+    "rr": 0.2,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-290",
+     "BNS-125",
+     "BNS-281",
+     "BNS-122",
+     "BNS-324",
+     "BNS-292",
+     "BNS-285",
+     "BNS-194",
+     "BNS-282",
+     "BNS-2"
+    ]
+   },
+   {
+    "id": "a22",
+    "kind": "everyday",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "BNS-129",
+     "BNS-9",
+     "BNS-46",
+     "BNS-192",
+     "BNS-133",
+     "BNS-194",
+     "BNS-122",
+     "BNS-125",
+     "BNS-191",
+     "BNS-134"
+    ]
+   },
+   {
+    "id": "a24",
+    "kind": "everyday",
+    "rr": 0.5,
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-216",
+     "BNS-229",
+     "BNS-232",
+     "BNS-230",
+     "BNS-213",
+     "BNS-246",
+     "BNS-227",
+     "BNS-231",
+     "BNS-236",
+     "BNS-258"
+    ]
+   },
+   {
+    "id": "a25",
+    "kind": "everyday",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "BNS-331",
+     "BNS-59",
+     "BNS-333",
+     "BNS-330",
+     "BNS-3",
+     "BNS-46",
+     "BNS-238",
+     "BNS-332",
+     "BNS-140",
+     "BNS-84"
+    ]
+   },
+   {
+    "id": "a26",
+    "kind": "everyday",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-309",
+     "BNS-307",
+     "BNS-126",
+     "BNS-311",
+     "BNS-312",
+     "BNS-134",
+     "BNS-135",
+     "BNS-254",
+     "BNS-304",
+     "BNS-333"
+    ]
+   },
+   {
+    "id": "a29",
+    "kind": "everyday",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "IPC-378",
+     "IPC-403",
+     "IPC-421",
+     "IPC-410",
+     "IPC-462",
+     "IPC-356",
+     "IPC-97",
+     "IPC-411",
+     "IPC-154",
+     "IPC-458"
+    ]
+   },
+   {
+    "id": "a31",
+    "kind": "everyday",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "IPC-243",
+     "IPC-240",
+     "IPC-239",
+     "IPC-241",
+     "IPC-253",
+     "IPC-261",
+     "IPC-263A",
+     "IPC-242",
+     "IPC-251",
+     "IPC-252"
+    ]
+   },
+   {
+    "id": "a33",
+    "kind": "everyday",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-498A",
+     "IPC-355",
+     "IPC-376B",
+     "IPC-498",
+     "IPC-366",
+     "IPC-509",
+     "IPC-354",
+     "IPC-354A",
+     "IPC-452",
+     "IPC-459"
+    ]
+   },
+   {
+    "id": "a35",
+    "kind": "everyday",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "IPC-501",
+     "IPC-205",
+     "IPC-499",
+     "IPC-502",
+     "IPC-171G",
+     "IPC-488",
+     "IPC-228A",
+     "IPC-292",
+     "IPC-211",
+     "IPC-195A"
+    ]
+   },
+   {
+    "id": "a37",
+    "kind": "everyday",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-411",
+     "IPC-413",
+     "IPC-410",
+     "IPC-412",
+     "IPC-215",
+     "IPC-414",
+     "IPC-403",
+     "IPC-243",
+     "IPC-253",
+     "IPC-240"
+    ]
+   },
+   {
+    "id": "a43",
+    "kind": "direct",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-310",
+     "BNS-254",
+     "BNS-311",
+     "BNS-249",
+     "BNS-312",
+     "BNS-231",
+     "BNS-58",
+     "BNS-10",
+     "BNS-4",
+     "BNS-250"
+    ]
+   },
+   {
+    "id": "a44",
+    "kind": "direct",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-109",
+     "BNS-110",
+     "BNS-103",
+     "BNS-62",
+     "BNS-3",
+     "BNS-105",
+     "BNS-101",
+     "BNS-135",
+     "BNS-55",
+     "BNS-226"
+    ]
+   },
+   {
+    "id": "a45",
+    "kind": "direct",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-117",
+     "BNS-122",
+     "BNS-119",
+     "BNS-118",
+     "BNS-115",
+     "BNS-121",
+     "BNS-124",
+     "BNS-120",
+     "BNS-116",
+     "BNS-52"
+    ]
+   },
+   {
+    "id": "a46",
+    "kind": "direct",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-108",
+     "BNS-107",
+     "BNS-55",
+     "BNS-49",
+     "BNS-46",
+     "BNS-50",
+     "BNS-226",
+     "BNS-51",
+     "BNS-56",
+     "BNS-48"
+    ]
+   },
+   {
+    "id": "a51",
+    "kind": "direct",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-318",
+     "BNS-319",
+     "BNS-112",
+     "BNS-2",
+     "BNS-212",
+     "BNS-314",
+     "BNS-317",
+     "BNS-258",
+     "BNS-336",
+     "BNS-236"
+    ]
+   },
+   {
+    "id": "a54",
+    "kind": "direct",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-392",
+     "IPC-393",
+     "IPC-394",
+     "IPC-401",
+     "IPC-216A",
+     "IPC-397",
+     "IPC-390",
+     "IPC-398",
+     "IPC-391",
+     "IPC-116"
+    ]
+   },
+   {
+    "id": "a55",
+    "kind": "direct",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-363",
+     "IPC-369",
+     "IPC-365",
+     "IPC-367",
+     "IPC-359",
+     "IPC-364",
+     "IPC-366",
+     "IPC-364A",
+     "IPC-368",
+     "IPC-360"
+    ]
+   },
+   {
+    "id": "b05",
+    "kind": "number",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-103"
+    ]
+   },
+   {
+    "id": "b06",
+    "kind": "number",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-111"
+    ]
+   },
+   {
+    "id": "b08",
+    "kind": "number",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-124A"
+    ]
+   },
+   {
+    "id": "b10",
+    "kind": "number",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-509"
+    ]
+   },
+   {
+    "id": "b11a",
+    "kind": "date_pair",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "IPC-279",
+     "IPC-392",
+     "IPC-341",
+     "IPC-457",
+     "IPC-355",
+     "IPC-354B",
+     "IPC-327",
+     "IPC-356",
+     "IPC-458",
+     "IPC-388"
+    ]
+   },
+   {
+    "id": "b11b",
+    "kind": "date_pair",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-304",
+     "BNS-75",
+     "BNS-120",
+     "BNS-314",
+     "BNS-78",
+     "BNS-281",
+     "BNS-134",
+     "BNS-262",
+     "BNS-249",
+     "BNS-133"
+    ]
+   },
+   {
+    "id": "b17a",
+    "kind": "date_pair",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "IPC-445",
+     "IPC-340",
+     "IPC-160",
+     "IPC-458",
+     "IPC-455",
+     "IPC-456",
+     "IPC-457",
+     "IPC-452",
+     "IPC-147",
+     "IPC-453"
+    ]
+   },
+   {
+    "id": "b17b",
+    "kind": "date_pair",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-127",
+     "BNS-331",
+     "BNS-332",
+     "BNS-330",
+     "BNS-326",
+     "BNS-334",
+     "BNS-191",
+     "BNS-119",
+     "BNS-3",
+     "BNS-125"
+    ]
+   },
+   {
+    "id": "b18a",
+    "kind": "date_pair",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-427",
+     "IPC-435",
+     "IPC-425",
+     "IPC-323",
+     "IPC-325",
+     "IPC-334",
+     "IPC-160",
+     "IPC-326A",
+     "IPC-448",
+     "IPC-432"
+    ]
+   },
+   {
+    "id": "b18b",
+    "kind": "date_pair",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-324",
+     "BNS-122",
+     "BNS-115",
+     "BNS-124",
+     "BNS-326",
+     "BNS-298",
+     "BNS-125",
+     "BNS-118",
+     "BNS-117",
+     "BNS-131"
+    ]
+   },
+   {
+    "id": "b19",
+    "kind": "no_date",
+    "rr": 1.0,
+    "recall@1": 0.5,
+    "recall@3": 0.5,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-78",
+     "IPC-498",
+     "BNS-84",
+     "IPC-354D",
+     "BNS-75",
+     "IPC-493",
+     "BNS-81",
+     "IPC-354A",
+     "BNS-87",
+     "IPC-366"
+    ]
+   },
+   {
+    "id": "b21",
+    "kind": "no_date",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "BNS-317",
+     "IPC-448",
+     "BNS-331",
+     "IPC-457",
+     "BNS-303",
+     "IPC-413",
+     "BNS-252",
+     "IPC-451",
+     "BNS-305",
+     "IPC-414"
+    ]
+   },
+   {
+    "id": "b25",
+    "kind": "no_date",
+    "rr": 0.1111111111111111,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.5,
+    "top": [
+     "BNS-35",
+     "IPC-97",
+     "BNS-190",
+     "IPC-451",
+     "BNS-2",
+     "IPC-149",
+     "BNS-129",
+     "IPC-339",
+     "BNS-126",
+     "IPC-154"
+    ]
+   },
+   {
+    "id": "b28",
+    "kind": "no_date",
+    "rr": 1.0,
+    "recall@1": 0.5,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-314",
+     "IPC-403",
+     "BNS-303",
+     "IPC-378",
+     "BNS-134",
+     "IPC-418",
+     "BNS-316",
+     "IPC-252",
+     "BNS-309",
+     "IPC-390"
+    ]
+   }
+  ]
+ },
+ "rephrase": {
+  "label": "Step 6: + legal rephrasing",
+  "seconds_per_question": 3.32,
+  "overall": {
+   "questions": 37,
+   "mrr": 0.712,
+   "recall@1": 58.1,
+   "recall@3": 74.3,
+   "recall@5": 86.5,
+   "recall@10": 89.2
+  },
+  "by_kind": {
+   "everyday": {
+    "questions": 16,
+    "mrr": 0.576,
+    "recall@1": 43.8,
+    "recall@3": 68.8,
+    "recall@5": 81.2,
+    "recall@10": 87.5
+   },
+   "direct": {
+    "questions": 7,
+    "mrr": 0.814,
+    "recall@1": 71.4,
+    "recall@3": 85.7,
+    "recall@5": 100.0,
+    "recall@10": 100.0
+   },
+   "number": {
+    "questions": 4,
+    "mrr": 1.0,
+    "recall@1": 100.0,
+    "recall@3": 100.0,
+    "recall@5": 100.0,
+    "recall@10": 100.0
+   },
+   "date_pair": {
+    "questions": 6,
+    "mrr": 0.7,
+    "recall@1": 66.7,
+    "recall@3": 66.7,
+    "recall@5": 83.3,
+    "recall@10": 83.3
+   },
+   "no_date": {
+    "questions": 4,
+    "mrr": 0.812,
+    "recall@1": 37.5,
+    "recall@3": 62.5,
+    "recall@5": 75.0,
+    "recall@10": 75.0
+   }
+  },
+  "rows": [
+   {
+    "id": "a04",
+    "kind": "everyday",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-78",
+     "BNS-75",
+     "BNS-329",
+     "BNS-129",
+     "BNS-87",
+     "BNS-84",
+     "BNS-79",
+     "BNS-133",
+     "BNS-74",
+     "BNS-192"
+    ]
+   },
+   {
+    "id": "a05",
+    "kind": "everyday",
+    "rr": 0.3333333333333333,
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-340",
+     "BNS-335",
+     "BNS-336",
+     "BNS-338",
+     "BNS-235",
+     "BNS-342",
+     "BNS-341",
+     "BNS-234",
+     "BNS-339",
+     "BNS-337"
+    ]
+   },
+   {
+    "id": "a10",
+    "kind": "everyday",
+    "rr": 0.5,
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-333",
+     "BNS-127",
+     "BNS-126",
+     "BNS-331",
+     "BNS-261",
+     "BNS-142",
+     "BNS-135",
+     "BNS-151",
+     "BNS-2",
+     "BNS-129"
+    ]
+   },
+   {
+    "id": "a11",
+    "kind": "everyday",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-356",
+     "BNS-353",
+     "BNS-246",
+     "BNS-175",
+     "BNS-212",
+     "BNS-240",
+     "BNS-217",
+     "BNS-336",
+     "BNS-242",
+     "BNS-232"
+    ]
+   },
+   {
+    "id": "a12",
+    "kind": "everyday",
+    "rr": 0.14285714285714285,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-123",
+     "BNS-286",
+     "BNS-118",
+     "BNS-124",
+     "BNS-288",
+     "BNS-23",
+     "BNS-274",
+     "BNS-33",
+     "BNS-275",
+     "BNS-24"
+    ]
+   },
+   {
+    "id": "a13",
+    "kind": "everyday",
+    "rr": 0.2,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-170",
+     "BNS-176",
+     "BNS-174",
+     "BNS-171",
+     "BNS-173",
+     "BNS-172",
+     "BNS-175",
+     "BNS-177",
+     "BNS-169",
+     "BNS-220"
+    ]
+   },
+   {
+    "id": "a19",
+    "kind": "everyday",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-324",
+     "BNS-298",
+     "BNS-326",
+     "BNS-346",
+     "BNS-327",
+     "BNS-133",
+     "BNS-334",
+     "BNS-119",
+     "BNS-328",
+     "BNS-2"
+    ]
+   },
+   {
+    "id": "a22",
+    "kind": "everyday",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "BNS-192",
+     "BNS-191",
+     "BNS-189",
+     "BNS-25",
+     "BNS-196",
+     "BNS-129",
+     "BNS-122",
+     "BNS-115",
+     "BNS-133",
+     "BNS-352"
+    ]
+   },
+   {
+    "id": "a24",
+    "kind": "everyday",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-229",
+     "BNS-230",
+     "BNS-231",
+     "BNS-216",
+     "BNS-232",
+     "BNS-233",
+     "BNS-227",
+     "BNS-228",
+     "BNS-237",
+     "BNS-246"
+    ]
+   },
+   {
+    "id": "a25",
+    "kind": "everyday",
+    "rr": 0.5,
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-58",
+     "BNS-249",
+     "BNS-59",
+     "BNS-150",
+     "BNS-253",
+     "BNS-243",
+     "BNS-94",
+     "BNS-60",
+     "BNS-238",
+     "BNS-165"
+    ]
+   },
+   {
+    "id": "a26",
+    "kind": "everyday",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-309",
+     "BNS-134",
+     "BNS-311",
+     "BNS-307",
+     "BNS-312",
+     "BNS-304",
+     "BNS-32",
+     "BNS-254",
+     "BNS-35",
+     "BNS-313"
+    ]
+   },
+   {
+    "id": "a29",
+    "kind": "everyday",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "IPC-403",
+     "IPC-378",
+     "IPC-411",
+     "IPC-356",
+     "IPC-97",
+     "IPC-410",
+     "IPC-421",
+     "IPC-424",
+     "IPC-380",
+     "IPC-412"
+    ]
+   },
+   {
+    "id": "a31",
+    "kind": "everyday",
+    "rr": 0.3333333333333333,
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-415",
+     "IPC-261",
+     "IPC-420",
+     "IPC-424",
+     "IPC-405",
+     "IPC-207",
+     "IPC-170",
+     "IPC-206",
+     "IPC-247",
+     "IPC-262"
+    ]
+   },
+   {
+    "id": "a33",
+    "kind": "everyday",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-498A",
+     "IPC-376B",
+     "IPC-354A",
+     "IPC-498",
+     "IPC-366",
+     "IPC-329",
+     "IPC-355",
+     "IPC-354",
+     "IPC-327",
+     "IPC-459"
+    ]
+   },
+   {
+    "id": "a35",
+    "kind": "everyday",
+    "rr": 0.2,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-499",
+     "IPC-469",
+     "IPC-501",
+     "IPC-502",
+     "IPC-500",
+     "IPC-228A",
+     "IPC-171G",
+     "IPC-505",
+     "IPC-209",
+     "IPC-488"
+    ]
+   },
+   {
+    "id": "a37",
+    "kind": "everyday",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-411",
+     "IPC-410",
+     "IPC-413",
+     "IPC-378",
+     "IPC-412",
+     "IPC-403",
+     "IPC-215",
+     "IPC-414",
+     "IPC-380",
+     "IPC-381"
+    ]
+   },
+   {
+    "id": "a43",
+    "kind": "direct",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-310",
+     "BNS-254",
+     "BNS-311",
+     "BNS-312",
+     "BNS-111",
+     "BNS-32",
+     "BNS-112",
+     "BNS-313",
+     "BNS-249",
+     "BNS-317"
+    ]
+   },
+   {
+    "id": "a44",
+    "kind": "direct",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-109",
+     "BNS-110",
+     "BNS-101",
+     "BNS-62",
+     "BNS-105",
+     "BNS-3",
+     "BNS-103",
+     "BNS-90",
+     "BNS-102",
+     "BNS-311"
+    ]
+   },
+   {
+    "id": "a45",
+    "kind": "direct",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-117",
+     "BNS-122",
+     "BNS-115",
+     "BNS-124",
+     "BNS-118",
+     "BNS-119",
+     "BNS-116",
+     "BNS-121",
+     "BNS-120",
+     "BNS-114"
+    ]
+   },
+   {
+    "id": "a46",
+    "kind": "direct",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-108",
+     "BNS-107",
+     "BNS-46",
+     "BNS-55",
+     "BNS-50",
+     "BNS-49",
+     "BNS-48",
+     "BNS-51",
+     "BNS-47",
+     "BNS-53"
+    ]
+   },
+   {
+    "id": "a51",
+    "kind": "direct",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-318",
+     "BNS-319",
+     "BNS-317",
+     "BNS-2",
+     "BNS-320",
+     "BNS-314",
+     "BNS-81",
+     "BNS-323",
+     "BNS-112",
+     "BNS-334"
+    ]
+   },
+   {
+    "id": "a54",
+    "kind": "direct",
+    "rr": 0.5,
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-390",
+     "IPC-392",
+     "IPC-393",
+     "IPC-394",
+     "IPC-397",
+     "IPC-398",
+     "IPC-356",
+     "IPC-216A",
+     "IPC-401",
+     "IPC-310"
+    ]
+   },
+   {
+    "id": "a55",
+    "kind": "direct",
+    "rr": 0.2,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-369",
+     "IPC-365",
+     "IPC-366",
+     "IPC-367",
+     "IPC-363",
+     "IPC-364",
+     "IPC-359",
+     "IPC-368",
+     "IPC-360",
+     "IPC-364A"
+    ]
+   },
+   {
+    "id": "b05",
+    "kind": "number",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-103"
+    ]
+   },
+   {
+    "id": "b06",
+    "kind": "number",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-111"
+    ]
+   },
+   {
+    "id": "b08",
+    "kind": "number",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-124A"
+    ]
+   },
+   {
+    "id": "b10",
+    "kind": "number",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-509"
+    ]
+   },
+   {
+    "id": "b11a",
+    "kind": "date_pair",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "IPC-356",
+     "IPC-411",
+     "IPC-462",
+     "IPC-451",
+     "IPC-327",
+     "IPC-457",
+     "IPC-355",
+     "IPC-347",
+     "IPC-329",
+     "IPC-392"
+    ]
+   },
+   {
+    "id": "b11b",
+    "kind": "date_pair",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-304",
+     "BNS-134",
+     "BNS-97",
+     "BNS-314",
+     "BNS-309",
+     "BNS-317",
+     "BNS-112",
+     "BNS-334",
+     "BNS-133",
+     "BNS-135"
+    ]
+   },
+   {
+    "id": "b17a",
+    "kind": "date_pair",
+    "rr": 0.2,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-452",
+     "IPC-455",
+     "IPC-458",
+     "IPC-340",
+     "IPC-342",
+     "IPC-344",
+     "IPC-346",
+     "IPC-341",
+     "IPC-345",
+     "IPC-343"
+    ]
+   },
+   {
+    "id": "b17b",
+    "kind": "date_pair",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-127",
+     "BNS-333",
+     "BNS-126",
+     "BNS-12",
+     "BNS-261",
+     "BNS-135",
+     "BNS-11",
+     "BNS-3",
+     "BNS-2",
+     "BNS-140"
+    ]
+   },
+   {
+    "id": "b18a",
+    "kind": "date_pair",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-427",
+     "IPC-435",
+     "IPC-489",
+     "IPC-425",
+     "IPC-295",
+     "IPC-459",
+     "IPC-437",
+     "IPC-355",
+     "IPC-428",
+     "IPC-439"
+    ]
+   },
+   {
+    "id": "b18b",
+    "kind": "date_pair",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-324",
+     "BNS-326",
+     "BNS-298",
+     "BNS-346",
+     "BNS-119",
+     "BNS-41",
+     "BNS-334",
+     "BNS-2",
+     "BNS-133",
+     "BNS-331"
+    ]
+   },
+   {
+    "id": "b19",
+    "kind": "no_date",
+    "rr": 1.0,
+    "recall@1": 0.5,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-78",
+     "IPC-354D",
+     "BNS-84",
+     "IPC-498",
+     "BNS-75",
+     "IPC-366",
+     "BNS-79",
+     "IPC-354C",
+     "BNS-87",
+     "IPC-509"
+    ]
+   },
+   {
+    "id": "b21",
+    "kind": "no_date",
+    "rr": 0.25,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.5,
+    "recall@10": 0.5,
+    "top": [
+     "BNS-303",
+     "IPC-380",
+     "BNS-305",
+     "IPC-381",
+     "BNS-304",
+     "IPC-451",
+     "BNS-317",
+     "IPC-457",
+     "BNS-314",
+     "IPC-378"
+    ]
+   },
+   {
+    "id": "b25",
+    "kind": "no_date",
+    "rr": 1.0,
+    "recall@1": 0.5,
+    "recall@3": 0.5,
+    "recall@5": 0.5,
+    "recall@10": 0.5,
+    "top": [
+     "BNS-126",
+     "IPC-339",
+     "BNS-281",
+     "IPC-279",
+     "BNS-285",
+     "IPC-283",
+     "BNS-219",
+     "IPC-184",
+     "BNS-189",
+     "IPC-141"
+    ]
+   },
+   {
+    "id": "b28",
+    "kind": "no_date",
+    "rr": 1.0,
+    "recall@1": 0.5,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-314",
+     "IPC-403",
+     "BNS-317",
+     "IPC-412",
+     "BNS-303",
+     "IPC-378",
+     "BNS-320",
+     "IPC-411",
+     "BNS-334",
+     "IPC-410"
+    ]
+   }
+  ]
+ },
+ "rephrase_only": {
+  "label": "Step 6: rephrasing, no keywords",
+  "seconds_per_question": 0.08,
+  "overall": {
+   "questions": 37,
+   "mrr": 0.711,
+   "recall@1": 56.8,
+   "recall@3": 73.0,
+   "recall@5": 83.8,
+   "recall@10": 90.5
+  },
+  "by_kind": {
+   "everyday": {
+    "questions": 16,
+    "mrr": 0.489,
+    "recall@1": 31.2,
+    "recall@3": 62.5,
+    "recall@5": 75.0,
+    "recall@10": 87.5
+   },
+   "direct": {
+    "questions": 7,
+    "mrr": 0.893,
+    "recall@1": 85.7,
+    "recall@3": 85.7,
+    "recall@5": 100.0,
+    "recall@10": 100.0
+   },
+   "number": {
+    "questions": 4,
+    "mrr": 1.0,
+    "recall@1": 100.0,
+    "recall@3": 100.0,
+    "recall@5": 100.0,
+    "recall@10": 100.0
+   },
+   "date_pair": {
+    "questions": 6,
+    "mrr": 0.708,
+    "recall@1": 66.7,
+    "recall@3": 66.7,
+    "recall@5": 83.3,
+    "recall@10": 83.3
+   },
+   "no_date": {
+    "questions": 4,
+    "mrr": 1.0,
+    "recall@1": 50.0,
+    "recall@3": 75.0,
+    "recall@5": 75.0,
+    "recall@10": 87.5
+   }
+  },
+  "rows": [
+   {
+    "id": "a04",
+    "kind": "everyday",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-78",
+     "BNS-75",
+     "BNS-87",
+     "BNS-84",
+     "BNS-79",
+     "BNS-133",
+     "BNS-74",
+     "BNS-192",
+     "BNS-76",
+     "BNS-135"
+    ]
+   },
+   {
+    "id": "a05",
+    "kind": "everyday",
+    "rr": 0.1111111111111111,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-340",
+     "BNS-338",
+     "BNS-234",
+     "BNS-342",
+     "BNS-341",
+     "BNS-242",
+     "BNS-344",
+     "BNS-335",
+     "BNS-336",
+     "BNS-235"
+    ]
+   },
+   {
+    "id": "a10",
+    "kind": "everyday",
+    "rr": 0.5,
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-333",
+     "BNS-127",
+     "BNS-135",
+     "BNS-126",
+     "BNS-42",
+     "BNS-265",
+     "BNS-194",
+     "BNS-261",
+     "BNS-119",
+     "BNS-331"
+    ]
+   },
+   {
+    "id": "a11",
+    "kind": "everyday",
+    "rr": 0.5,
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-246",
+     "BNS-356",
+     "BNS-212",
+     "BNS-240",
+     "BNS-353",
+     "BNS-175",
+     "BNS-217",
+     "BNS-242",
+     "BNS-248",
+     "BNS-336"
+    ]
+   },
+   {
+    "id": "a12",
+    "kind": "everyday",
+    "rr": 0.3333333333333333,
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-123",
+     "BNS-286",
+     "BNS-274",
+     "BNS-275",
+     "BNS-124",
+     "BNS-24",
+     "BNS-118",
+     "BNS-276",
+     "BNS-288",
+     "BNS-23"
+    ]
+   },
+   {
+    "id": "a13",
+    "kind": "everyday",
+    "rr": 0.2,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-170",
+     "BNS-176",
+     "BNS-171",
+     "BNS-174",
+     "BNS-173",
+     "BNS-175",
+     "BNS-172",
+     "BNS-177",
+     "BNS-169",
+     "BNS-220"
+    ]
+   },
+   {
+    "id": "a19",
+    "kind": "everyday",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-324",
+     "BNS-133",
+     "BNS-326",
+     "BNS-298",
+     "BNS-119",
+     "BNS-346",
+     "BNS-352",
+     "BNS-115",
+     "BNS-331",
+     "BNS-299"
+    ]
+   },
+   {
+    "id": "a22",
+    "kind": "everyday",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "BNS-192",
+     "BNS-129",
+     "BNS-122",
+     "BNS-115",
+     "BNS-189",
+     "BNS-133",
+     "BNS-191",
+     "BNS-352",
+     "BNS-117",
+     "BNS-131"
+    ]
+   },
+   {
+    "id": "a24",
+    "kind": "everyday",
+    "rr": 0.5,
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-216",
+     "BNS-229",
+     "BNS-231",
+     "BNS-230",
+     "BNS-232",
+     "BNS-233",
+     "BNS-237",
+     "BNS-246",
+     "BNS-227",
+     "BNS-228"
+    ]
+   },
+   {
+    "id": "a25",
+    "kind": "everyday",
+    "rr": 0.3333333333333333,
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-60",
+     "BNS-58",
+     "BNS-249",
+     "BNS-59",
+     "BNS-142",
+     "BNS-150",
+     "BNS-239",
+     "BNS-317",
+     "BNS-253",
+     "BNS-94"
+    ]
+   },
+   {
+    "id": "a26",
+    "kind": "everyday",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-309",
+     "BNS-311",
+     "BNS-134",
+     "BNS-312",
+     "BNS-307",
+     "BNS-304",
+     "BNS-135",
+     "BNS-254",
+     "BNS-313",
+     "BNS-32"
+    ]
+   },
+   {
+    "id": "a29",
+    "kind": "everyday",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "IPC-403",
+     "IPC-378",
+     "IPC-411",
+     "IPC-356",
+     "IPC-413",
+     "IPC-380",
+     "IPC-424",
+     "IPC-410",
+     "IPC-421",
+     "IPC-97"
+    ]
+   },
+   {
+    "id": "a31",
+    "kind": "everyday",
+    "rr": 0.14285714285714285,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-415",
+     "IPC-261",
+     "IPC-207",
+     "IPC-170",
+     "IPC-206",
+     "IPC-424",
+     "IPC-420",
+     "IPC-260",
+     "IPC-477",
+     "IPC-421"
+    ]
+   },
+   {
+    "id": "a33",
+    "kind": "everyday",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-498A",
+     "IPC-498",
+     "IPC-366",
+     "IPC-376B",
+     "IPC-329",
+     "IPC-355",
+     "IPC-354",
+     "IPC-327",
+     "IPC-459",
+     "IPC-160"
+    ]
+   },
+   {
+    "id": "a35",
+    "kind": "everyday",
+    "rr": 0.2,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-501",
+     "IPC-502",
+     "IPC-469",
+     "IPC-499",
+     "IPC-500",
+     "IPC-228A",
+     "IPC-209",
+     "IPC-488",
+     "IPC-505",
+     "IPC-177"
+    ]
+   },
+   {
+    "id": "a37",
+    "kind": "everyday",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-411",
+     "IPC-410",
+     "IPC-413",
+     "IPC-378",
+     "IPC-403",
+     "IPC-412",
+     "IPC-215",
+     "IPC-380",
+     "IPC-381",
+     "IPC-414"
+    ]
+   },
+   {
+    "id": "a43",
+    "kind": "direct",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-310",
+     "BNS-254",
+     "BNS-311",
+     "BNS-312",
+     "BNS-313",
+     "BNS-249",
+     "BNS-112",
+     "BNS-317",
+     "BNS-32",
+     "BNS-111"
+    ]
+   },
+   {
+    "id": "a44",
+    "kind": "direct",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-109",
+     "BNS-110",
+     "BNS-62",
+     "BNS-101",
+     "BNS-105",
+     "BNS-103",
+     "BNS-3",
+     "BNS-91",
+     "BNS-102",
+     "BNS-90"
+    ]
+   },
+   {
+    "id": "a45",
+    "kind": "direct",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-117",
+     "BNS-122",
+     "BNS-115",
+     "BNS-118",
+     "BNS-119",
+     "BNS-124",
+     "BNS-116",
+     "BNS-121",
+     "BNS-114",
+     "BNS-120"
+    ]
+   },
+   {
+    "id": "a46",
+    "kind": "direct",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-108",
+     "BNS-107",
+     "BNS-55",
+     "BNS-46",
+     "BNS-50",
+     "BNS-49",
+     "BNS-48",
+     "BNS-53",
+     "BNS-226",
+     "BNS-56"
+    ]
+   },
+   {
+    "id": "a51",
+    "kind": "direct",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-318",
+     "BNS-319",
+     "BNS-69",
+     "BNS-314",
+     "BNS-81",
+     "BNS-317",
+     "BNS-112",
+     "BNS-246",
+     "BNS-320",
+     "BNS-2"
+    ]
+   },
+   {
+    "id": "a54",
+    "kind": "direct",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-392",
+     "IPC-393",
+     "IPC-390",
+     "IPC-397",
+     "IPC-394",
+     "IPC-398",
+     "IPC-356",
+     "IPC-382",
+     "IPC-401",
+     "IPC-216A"
+    ]
+   },
+   {
+    "id": "a55",
+    "kind": "direct",
+    "rr": 0.25,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-369",
+     "IPC-365",
+     "IPC-367",
+     "IPC-363",
+     "IPC-366",
+     "IPC-364",
+     "IPC-359",
+     "IPC-360",
+     "IPC-364A",
+     "IPC-363A"
+    ]
+   },
+   {
+    "id": "b05",
+    "kind": "number",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-103"
+    ]
+   },
+   {
+    "id": "b06",
+    "kind": "number",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-111"
+    ]
+   },
+   {
+    "id": "b08",
+    "kind": "number",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-124A"
+    ]
+   },
+   {
+    "id": "b10",
+    "kind": "number",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-509"
+    ]
+   },
+   {
+    "id": "b11a",
+    "kind": "date_pair",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "IPC-356",
+     "IPC-451",
+     "IPC-327",
+     "IPC-457",
+     "IPC-355",
+     "IPC-347",
+     "IPC-329",
+     "IPC-392",
+     "IPC-458",
+     "IPC-411"
+    ]
+   },
+   {
+    "id": "b11b",
+    "kind": "date_pair",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-304",
+     "BNS-134",
+     "BNS-309",
+     "BNS-133",
+     "BNS-97",
+     "BNS-135",
+     "BNS-314",
+     "BNS-112",
+     "BNS-119",
+     "BNS-317"
+    ]
+   },
+   {
+    "id": "b17a",
+    "kind": "date_pair",
+    "rr": 0.25,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-455",
+     "IPC-452",
+     "IPC-458",
+     "IPC-342",
+     "IPC-344",
+     "IPC-347",
+     "IPC-343",
+     "IPC-459",
+     "IPC-341",
+     "IPC-340"
+    ]
+   },
+   {
+    "id": "b17b",
+    "kind": "date_pair",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-127",
+     "BNS-333",
+     "BNS-135",
+     "BNS-126",
+     "BNS-12",
+     "BNS-140",
+     "BNS-261",
+     "BNS-146",
+     "BNS-189",
+     "BNS-87"
+    ]
+   },
+   {
+    "id": "b18a",
+    "kind": "date_pair",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-427",
+     "IPC-435",
+     "IPC-489",
+     "IPC-459",
+     "IPC-437",
+     "IPC-355",
+     "IPC-425",
+     "IPC-428",
+     "IPC-458",
+     "IPC-429"
+    ]
+   },
+   {
+    "id": "b18b",
+    "kind": "date_pair",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-324",
+     "BNS-133",
+     "BNS-346",
+     "BNS-298",
+     "BNS-326",
+     "BNS-119",
+     "BNS-331",
+     "BNS-115",
+     "BNS-122",
+     "BNS-192"
+    ]
+   },
+   {
+    "id": "b19",
+    "kind": "no_date",
+    "rr": 1.0,
+    "recall@1": 0.5,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-78",
+     "IPC-354D",
+     "BNS-84",
+     "IPC-498",
+     "BNS-87",
+     "IPC-354C",
+     "BNS-77",
+     "IPC-366",
+     "BNS-75",
+     "IPC-354"
+    ]
+   },
+   {
+    "id": "b21",
+    "kind": "no_date",
+    "rr": 1.0,
+    "recall@1": 0.5,
+    "recall@3": 0.5,
+    "recall@5": 0.5,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-306",
+     "IPC-380",
+     "BNS-317",
+     "IPC-451",
+     "BNS-305",
+     "IPC-381",
+     "BNS-303",
+     "IPC-457",
+     "BNS-304",
+     "IPC-454"
+    ]
+   },
+   {
+    "id": "b25",
+    "kind": "no_date",
+    "rr": 1.0,
+    "recall@1": 0.5,
+    "recall@3": 0.5,
+    "recall@5": 0.5,
+    "recall@10": 0.5,
+    "top": [
+     "BNS-126",
+     "IPC-339",
+     "BNS-281",
+     "IPC-279",
+     "BNS-285",
+     "IPC-283",
+     "BNS-326",
+     "IPC-188",
+     "BNS-223",
+     "IPC-458"
+    ]
+   },
+   {
+    "id": "b28",
+    "kind": "no_date",
+    "rr": 1.0,
+    "recall@1": 0.5,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-314",
+     "IPC-403",
+     "BNS-317",
+     "IPC-411",
+     "BNS-303",
+     "IPC-412",
+     "BNS-320",
+     "IPC-421",
+     "BNS-243",
+     "IPC-378"
+    ]
+   }
+  ]
+ },
+ "rerank": {
+  "label": "Step 6: + model re-orders",
+  "seconds_per_question": 3.35,
+  "overall": {
+   "questions": 37,
+   "mrr": 0.785,
+   "recall@1": 64.9,
+   "recall@3": 82.4,
+   "recall@5": 90.5,
+   "recall@10": 90.5
+  },
+  "by_kind": {
+   "everyday": {
+    "questions": 16,
+    "mrr": 0.719,
+    "recall@1": 62.5,
+    "recall@3": 75.0,
+    "recall@5": 87.5,
+    "recall@10": 87.5
+   },
+   "direct": {
+    "questions": 7,
+    "mrr": 0.929,
+    "recall@1": 85.7,
+    "recall@3": 100.0,
+    "recall@5": 100.0,
+    "recall@10": 100.0
+   },
+   "number": {
+    "questions": 4,
+    "mrr": 1.0,
+    "recall@1": 100.0,
+    "recall@3": 100.0,
+    "recall@5": 100.0,
+    "recall@10": 100.0
+   },
+   "date_pair": {
+    "questions": 6,
+    "mrr": 0.506,
+    "recall@1": 33.3,
+    "recall@3": 66.7,
+    "recall@5": 83.3,
+    "recall@10": 83.3
+   },
+   "no_date": {
+    "questions": 4,
+    "mrr": 1.0,
+    "recall@1": 50.0,
+    "recall@3": 87.5,
+    "recall@5": 87.5,
+    "recall@10": 87.5
+   }
+  },
+  "rows": [
+   {
+    "id": "a04",
+    "kind": "everyday",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-78",
+     "BNS-75",
+     "BNS-329",
+     "BNS-129",
+     "BNS-87",
+     "BNS-84",
+     "BNS-79",
+     "BNS-133",
+     "BNS-74",
+     "BNS-192"
+    ]
+   },
+   {
+    "id": "a05",
+    "kind": "everyday",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-336",
+     "BNS-235",
+     "BNS-340",
+     "BNS-335",
+     "BNS-338",
+     "BNS-342",
+     "BNS-341",
+     "BNS-234",
+     "BNS-339",
+     "BNS-337"
+    ]
+   },
+   {
+    "id": "a10",
+    "kind": "everyday",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-127",
+     "BNS-126",
+     "BNS-135",
+     "BNS-333",
+     "BNS-331",
+     "BNS-261",
+     "BNS-142",
+     "BNS-151",
+     "BNS-2",
+     "BNS-129"
+    ]
+   },
+   {
+    "id": "a11",
+    "kind": "everyday",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-356",
+     "BNS-353",
+     "BNS-246",
+     "BNS-175",
+     "BNS-212",
+     "BNS-240",
+     "BNS-217",
+     "BNS-336",
+     "BNS-242",
+     "BNS-232"
+    ]
+   },
+   {
+    "id": "a12",
+    "kind": "everyday",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-274",
+     "BNS-123",
+     "BNS-286",
+     "BNS-118",
+     "BNS-124",
+     "BNS-288",
+     "BNS-23",
+     "BNS-33",
+     "BNS-275",
+     "BNS-24"
+    ]
+   },
+   {
+    "id": "a13",
+    "kind": "everyday",
+    "rr": 0.5,
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-171",
+     "BNS-173",
+     "BNS-174",
+     "BNS-170",
+     "BNS-176",
+     "BNS-172",
+     "BNS-175",
+     "BNS-177",
+     "BNS-169",
+     "BNS-220"
+    ]
+   },
+   {
+    "id": "a19",
+    "kind": "everyday",
+    "rr": 0.25,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-326",
+     "BNS-346",
+     "BNS-334",
+     "BNS-324",
+     "BNS-298",
+     "BNS-327",
+     "BNS-133",
+     "BNS-119",
+     "BNS-328",
+     "BNS-2"
+    ]
+   },
+   {
+    "id": "a22",
+    "kind": "everyday",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "BNS-191",
+     "BNS-189",
+     "BNS-131",
+     "BNS-192",
+     "BNS-25",
+     "BNS-196",
+     "BNS-129",
+     "BNS-122",
+     "BNS-115",
+     "BNS-133"
+    ]
+   },
+   {
+    "id": "a24",
+    "kind": "everyday",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-229",
+     "BNS-230",
+     "BNS-231",
+     "BNS-227",
+     "BNS-228",
+     "BNS-216",
+     "BNS-232",
+     "BNS-233",
+     "BNS-237",
+     "BNS-246"
+    ]
+   },
+   {
+    "id": "a25",
+    "kind": "everyday",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-249",
+     "BNS-254",
+     "BNS-58",
+     "BNS-59",
+     "BNS-150",
+     "BNS-253",
+     "BNS-243",
+     "BNS-94",
+     "BNS-60",
+     "BNS-238"
+    ]
+   },
+   {
+    "id": "a26",
+    "kind": "everyday",
+    "rr": 0.25,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-311",
+     "BNS-312",
+     "BNS-307",
+     "BNS-309",
+     "BNS-134",
+     "BNS-304",
+     "BNS-32",
+     "BNS-254",
+     "BNS-35",
+     "BNS-313"
+    ]
+   },
+   {
+    "id": "a29",
+    "kind": "everyday",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "IPC-378",
+     "IPC-403",
+     "IPC-411",
+     "IPC-356",
+     "IPC-97",
+     "IPC-410",
+     "IPC-421",
+     "IPC-424",
+     "IPC-380",
+     "IPC-412"
+    ]
+   },
+   {
+    "id": "a31",
+    "kind": "everyday",
+    "rr": 0.5,
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-415",
+     "IPC-420",
+     "IPC-261",
+     "IPC-424",
+     "IPC-405",
+     "IPC-207",
+     "IPC-170",
+     "IPC-206",
+     "IPC-247",
+     "IPC-262"
+    ]
+   },
+   {
+    "id": "a33",
+    "kind": "everyday",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-498A",
+     "IPC-376B",
+     "IPC-354A",
+     "IPC-498",
+     "IPC-366",
+     "IPC-329",
+     "IPC-355",
+     "IPC-354",
+     "IPC-327",
+     "IPC-459"
+    ]
+   },
+   {
+    "id": "a35",
+    "kind": "everyday",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-500",
+     "IPC-501",
+     "IPC-499",
+     "IPC-469",
+     "IPC-502",
+     "IPC-228A",
+     "IPC-171G",
+     "IPC-505",
+     "IPC-209",
+     "IPC-488"
+    ]
+   },
+   {
+    "id": "a37",
+    "kind": "everyday",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-411",
+     "IPC-413",
+     "IPC-414",
+     "IPC-410",
+     "IPC-378",
+     "IPC-412",
+     "IPC-403",
+     "IPC-215",
+     "IPC-380",
+     "IPC-381"
+    ]
+   },
+   {
+    "id": "a43",
+    "kind": "direct",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-310",
+     "BNS-311",
+     "BNS-312",
+     "BNS-313",
+     "BNS-249",
+     "BNS-254",
+     "BNS-111",
+     "BNS-32",
+     "BNS-112",
+     "BNS-317"
+    ]
+   },
+   {
+    "id": "a44",
+    "kind": "direct",
+    "rr": 0.5,
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-62",
+     "BNS-109",
+     "BNS-110",
+     "BNS-101",
+     "BNS-105",
+     "BNS-3",
+     "BNS-103",
+     "BNS-90",
+     "BNS-102",
+     "BNS-311"
+    ]
+   },
+   {
+    "id": "a45",
+    "kind": "direct",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-117",
+     "BNS-115",
+     "BNS-116",
+     "BNS-25",
+     "BNS-125",
+     "BNS-122",
+     "BNS-124",
+     "BNS-118",
+     "BNS-119",
+     "BNS-121"
+    ]
+   },
+   {
+    "id": "a46",
+    "kind": "direct",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-108",
+     "BNS-107",
+     "BNS-46",
+     "BNS-55",
+     "BNS-50",
+     "BNS-49",
+     "BNS-48",
+     "BNS-51",
+     "BNS-47",
+     "BNS-53"
+    ]
+   },
+   {
+    "id": "a51",
+    "kind": "direct",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-318",
+     "BNS-319",
+     "BNS-317",
+     "BNS-2",
+     "BNS-320",
+     "BNS-314",
+     "BNS-81",
+     "BNS-323",
+     "BNS-112",
+     "BNS-334"
+    ]
+   },
+   {
+    "id": "a54",
+    "kind": "direct",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-392",
+     "IPC-390",
+     "IPC-393",
+     "IPC-394",
+     "IPC-397",
+     "IPC-398",
+     "IPC-356",
+     "IPC-216A",
+     "IPC-401",
+     "IPC-310"
+    ]
+   },
+   {
+    "id": "a55",
+    "kind": "direct",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-363",
+     "IPC-359",
+     "IPC-361",
+     "IPC-369",
+     "IPC-365",
+     "IPC-366",
+     "IPC-367",
+     "IPC-364",
+     "IPC-368",
+     "IPC-360"
+    ]
+   },
+   {
+    "id": "b05",
+    "kind": "number",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-103"
+    ]
+   },
+   {
+    "id": "b06",
+    "kind": "number",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-111"
+    ]
+   },
+   {
+    "id": "b08",
+    "kind": "number",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-124A"
+    ]
+   },
+   {
+    "id": "b10",
+    "kind": "number",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-509"
+    ]
+   },
+   {
+    "id": "b11a",
+    "kind": "date_pair",
+    "rr": 0.0,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "top": [
+     "IPC-356",
+     "IPC-392",
+     "IPC-411",
+     "IPC-462",
+     "IPC-451",
+     "IPC-327",
+     "IPC-457",
+     "IPC-355",
+     "IPC-347",
+     "IPC-329"
+    ]
+   },
+   {
+    "id": "b11b",
+    "kind": "date_pair",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-304",
+     "BNS-134",
+     "BNS-97",
+     "BNS-314",
+     "BNS-309",
+     "BNS-317",
+     "BNS-112",
+     "BNS-334",
+     "BNS-133",
+     "BNS-135"
+    ]
+   },
+   {
+    "id": "b17a",
+    "kind": "date_pair",
+    "rr": 0.2,
+    "recall@1": 0.0,
+    "recall@3": 0.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-452",
+     "IPC-455",
+     "IPC-458",
+     "IPC-340",
+     "IPC-342",
+     "IPC-344",
+     "IPC-346",
+     "IPC-341",
+     "IPC-345",
+     "IPC-343"
+    ]
+   },
+   {
+    "id": "b17b",
+    "kind": "date_pair",
+    "rr": 0.3333333333333333,
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-126",
+     "BNS-135",
+     "BNS-127",
+     "BNS-333",
+     "BNS-12",
+     "BNS-261",
+     "BNS-11",
+     "BNS-3",
+     "BNS-2",
+     "BNS-140"
+    ]
+   },
+   {
+    "id": "b18a",
+    "kind": "date_pair",
+    "rr": 0.5,
+    "recall@1": 0.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "IPC-425",
+     "IPC-427",
+     "IPC-435",
+     "IPC-489",
+     "IPC-295",
+     "IPC-459",
+     "IPC-437",
+     "IPC-355",
+     "IPC-428",
+     "IPC-439"
+    ]
+   },
+   {
+    "id": "b18b",
+    "kind": "date_pair",
+    "rr": 1.0,
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-324",
+     "BNS-346",
+     "BNS-334",
+     "BNS-326",
+     "BNS-298",
+     "BNS-119",
+     "BNS-41",
+     "BNS-2",
+     "BNS-133",
+     "BNS-331"
+    ]
+   },
+   {
+    "id": "b19",
+    "kind": "no_date",
+    "rr": 1.0,
+    "recall@1": 0.5,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-78",
+     "IPC-354D",
+     "BNS-84",
+     "IPC-498",
+     "BNS-75",
+     "IPC-366",
+     "BNS-79",
+     "IPC-354C",
+     "BNS-87",
+     "IPC-509"
+    ]
+   },
+   {
+    "id": "b21",
+    "kind": "no_date",
+    "rr": 1.0,
+    "recall@1": 0.5,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-306",
+     "IPC-381",
+     "BNS-303",
+     "IPC-451",
+     "BNS-305",
+     "IPC-457",
+     "BNS-304",
+     "IPC-378",
+     "BNS-317",
+     "IPC-403"
+    ]
+   },
+   {
+    "id": "b25",
+    "kind": "no_date",
+    "rr": 1.0,
+    "recall@1": 0.5,
+    "recall@3": 0.5,
+    "recall@5": 0.5,
+    "recall@10": 0.5,
+    "top": [
+     "BNS-126",
+     "IPC-339",
+     "BNS-281",
+     "IPC-279",
+     "BNS-285",
+     "IPC-283",
+     "BNS-219",
+     "IPC-184",
+     "BNS-189",
+     "IPC-141"
+    ]
+   },
+   {
+    "id": "b28",
+    "kind": "no_date",
+    "rr": 1.0,
+    "recall@1": 0.5,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "top": [
+     "BNS-314",
+     "IPC-403",
+     "BNS-317",
+     "IPC-412",
+     "BNS-303",
+     "IPC-378",
+     "BNS-320",
+     "IPC-411",
+     "BNS-334",
+     "IPC-410"
+    ]
+   }
+  ]
+ }
+}
