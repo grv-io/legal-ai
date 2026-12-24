@@ -17,7 +17,7 @@ from legal_ai.evalset import load_questions  # noqa: E402
 from legal_ai.metrics import score_search  # noqa: E402
 from legal_ai.search import Searcher  # noqa: E402
 
-OFF = dict(law_filter=False, lookup=False, use_keywords=False, use_rephrase=False, use_rerank=False)
+OFF = dict(law_filter=False, lookup=False, use_keywords=False, use_rephrase=False, use_rerank=False, companions=False)
 STEPS = [
     ("nomic", "Step 3: vectors, nomic-embed-text", "nomic-embed-text", {}),
     ("vectors", "Step 3: vectors, qwen3-embedding", "qwen3-embedding:0.6b", {}),
@@ -26,6 +26,7 @@ STEPS = [
     ("rephrase", "Step 6: + legal rephrasing", "qwen3-embedding:0.6b", dict(law_filter=True, lookup=True, use_keywords=True, use_rephrase=True)),
     ("rephrase_only", "Step 6: rephrasing, no keywords", "qwen3-embedding:0.6b", dict(law_filter=True, lookup=True, use_rephrase=True)),
     ("rerank", "Step 6: + model re-orders", "qwen3-embedding:0.6b", dict(law_filter=True, lookup=True, use_keywords=True, use_rephrase=True, use_rerank=True)),
+    ("companions", "Step 6: + matching punishment", "qwen3-embedding:0.6b", dict(law_filter=True, lookup=True, use_keywords=True, use_rephrase=True, use_rerank=True, companions=True)),
 ]
 
 
