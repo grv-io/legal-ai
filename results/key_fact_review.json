@@ -1,0 +1,42 @@
+{
+ "what": "Each full-system answer to the 57 answerable test questions was read beside the key fact in data/eval/questions.json.",
+ "reader": "One reading by a language model (not the one that wrote the answers). No lawyer has checked it.",
+ "states_the_key_fact": 28,
+ "of": 57,
+ "percent": 49.1,
+ "right_section_but_wrong_jail_term": {
+  "a07": "Says up to ten years; without fleeing the scene it is five.",
+  "a16": "Says up to three years; cheating someone out of money is up to seven.",
+  "b12b": "Says up to three years; cheating someone out of money is up to seven."
+ },
+ "ids_that_state_it": [
+  "a06",
+  "a08",
+  "a09",
+  "a14",
+  "a17",
+  "a20",
+  "a21",
+  "a23",
+  "a27",
+  "a28",
+  "a30",
+  "a41",
+  "a42",
+  "a47",
+  "a48",
+  "a49",
+  "a52",
+  "a53",
+  "a56",
+  "a57",
+  "b01",
+  "b02",
+  "b03",
+  "b04",
+  "b07",
+  "b20",
+  "b24",
+  "b26"
+ ]
+}
