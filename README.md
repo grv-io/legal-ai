@@ -22,7 +22,7 @@ the dates it applied, and notes on court rulings.
 | BNS 2023 | 358 | Gazette of India, 25 December 2023 |
 | IPC 1860 | 553 | India Code edition hosted by IIT Kanpur, with the 2018 amendments applied in code |
 
-Cutting the BNS every 1,000 characters would put parts of two or more sections in 63.7% of
+Cutting the BNS every 1,000 characters would put parts of two or more sections in 63.4% of
 the pieces. Here one section is one piece, and long sections split between paragraphs.
 
 Known limits: state amendments aren't included, and the notes cover only a few major
