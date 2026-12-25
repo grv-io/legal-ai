@@ -17,6 +17,7 @@ const EXAMPLES = [
   { label: "Riding without a helmet", date: "", note: "Traffic law, which it doesn't cover",
     question: "What is the fine for riding a scooter without a helmet?" },
 ];
+const STARTERS = ["a27", "b13a", "b13b", "b24", "a03", "b37"];      // recordings to begin with, good and bad
 const STEPS = {      // what each step is called, and what usually comes after it
   law: ["Picked the law", "Looking for sections that fit"],
   rephrase: ["Put it in legal words", "Looking for sections that fit"],
@@ -42,6 +43,33 @@ function el(tag, className, ...children) {
 const list = (value) => (Array.isArray(value) ? value : []);
 const sectionName = (id) => String(id).replace("-", " ");
 const niceDate = (iso) => new Date(iso + "T00:00:00").toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric" });
+
+/* ---------- The two books ---------- */
+
+/** Turn the whole page to the colour of the law in force: red for the IPC, green for the BNS. */
+function turnTo(law) {
+  document.documentElement.dataset.law = law;
+}
+
+function startDial() {
+  const dial = $("dial"), first = Date.UTC(2023, 0, 1), dayLength = 864e5;
+  const change = (Date.parse(CHANGE_DAY) - first) / dayLength;
+  function show() {
+    const day = new Date(first + dial.value * dayLength).toLocaleDateString("en-IN",
+      { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+    const law = dial.value < change ? "IPC" : "BNS";
+    const text = law === "IPC" ? "the Indian Penal Code applies" : "the Bharatiya Nyaya Sanhita applies";
+    $("day").textContent = day;
+    $("day-law").textContent = text;
+    dial.setAttribute("aria-valuetext", `${day}, ${text}`);
+    turnTo(law);
+  }
+  show();
+  // Once, on arrival: the night the law changed.
+  const midnight = setTimeout(() => { dial.value = change; show(); }, 1500);
+  for (const type of ["pointerdown", "keydown", "input"]) dial.addEventListener(type, () => clearTimeout(midnight));
+  dial.addEventListener("input", show);
+}
 
 /* ---------- Finding a quote ---------- */
 
@@ -146,7 +174,7 @@ function stopWorking() {
 /** Show the result, and move focus to it unless the reader is busy with something else. */
 function showResult(nodes, focusOn) {
   const active = document.activeElement;
-  const free = !active || active === document.body || active === $("go") || active === $("stop") || $("picks").contains(active);
+  const free = !active || active === document.body || active === $("go") || active === $("stop") || $("demo").contains(active);
   stopWorking();
   $("result").replaceChildren(...nodes);
   if (free) {
@@ -164,8 +192,27 @@ function row(title, ...body) {
   return el("section", "row", el("h2", "side", title), el("div", "", ...body));
 }
 
+/** For a recorded answer: was it right? The answer key travels with the recording. */
+function keyRow(answer, key) {
+  if (!key) return null;
+  const needed = list(key.sections), names = needed.map(sectionName).join(" and ");
+  const cited = new Set(list(answer.points).map((p) => p.section));
+  const found = needed.filter((id) => cited.has(id)).length;
+  const should = `The answer key says ${names}: ${key.fact.replace(/\.$/, "")}.`;
+  let verdict, why = should;
+  if (!needed.length) {
+    verdict = answer.status === "answered" ? "Wrong. It should have said no" : "Right to say no";
+    why = key.fact;
+  } else if (answer.status !== "answered") verdict = "Wrong. There is an answer";
+  else if (!found) verdict = "Wrong section";
+  else if (found < needed.length) verdict = "Half right. One section is missing";
+  else if (key.mistake) { verdict = "Right section, wrong jail term"; why = `${key.mistake} ${should}`; }
+  else verdict = key.stated ? "Right" : "Right section, but the key fact is missing";
+  return row("Was it right?", el("p", "judged", verdict), el("p", "why", why));
+}
+
 function askedRow(answer, asked, recorded) {
-  const parts = [asked.offence_date ? `Date given: ${niceDate(asked.offence_date)}.` : "No date entered.",
+  const parts = [asked.offence_date ? `Date given: ${niceDate(asked.offence_date)}.` : recorded ? "" : "No date entered.",
                  recorded ? "Recorded answer." : ""];
   return row("You asked", el("p", "asked", answer.question || asked.question), el("p", "small", parts.filter(Boolean).join(" ")));
 }
@@ -322,19 +369,22 @@ function traceFold(answer) {
 
 function showAnswer(answer, asked, recorded) {
   const nodes = [askedRow(answer, asked, recorded)];
+  const judged = recorded ? keyRow(answer, asked.key) : null;
+  const law = list(answer.law);
+  turnTo(law.length === 1 ? law[0] : "both");
   if (answer.status === "answered") {
-    const law = lawRow(answer);
+    const place = lawRow(answer);
     const points = pointsRow(answer);
     points.node.lastChild.append(...[removedFold(answer), traceFold(answer)].filter(Boolean));
     const warnings = list(answer.warnings);
     const warned = warnings.length ? row("Before you rely on this", ...warnings.map((text) => el("p", "warning", text))) : null;
-    nodes.push(...[law.node, warned, points.node].filter(Boolean));
-    law.node.classList.add("answer");
-    showResult(nodes, law.heading);
+    nodes.push(...[place.node, judged, warned, points.node].filter(Boolean));
+    place.node.classList.add("answer");
+    showResult(nodes, place.heading);
     points.openFirst();
   } else {
     const message = el("p", "verdict", answer.message || "It couldn't prove an answer, so it didn't give one.");
-    nodes.push(row("No answer", message, removedFold(answer), traceFold(answer)));
+    nodes.push(...[row("No answer", message, removedFold(answer), traceFold(answer)), judged].filter(Boolean));
     showResult(nodes, message);
   }
 }
@@ -424,16 +474,49 @@ async function startDemo() {
     $("picks").replaceWith(el("p", "", "The recorded answers couldn't be loaded. Please reload the page."));
     return;
   }
+  const rest = $("peek").textContent;
+  const openCase = (button, entry) => {
+    for (const b of $("demo").querySelectorAll("[aria-current]")) b.removeAttribute("aria-current");
+    button.setAttribute("aria-current", "true");
+    replay(entry);
+  };
+  const spines = [], starters = [];
   for (const entry of entries) {
-    const button = el("button", "", el("b", "", entry.question), el("small", "", entry.offence_date ? niceDate(entry.offence_date) : "No date given"));
-    button.type = "button";
-    button.addEventListener("click", () => {
-      for (const b of $("picks").querySelectorAll("button")) b.removeAttribute("aria-current");
-      button.setAttribute("aria-current", "true");
-      replay(entry);
-    });
-    $("picks").append(el("li", "", button));
+    const answer = list(entry.events).at(-1) ?? {};
+    const law = list(answer.law);
+    const kind = answer.status !== "answered" ? "none" : law.length === 1 ? law[0] : "both";
+    const cited = list(answer.points)[0]?.section;
+    const spine = el("button", `book ${kind}`, el("span", "", cited ? cited.split("-")[1] : ""));
+    spine.type = "button";
+    spine.tabIndex = spines.length ? -1 : 0;            // one Tab stop; the arrow keys move along the shelf
+    spine.style.setProperty("--tall", String(Math.min(1, entry.question.length / 260)));
+    spine.setAttribute("aria-label", `${entry.question} ${cited ? `It cited ${sectionName(cited)}.` : "It gave no answer."}`);
+    const peek = () => { $("peek").textContent = entry.question; };
+    spine.addEventListener("pointerenter", peek);
+    spine.addEventListener("focus", peek);
+    spine.addEventListener("click", () => openCase(spine, entry));
+    spines.push(spine);
+    $("picks").append(spine);
+    if (STARTERS.includes(entry.id)) {
+      const button = el("button", kind, el("b", "", entry.question),
+        el("small", "", cited ? `Cites ${[...new Set(answer.points.map((p) => sectionName(p.section)))].slice(0, 2).join(" and ")}` : "It said no"));
+      button.type = "button";
+      button.addEventListener("click", () => openCase(button, entry));
+      starters[STARTERS.indexOf(entry.id)] = el("li", "", button);
+    }
   }
+  $("starters").append(...starters.filter(Boolean));
+  $("picks").addEventListener("pointerleave", () => { $("peek").textContent = rest; });
+  $("picks").addEventListener("keydown", (e) => {
+    const move = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key];
+    const at = spines.indexOf(document.activeElement);
+    if (!move || at < 0) return;
+    e.preventDefault();
+    const next = spines[(at + move + spines.length) % spines.length];
+    spines[at].tabIndex = -1;
+    next.tabIndex = 0;
+    next.focus();
+  });
 }
 
 /* ---------- The form ---------- */
@@ -502,6 +585,11 @@ $("stop").addEventListener("click", () => {
   current?.abort();
   stopWorking();
   $("live").textContent = "Stopped.";
-  ($("demo").hidden ? $("question") : $("picks").querySelector("[aria-current]"))?.focus();
+  ($("demo").hidden ? $("question") : $("demo").querySelector("[aria-current]"))?.focus();
+});
+startDial();
+$("begin").addEventListener("click", (e) => {
+  e.preventDefault();
+  ($("demo").hidden ? $("ask") : $("demo")).scrollIntoView({ behavior: calm.matches ? "auto" : "smooth" });
 });
 serviceIsUp().then((up) => (up ? startForm() : startDemo()));

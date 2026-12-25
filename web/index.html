@@ -1,14 +1,20 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-law="IPC">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; connect-src 'self'; img-src data:; base-uri 'none'; form-action 'self'">
 <title>Legal-AI: the Indian criminal law that applied, quoted</title>
 <meta name="description" content="Describe what happened and when. Legal-AI finds the Indian criminal law that applied on that date and proves each point with an exact quote.">
-<meta name="theme-color" content="#dfe9d9">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23dfe9d9'/%3E%3Cpath d='M9 5v22h15' fill='none' stroke='%232038c4' stroke-width='5'/%3E%3C/svg%3E">
-<link rel="preload" href="fonts/newsreader-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#2a070d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='16' height='32' fill='%236b1522'/%3E%3Crect x='16' width='16' height='32' fill='%23115a4b'/%3E%3Cpath d='M16 0v32' stroke='%23e8c57e' stroke-width='3'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Legal-AI: the right law for the date, quoted">
+<meta property="og:description" content="India's criminal law changed at midnight on 1 July 2024. Legal-AI picks the right book and quotes it.">
+<meta property="og:url" content="https://grv-io.github.io/legal-ai/">
+<meta property="og:image" content="https://grv-io.github.io/legal-ai/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/caslon-condensed-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 <script src="app.js" defer></script>
 </head>
@@ -21,11 +27,26 @@
 </header>
 
 <main id="main" tabindex="-1">
-  <section class="intro">
-    <h1>Say what happened. Read the law that applied.</h1>
-    <p>India replaced its criminal code on 1 July 2024. The Indian Penal Code (IPC) still covers anything done before that day. The Bharatiya Nyaya Sanhita (BNS) covers everything since. Legal-AI picks the right one and proves each point with an exact quote. If it can't prove an answer, it says so.</p>
+  <section class="hero" aria-labelledby="title">
+    <div class="say">
+      <h1 id="title">The law changed at midnight.</h1>
+      <p>On 1 July 2024, India replaced its 1860 penal code. A crime from the day before is still judged by the old book. Legal-AI picks the right book for the date and quotes it word for word. If it can't prove an answer, it says so.</p>
+      <a class="go" id="begin" href="#ask-or-demo">See it answer</a>
+    </div>
+    <div class="stage" aria-hidden="true">
+      <div class="vol ipc"><i class="floor"></i><i class="top"></i><i class="spine"><b>Penal Code</b></i><i class="front"><span>The Indian<br>Penal Code</span><em>1860</em></i></div>
+      <div class="vol bns"><i class="floor"></i><i class="top"></i><i class="spine"><b>Nyaya Sanhita</b></i><i class="front"><span>Bharatiya<br>Nyaya<br>Sanhita</span><em>2023</em></i></div>
+    </div>
+    <div class="dial">
+      <label for="dial">If it happened on</label>
+      <p class="day" id="day">30 June 2024</p>
+      <p class="rule-is" id="day-law">the Indian Penal Code applies</p>
+      <input type="range" id="dial" min="0" max="1094" value="546" step="1">
+      <p class="ends" aria-hidden="true"><span>2023</span><span>Midnight, 1 July 2024</span><span>2025</span></p>
+    </div>
   </section>
 
+  <span id="ask-or-demo"></span>
   <noscript><p class="row">This page needs JavaScript to ask a question.</p></noscript>
 
   <section class="row" id="ask" aria-labelledby="ask-title" hidden>
@@ -53,12 +74,16 @@
     </form>
   </section>
 
-  <section class="row" id="demo" aria-labelledby="demo-title" hidden>
-    <h2 class="side" id="demo-title">Pick a question</h2>
-    <div>
-      <p class="recorded">Recorded answers from the real system. <a href="https://github.com/grv-io/legal-ai">Run it yourself</a> to ask your own.</p>
-      <ul class="picks" id="picks"></ul>
+  <section id="demo" aria-labelledby="demo-title" hidden>
+    <div class="shelf-head">
+      <h2 id="demo-title">Open a case</h2>
+      <p class="recorded">Real answers, recorded during the final exam. Some are wrong, and each one says so. <a href="https://github.com/grv-io/legal-ai">Run it yourself</a> to ask your own.</p>
     </div>
+    <ul class="starters" id="starters"></ul>
+    <h3 class="all" id="shelf-title">All 67 exam questions</h3>
+    <p class="key"><span class="IPC">Old code</span><span class="BNS">New code</span><span class="both">Either could apply</span><span class="none">No answer given</span></p>
+    <div class="shelf" id="picks" role="group" aria-labelledby="shelf-title"></div>
+    <p class="peek" id="peek" aria-hidden="true">Each spine is one question. The number is the section it cited.</p>
   </section>
 
   <section class="row" id="working" aria-labelledby="working-title" hidden>
@@ -74,6 +99,20 @@
 
   <div id="result"></div>
   <p class="sr" id="live" role="status"></p>
+
+  <section class="score" aria-labelledby="score-title">
+    <h2 id="score-title">How often does it find the right section?</h2>
+    <p class="lead">57 exam questions that the two codes can answer, asked three ways. The language model is the same each time.</p>
+    <dl class="bars">
+      <div class="b1"><dt>The model alone, from memory</dt><dd><i></i><b>20%</b></dd></div>
+      <div class="b2"><dt>With a simple search of both books</dt><dd><i></i><b>52%</b></dd></div>
+      <div class="b3"><dt>Legal-AI</dt><dd><i></i><b>73%</b></dd></div>
+    </dl>
+    <div class="facts">
+      <p><b>86% to 2%</b>Dated answers that cite the wrong book, simple search against Legal-AI.</p>
+      <p><b>28 of 57</b>Answers that also state the key fact, such as the correct jail term. That is why you shouldn't rely on it for a real case.</p>
+    </div>
+  </section>
 </main>
 
 <footer>
